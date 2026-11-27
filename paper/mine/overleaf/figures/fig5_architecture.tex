@@ -1,0 +1,179 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, calc}
+
+\definecolor{saoBlue}{RGB}{200,220,255}
+\definecolor{msGreen}{RGB}{200,240,200}
+\definecolor{eRed}{RGB}{255,215,215}
+\definecolor{saoEdge}{RGB}{70,130,200}
+\definecolor{msEdge}{RGB}{50,160,50}
+\definecolor{eEdge}{RGB}{200,50,50}
+
+\begin{document}
+\begin{tikzpicture}[
+    node distance=0.55cm,
+    >={Stealth[length=5pt]},
+    every node/.style={font=\small},
+    wide/.style={rectangle, rounded corners=3pt, draw=#1, fill=#1!15,
+                 minimum width=7.2cm, minimum height=0.6cm, align=center,
+                 font=\small},
+    med/.style={rectangle, rounded corners=2pt, draw=#1, fill=#1!15,
+                minimum width=2.0cm, minimum height=0.55cm, align=center,
+                font=\scriptsize},
+    diam/.style={diamond, draw=#1, fill=#1!15, aspect=2.2,
+                 align=center, font=\scriptsize, inner sep=1pt},
+    arr/.style={->, thick, color=black!70},
+    tag/.style={font=\sffamily\scriptsize\bfseries, text=#1},
+    dot/.style={circle, fill=black, inner sep=1.5pt},
+  ]
+
+% ===== INPUT =====
+\node[wide=black!50, fill=white] (input)
+  {Input: image $\to$ histogram $h$,\; dim $K$,\; pop $N$,\; $T_{\max}$};
+
+% ===== INITIALIZATION: three pools =====
+\node[med=msEdge, below left=0.7cm and 2.6cm of input] (tent)
+  {Tent-QOBL\\($N$ indiv.)};
+\node[med=msEdge, below=0.7cm of input] (qobl)
+  {QOBL\\($N$ indiv.)};
+\node[med=eEdge, below right=0.7cm and 2.6cm of input] (hist)
+  {Hist.-Guided \textsf{\textbf{\textcolor{eEdge}{[C1]}}}\\($N$ indiv.)};
+
+% ===== EVALUATE + REPAIR =====
+\node[wide=black!50, fill=white, below=1.5cm of input] (eval3n)
+  {Evaluate $3N$ individuals $\to$ keep best $N$};
+\node[wide=eEdge, below=0.4cm of eval3n] (repair1)
+  {Sorted Threshold Repair \textsf{\textbf{\textcolor{eEdge}{[C2]}}}};
+
+% ===== ITERATION LOOP LABEL =====
+\node[below=0.65cm of repair1, font=\small\bfseries] (looplabel)
+  {Iteration loop\quad ($t = 1, \ldots, T_{\max}$)};
+
+% ===== SPLIT =====
+\node[wide=saoEdge, below=0.4cm of looplabel, minimum width=6cm] (split)
+  {Split: $N_1$ (exploration) + $N_2$ (exploitation)};
+
+% ===== EXPLOITATION (right) =====
+\node[med=saoEdge, below right=1.2cm and 3.2cm of split] (exploit)
+  {SAO exploitation\\operator};
+
+% ===== STAGNATION (left-center) =====
+\node[diam=msEdge, below=1.2cm of split, xshift=-1.5cm] (stag)
+  {Stagnation?};
+
+% ===== NO → SAO exploration (far left) =====
+\node[med=saoEdge, left=1.5cm of stag] (saoexp)
+  {SAO exploration\\operator};
+
+% ===== YES → three escape operators (below stag, spaced) =====
+\node[med=msEdge, below=1.0cm of stag, xshift=-2.2cm] (demut)
+  {DE mutation};
+\node[med=msEdge, below=1.0cm of stag] (levy)
+  {L\'{e}vy flight};
+\node[med=eEdge, below=1.0cm of stag, xshift=2.2cm] (valley)
+  {Valley-jump \textsf{\textbf{\textcolor{eEdge}{[C3]}}}};
+
+% ===== MERGE POINT =====
+\node[dot, below=2.8cm of split] (merge) {};
+
+% ===== POST-LOOP CHAIN =====
+\node[wide=eEdge, below=0.35cm of merge] (repair2)
+  {Sorted Threshold Repair \textsf{\textbf{\textcolor{eEdge}{[C2]}}}};
+\node[wide=black!50, fill=white, below=0.4cm of repair2] (evalupd)
+  {Evaluate fitness $\to$ greedy update};
+\node[wide=msEdge, below=0.4cm of evalupd] (credits)
+  {Update escape credits + stagnation counter};
+\node[wide=eEdge, below=0.4cm of credits] (localref)
+  {Greedy Local Refinement on $\mathbf{x}_{\text{best}}$
+   \textsf{\textbf{\textcolor{eEdge}{[C3]}}}};
+
+% ===== LOOP CHECK =====
+\node[diam=black!40, below=0.55cm of localref, fill=white] (check)
+  {$t < T_{\max}$?};
+
+% ===== OUTPUT =====
+\node[wide=black!50, fill=white, below=0.65cm of check] (output)
+  {Return best threshold vector $\mathbf{t}^*$ and fitness $f^*$};
+
+% =============== ARROWS ===============
+
+% Input → init pools
+\draw[arr] (input.south) -- ++(0,-0.2) -| (tent.north);
+\draw[arr] (input.south) -- (qobl.north);
+\draw[arr] (input.south) -- ++(0,-0.2) -| (hist.north);
+
+% Init pools → eval
+\draw[arr] (tent.south) |- (eval3n.west);
+\draw[arr] (qobl.south) -- (eval3n.north);
+\draw[arr] (hist.south) |- (eval3n.east);
+
+% Eval → repair → loop
+\draw[arr] (eval3n) -- (repair1);
+\draw[arr] (repair1) -- (looplabel);
+\draw[arr] (looplabel) -- (split);
+
+% Split → N1 (stagnation) and N2 (exploitation)
+\draw[arr] (split.south) -- ++(0,-0.35) -| (stag.north)
+  node[pos=0.0, right, font=\scriptsize] {$N_1$};
+\draw[arr] (split.south) -- ++(0,-0.35) -| (exploit.north)
+  node[pos=0.0, left, font=\scriptsize] {$N_2$};
+
+% Stagnation → No → SAO exploration
+\draw[arr] (stag.west) -- (saoexp.east)
+  node[midway, above, font=\scriptsize] {No};
+
+% Stagnation → Yes → escape operators
+\draw[arr] (stag.south) -- ++(0,-0.35)
+  node[right, font=\scriptsize, xshift=1pt] {Yes} -| (demut.north);
+\draw[arr] (stag.south) -- ++(0,-0.35) -- (levy.north);
+\draw[arr] (stag.south) -- ++(0,-0.35) -| (valley.north);
+
+% All 5 paths → merge dot
+\draw[arr] (saoexp.south) |- (merge);
+\draw[arr] (demut.south) |- (merge);
+\draw[arr] (levy.south) -- (merge);
+\draw[arr] (valley.south) |- (merge);
+\draw[arr] (exploit.south) |- (merge);
+
+% Merge → repair chain
+\draw[arr] (merge) -- (repair2);
+\draw[arr] (repair2) -- (evalupd);
+\draw[arr] (evalupd) -- (credits);
+\draw[arr] (credits) -- (localref);
+\draw[arr] (localref) -- (check);
+
+% Loop back (Yes → right side → up)
+\draw[arr] (check.east) -- ++(2.0,0)
+  node[midway, above, font=\scriptsize] {Yes}
+  |- (looplabel.east);
+
+% Exit (No → output)
+\draw[arr] (check.south) -- (output)
+  node[midway, right, font=\scriptsize] {No};
+
+% =============== DASHED LOOP BOX ===============
+\begin{pgfonlayer}{background}
+  \node[draw=black!40, dashed, rounded corners=8pt, inner sep=10pt,
+        fit=(looplabel)(split)(stag)(saoexp)(demut)(levy)(valley)
+            (exploit)(repair2)(evalupd)(credits)(localref)(check),
+        fill=black!2] {};
+\end{pgfonlayer}
+
+% =============== LEGEND (horizontal) ===============
+\matrix[below=0.4cm of output, anchor=north,
+        column sep=6pt, row sep=0pt,
+        every node/.style={font=\scriptsize}] {
+  \node[rectangle, draw=saoEdge, fill=saoBlue,
+        minimum width=0.55cm, minimum height=0.22cm] {}; &
+  \node[anchor=west] {SAO original}; &
+  \node[rectangle, draw=msEdge, fill=msGreen,
+        minimum width=0.55cm, minimum height=0.22cm] {}; &
+  \node[anchor=west] {MS-SAO enhancements}; &
+  \node[rectangle, draw=eEdge, fill=eRed,
+        minimum width=0.55cm, minimum height=0.22cm] {}; &
+  \node[anchor=west] {E-MSSAO domain-specific}; \\
+};
+
+\end{tikzpicture}
+\end{document}

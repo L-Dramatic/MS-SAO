@@ -1,0 +1,7 @@
+Variant	Avg Fitness	ΔFit	Rank	W/T/L (Full vs Variant)
+E-MSSAO (full)	−69.44	—	2.23	—
+w/o HistInit	−69.44	0.00	2.45	1 / 63 / 1
+w/o LocalRef	−69.18	0.26	3.08	18 / 45 / 2
+w/o Valley	−69.00	0.44	3.63	10 / 55 / 0
+w/o Sort	−69.25	0.19	4.08	11 / 54 / 0
+MS-SAO (baseline)	−68.48	0.97	5.54	47 / 18 / 0

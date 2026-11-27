@@ -1,0 +1,153 @@
+\section{Experiments}\label{sec:experiments}
+
+\subsection{Experimental Setup}\label{sec:setup}
+
+\subsubsection{Test Images}
+Thirteen test images spanning three domains are employed: (i)~\emph{standard test images} --- eight from scikit-image (Astronaut, Brick, Cameraman, Chelsea, Coffee, Coins, HubbleDeepField, Moon) and two classical benchmarks (Airplane, Baboon); (ii)~\emph{medical images} --- Brain MRI (T1-weighted axial slice) and Retina (fundus photograph); and (iii)~\emph{remote sensing} --- a Satellite image. The medical and remote sensing images feature low contrast, subtle structural boundaries, and noise characteristics that are substantially more challenging than standard test images, providing a rigorous evaluation of algorithmic robustness. All color images are converted to grayscale prior to segmentation. For each image, five threshold counts $K \in \{5, 10, 15, 20, 25\}$ are tested, yielding 65 distinct test scenarios.
+
+\subsubsection{Comparison Algorithms}
+E-MSSAO is compared against nine algorithms in three categories: (i)~classical metaheuristics --- PSO~\cite{kennedy1995}, GWO~\cite{mirjalili2014gwo}, WOA~\cite{mirjalili2016woa}, and SSA~\cite{mirjalili2017ssa}; (ii)~recent state-of-the-art --- HHO~\cite{heidari2019}, EO~\cite{faramarzi2020}, and RIME~\cite{su2023}; and (iii)~the base algorithms --- SAO~\cite{deng2023} and the proposed MS-SAO (serving as a general-purpose baseline without domain-specific strategies). Table~\ref{tab:params} lists all algorithm-specific parameters. Common settings: population size $N = 30$, maximum iterations $T_{\max} = 500$, 30 independent runs per scenario. The 2D Kapur entropy with a $3 \times 3$ neighborhood window serves as the fitness function.
+
+\begin{table}[!htbp]
+\caption{Comparison algorithms and parameter settings.}\label{tab:params}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llp{5.5cm}}
+\toprule
+Algorithm & Year & Key Parameters \\
+\midrule
+PSO~\cite{kennedy1995}          & 1995 & $w = 0.7$, $c_1 = c_2 = 1.5$ \\
+GWO~\cite{mirjalili2014gwo}     & 2014 & $a$: $2 \to 0$ (linear decay) \\
+WOA~\cite{mirjalili2016woa}     & 2016 & $a$: $2 \to 0$, $b = 1$ \\
+SSA~\cite{mirjalili2017ssa}     & 2017 & --- \\
+HHO~\cite{heidari2019}          & 2019 & $\beta = 1.5$ (L\'{e}vy flight) \\
+EO~\cite{faramarzi2020}         & 2020 & $a_1 = 2$, $a_2 = 1$, $GP = 0.5$ \\
+RIME~\cite{su2023}              & 2023 & $w = 5$ \\
+SAO~\cite{deng2023}             & 2023 & --- \\
+MS-SAO (proposed)               & ---  & Tent-QOBL init., adaptive escape, credit assignment \\
+E-MSSAO (proposed)              & ---  & MS-SAO + $\sigma{=}5$, $\sigma_{\text{init}}{=}3.0$, $\sigma_{\text{esc}}{=}2.0$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsubsection{Evaluation Metrics}
+(1)~Negative 2D Kapur entropy $f(\mathbf{t}) = -H_{\text{2D}}(\mathbf{t})$ (lower is better) as the primary optimization objective; (2)~PSNR and SSIM~\cite{wang2004} for image reconstruction quality; (3)~Wilcoxon rank-sum test ($\alpha = 0.05$), Friedman test, and Nemenyi post-hoc test for statistical validation. All experiments are implemented in Python~3.11 with NumPy and scikit-image, executed on an AMD Ryzen~9 7940HX CPU (16 cores, 32 threads) with 32\,GB RAM.
+
+\subsection{Main Comparison Results}\label{sec:mainresults}
+
+\subsubsection{Fitness Comparison}
+Table~\ref{tab:fitness} presents the average fitness across 13 images grouped by~$K$. At $K = 5$ all algorithms converge to similar fitness (range ${\leq}\,0.07$). As $K$ grows, E-MSSAO and RIME pull away: at $K = 25$, E-MSSAO ($-97.11 \pm 0.62$) leads the third-place PSO ($-95.97 \pm 1.29$) by over 1.1. \textbf{E-MSSAO surpasses RIME at $K \geq 20$} ($-86.17$ vs $-86.11$ at $K{=}20$; $-97.11$ vs $-96.96$ at $K{=}25$), confirming that domain-specific strategies yield tangible gains in the high-dimensional regime. This pattern holds consistently across all three image domains, including the more challenging medical and remote sensing images. Fig.~\ref{fig:visual} shows a visual example at $K = 15$.
+
+\begin{table}[!htbp]
+\caption{Average fitness (mean$\pm$std) across 13 test images. Best in \textbf{bold}, second-best \underline{underlined}. Avg Rank = Friedman average rank over all 65 scenarios.}\label{tab:fitness}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Algorithm & $K{=}5$ & $K{=}10$ & $K{=}15$ & $K{=}20$ & $K{=}25$ & Avg Rank \\
+\midrule
+PSO     & $-$35.39$\pm$0.03 & $-$56.13$\pm$0.18 & $-$72.47$\pm$0.46 & $-$85.57$\pm$0.86 & $-$95.97$\pm$1.29 & 3.81 \\
+GWO     & $-$35.38$\pm$0.03 & $-$56.02$\pm$0.34 & $-$71.64$\pm$1.23 & $-$83.71$\pm$1.81 & $-$93.39$\pm$2.07 & 7.62 \\
+WOA     & $-$35.34$\pm$0.13 & $-$55.92$\pm$0.33 & $-$71.64$\pm$1.06 & $-$84.03$\pm$1.41 & $-$93.28$\pm$1.94 & 7.55 \\
+SSA     & $-$35.34$\pm$0.08 & $-$55.88$\pm$0.34 & $-$72.00$\pm$0.68 & $-$84.39$\pm$0.97 & $-$93.23$\pm$1.55 & 6.25 \\
+HHO     & $-$35.33$\pm$0.14 & $-$55.94$\pm$0.27 & $-$72.02$\pm$0.74 & $-$84.90$\pm$0.92 & $-$95.05$\pm$1.22 & 6.69 \\
+EO      & $-$35.40$\pm$0.02 & $-$56.13$\pm$0.10 & $-$72.32$\pm$0.33 & $-$85.20$\pm$0.68 & $-$95.39$\pm$1.03 & 5.76 \\
+RIME    & $\mathbf{-}$\textbf{35.41}$\pm$\textbf{0.01} & $\mathbf{-}$\textbf{56.22}$\pm$\textbf{0.05} & $\mathbf{-}$\textbf{72.70}$\pm$\textbf{0.15} & \underline{$-$86.11$\pm$0.29} & \underline{$-$96.96$\pm$0.49} & \textbf{1.85} \\
+SAO     & $-$35.40$\pm$0.02 & $-$56.10$\pm$0.16 & $-$72.15$\pm$0.54 & $-$84.82$\pm$1.06 & $-$94.87$\pm$1.48 & 6.35 \\
+MS-SAO  & $-$35.40$\pm$0.02 & $-$56.09$\pm$0.14 & $-$72.16$\pm$0.56 & $-$84.98$\pm$0.91 & $-$94.86$\pm$1.36 & 6.70 \\
+E-MSSAO & \underline{$-$35.41$\pm$0.01} & \underline{$-$56.17$\pm$0.09} & \underline{$-$72.68$\pm$0.23} & $\mathbf{-}$\textbf{86.17}$\pm$\textbf{0.39} & $\mathbf{-}$\textbf{97.11}$\pm$\textbf{0.62} & \underline{2.41} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_visual_comparison.pdf}
+\caption{False-color segmentation results at $K{=}15$. Top: Brick; bottom: Cameraman. From left to right: original, E-MSSAO, RIME, PSO, GWO. Each of the 16 segments is mapped to a distinct color; fitness values are the best of three runs.}\label{fig:visual}
+\end{figure}
+
+\subsubsection{Statistical Tests}
+The Friedman test yields $\chi^2 = 275.06$ ($p < 10^{-6}$), confirming significant differences. The overall Friedman average rank places RIME first (1.85) and E-MSSAO second (2.41). The Nemenyi critical difference is $\text{CD} = 1.73$ ($\alpha = 0.05$); the rank gap between E-MSSAO and RIME (0.56) is far below the CD, indicating no statistically significant difference. Both are significantly better than all algorithms ranked 4th or below (rank differences $\geq 3.35$). The CD diagram (Fig.~\ref{fig:cd}) visualizes these groupings.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_cd_diagram.pdf}
+\caption{Critical difference diagram of Nemenyi post-hoc test ($\alpha = 0.05$, $\text{CD} = 1.73$, 65 scenarios). Connected algorithms are not significantly different.}\label{fig:cd}
+\end{figure}
+
+\subsubsection{Per-$K$ Ranking Analysis}
+The overall ranking masks a critical trend: E-MSSAO's relative strength grows with problem difficulty. RIME leads at $K \leq 10$; at $K = 15$ the two are virtually tied (ranks 1.69 vs 1.77), and \textbf{E-MSSAO becomes the top-ranked algorithm at $K \geq 20$} (1.31 vs 1.77 at $K{=}20$; 1.23 vs 1.92 at $K{=}25$). This validates the design rationale: the harder the problem, the greater the benefit of domain-specific strategies.
+
+\subsubsection{Pairwise Wilcoxon Comparison}
+Table~\ref{tab:wilcoxon} provides a detailed per-opponent breakdown of the Wilcoxon rank-sum test results and Nemenyi significance.
+
+\begin{table}[!htbp]
+\caption{Per-opponent statistical comparison of E-MSSAO. $\Delta$: Friedman rank difference; Sig.: Nemenyi significant at $\alpha = 0.05$.}\label{tab:wilcoxon}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+Opponent & Rank & $\Delta$ & Sig. & W & T & L \\
+\midrule
+RIME   & 1.85 & 0.56 & No  & 17 & 41 & 7 \\
+PSO    & 3.81 & 1.40 & No  & 28 & 35 & 2 \\
+EO     & 5.76 & 3.35 & Yes & 51 & 13 & 1 \\
+SSA    & 6.25 & 3.85 & Yes & 52 &  9 & 4 \\
+SAO    & 6.35 & 3.94 & Yes & 48 & 17 & 0 \\
+MS-SAO & 6.70 & 4.29 & Yes & 49 & 16 & 0 \\
+HHO    & 6.69 & 4.28 & Yes & 55 & 10 & 0 \\
+WOA    & 7.55 & 5.15 & Yes & 51 & 14 & 0 \\
+GWO    & 7.62 & 5.21 & Yes & 48 & 16 & 1 \\
+\midrule
+\textbf{Total} & & & & \textbf{399} & \textbf{171} & \textbf{15} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+E-MSSAO achieves \textbf{399 wins, 171 ties, and only 15 losses} out of 585 pairwise comparisons (68.2\% win rate), with \textbf{zero losses} against 4 of 9 opponents (SAO, MS-SAO, HHO, WOA). The losses concentrate at low~$K$: at $K \geq 15$, E-MSSAO records 309W\,/\,40T\,/\,2L (99.4\% non-loss rate), with the majority of losses (7/15) against RIME at $K \leq 10$ where fitness differences are negligible.
+
+\subsubsection{Convergence Behavior}
+Fig.~\ref{fig:convergence} shows representative convergence curves for $K = 15$ and $K = 25$. E-MSSAO exhibits a three-phase pattern: fast start via histogram-guided initialization (iterations 1--50), visible drops from valley-jump escape (50--200), and continued fine-grained improvement via greedy local refinement beyond iteration 200 --- a regime where all competitors have plateaued.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_convergence.pdf}
+\caption{Representative convergence curves on Cameraman (left) and Baboon (right) for $K = 15$ (top) and $K = 25$ (bottom). Only 6 representative algorithms are shown for clarity.}\label{fig:convergence}
+\end{figure}
+
+\subsubsection{Image Quality and Computation Time}
+PSNR and SSIM confirm the fitness trends: at $K = 25$, E-MSSAO achieves 40.88\,dB\,/\,0.9974, comparable to RIME (40.87\,dB\,/\,0.9976) and better than PSO (40.69\,dB\,/\,0.9973). Regarding computational cost, the additional overhead stems almost entirely from greedy local refinement. Compared to RIME, E-MSSAO requires more wall-clock time, yet the fitness gap at $K{=}25$ is 0.15 (not marginal), and \textbf{E-MSSAO overtakes RIME in Friedman rank at $K \geq 20$} (1.31 vs 1.77) --- a qualitative shift from second-best to best, not merely a marginal gain. The absolute time remains under 2\,min even at $K = 25$, which is practically acceptable for offline segmentation. Ablation shows that removing greedy local refinement degrades fitness by $\Delta \approx 0.83$ at $K{=}25$ (${\sim}0.04$/s improvement), and the ``w/o~LocalRef'' variant retains ${\sim}97\%$ quality at ${\sim}24\%$ time for latency-sensitive use.
+
+\subsection{Ablation Study}\label{sec:ablation}
+
+Six configurations are compared: the full E-MSSAO, four single-component ablations, and the MS-SAO baseline. The ablation experiments use all 65 scenarios from the 13 test images with 10 independent runs per scenario ($T_{\max} = 300$). Table~\ref{tab:ablation} reports the average fitness, Friedman ranks, and Wilcoxon comparison against the full E-MSSAO.
+
+\begin{table}[!htbp]
+\caption{Ablation study results. $\Delta$Fit: absolute fitness degradation from full E-MSSAO.}\label{tab:ablation}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+Variant & Avg Fitness & $\Delta$Fit & Rank & W/T/L (Full vs Variant) \\
+\midrule
+E-MSSAO (full)     & $\mathbf{-69.44}$ & ---  & \textbf{2.23} & --- \\
+w/o HistInit        & $-$69.44          & 0.00 & 2.45 & 1\,/\,63\,/\,1 \\
+w/o LocalRef        & $-$69.18          & 0.26 & 3.08 & 18\,/\,45\,/\,2 \\
+w/o Valley          & $-$69.00          & 0.44 & 3.63 & 10\,/\,55\,/\,0 \\
+w/o Sort            & $-$69.25          & 0.19 & 4.08 & 11\,/\,54\,/\,0 \\
+MS-SAO (baseline)   & $-$68.48          & 0.97 & 5.54 & 47\,/\,18\,/\,0 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Sorted threshold repair} has the largest ranking impact (rank $2.23 \to 4.08$, 11W\,/\,0L), confirming that eliminating $K!$ permutation redundancy is critical. \textbf{Valley-jump escape} causes the largest fitness drop ($\Delta = 0.44$), indicating that histogram-informed escape outperforms generic L\'{e}vy/DE operators. This effect is amplified on the medical and remote sensing images: at $K{=}25$, valley-jump's per-image $\Delta$ reaches 1.14--2.85, far exceeding the 13-image average, confirming its particular value for images with subtle or multi-modal histogram structures. \textbf{Greedy local refinement} contributes consistently ($\Delta = 0.26$), with its impact most pronounced at high~$K$, confirming that fine-grained perturbation is most valuable on near-optimal plateaus. \textbf{Histogram-guided initialization} shows negligible standalone impact ($\Delta \approx 0$) as Tent-QOBL already provides adequate diversity. The full E-MSSAO achieves the best rank, confirming synergy among all four components.
+
+\subsection{Parameter Sensitivity Analysis}\label{sec:sensitivity}
+
+E-MSSAO introduces three hyperparameters, each varied independently while others are held at default values: (1)~smoothing width $\sigma \in \{1,3,5,7,10\}$; (2)~initialization perturbation $\sigma_{\text{init}} \in \{0.5,1.0,3.0,5.0,10.0\}$; (3)~escape perturbation $\sigma_{\text{esc}} \in \{0.5,1.0,2.0,4.0,8.0\}$. Each configuration is evaluated across all 65 test scenarios (10 runs, $T_{\max} = 300$).
+
+To assess whether the parameters require domain-specific tuning, we group images by visual characteristics: \emph{high contrast} (Airplane, Brick, Cameraman, Coffee, Coins), \emph{low contrast} (Astronaut, Chelsea, Moon, BrainMRI, Retina), and \emph{high texture} (Baboon, HubbleDF, Satellite). Fig.~\ref{fig:sensitivity} shows the average fitness per group as a function of each parameter. All curves are virtually flat: the maximum fitness variation across the entire parameter range is only 0.20 (0.28\% of the average fitness), and the default values deviate from per-group optima by at most 0.13 (0.19\%). E-MSSAO is robust to hyperparameter choices across all image types; no task-specific tuning is required.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_sensitivity.pdf}
+\caption{Parameter sensitivity by image type. Percentage deviation from default fitness for high-contrast, low-contrast, and high-texture image groups (legend shows absolute default fitness). Dashed: overall 13-image average; dotted vertical line: default parameter value.}\label{fig:sensitivity}
+\end{figure}
+

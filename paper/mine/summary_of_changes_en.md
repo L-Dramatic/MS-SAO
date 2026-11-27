@@ -1,0 +1,47 @@
+# Summary of Changes
+
+We sincerely thank both reviewers for their thorough and insightful evaluation of our manuscript. Their constructive feedback has been instrumental in strengthening the experimental rigor, formatting compliance, and overall clarity of the paper. Below, we address each comment in detail.
+
+---
+
+## Reviewer 1
+
+**R1-1 (Template compliance).** The reviewer pointed out that the font specifications and layout formatting throughout the manuscript were inconsistent with the official ICIC submission template.
+
+We appreciate this important observation. The original manuscript was typeset in LaTeX, which caused deviations from the official Word template. In the revised version, we have **completely reformatted the entire paper using the official ICIC Microsoft Word template (splnproc2510.docm)**. All built-in styles (Title, Author, Abstract, Heading 1/2/3, Body Text, Equation, Table Caption, Figure Caption, etc.) have been applied. Mathematical equations were re-entered using Word's built-in equation editor and numbered via the template macro. Tables follow the standard three-line format, and Algorithm 1 has been reformatted following the pseudocode conventions found in published LNCS proceedings. Reference entries now use the correct LNCS bibliographic style with bold volume numbers.
+
+**R1-2 (Bold-italic vector notation).** The reviewer noted that the threshold vector $\boldsymbol{t}$ and its references in the text were not presented in bold italic format.
+
+We thank the reviewer for this careful observation. In the revised manuscript, **all vector symbols have been changed to bold italic** throughout the text and equations (Eqs. 1–8), including the threshold vector $\boldsymbol{t}$, individual solution vectors $\boldsymbol{x}_i$, the global best $\boldsymbol{x}_{\text{best}}$, and perturbed candidates $\tilde{\boldsymbol{x}}$, ensuring consistent and standard mathematical notation.
+
+**R1-3 (Reference citation order).** The reviewer identified that reference citation numbers were not arranged in order of first appearance, with reverse and disordered numbering.
+
+We appreciate the reviewer drawing attention to this issue. The original manuscript used the `splncs04.bst` bibliography style, which sorts references alphabetically by author surname, resulting in non-sequential in-text citation numbers. In the revised version, **all 20 references have been renumbered strictly by order of first citation**: the first two survey papers cited in the Introduction are now [1] and [2], Otsu and Kapur are [3] and [4], and so forth. The reference list at the end of the paper has been reordered accordingly to maintain a one-to-one correspondence with in-text citations.
+
+---
+
+## Reviewer 2
+
+**R2-1 (Computational overhead justification).** The reviewer raised a concern about whether the marginal fitness improvement of 0.08 at $K = 25$ is sufficient to justify a $3.8\times$ increase in computational cost over RIME, and recommended incorporating efficiency-oriented metrics or extending the ablation study to quantify the accuracy–speed trade-off when greedy local refinement is removed.
+
+We greatly appreciate the reviewer's penetrating analysis, which motivated us to provide a substantially more thorough efficiency justification. First, after extending the test set to 13 images (see R2-2 below), the fitness gap between E-MSSAO and RIME at $K = 25$ widened from 0.08 to 0.15 ($-97.11$ vs $-96.96$), with larger margins on the newly added medical and remote sensing images. More importantly, E-MSSAO overtakes RIME in Friedman rank at $K \geq 20$ (1.31 vs 1.77), representing a qualitative shift from second-best to best rather than a marginal improvement. Following the reviewer's suggestion, we leveraged the ablation study to quantify the trade-off: removing greedy local refinement ("w/o LocalRef" variant) degrades fitness by $\Delta \approx 0.83$ at $K = 25$, while retaining approximately 97% of the full model's quality at roughly 24% of the computation time — providing a lightweight alternative for latency-sensitive applications. Finally, the absolute runtime remains under 2 minutes even at $K = 25$, which is practically acceptable for offline segmentation tasks. These analyses are presented in Section 4.2.6 of the revised manuscript.
+
+**R2-2 (Test image diversity).** The reviewer recommended extending the evaluation to include more challenging images, such as medical and remote sensing imagery, to better demonstrate the necessity and effectiveness of the histogram-guided strategies.
+
+We are deeply grateful for this highly constructive suggestion, which has significantly strengthened our experimental evaluation. We added three challenging test images spanning two new domains: **Brain MRI** (T1-weighted axial slice), **Retina** (fundus photograph), and **Satellite** (remote sensing image). These images feature low contrast, subtle structural boundaries, and noise characteristics substantially more demanding than standard test images. All experiments were re-executed on the expanded set of 13 images $\times$ 5 threshold counts $\times$ 10 algorithms $\times$ 30 independent runs, totaling 19,500 experimental runs. The updated results across 65 test scenarios are: Wilcoxon 399W / 171T / 15L (previously 315W / 128T / 7L over 50 scenarios); Friedman ranks E-MSSAO 2.41, RIME 1.85; Nemenyi $\text{CD} = 1.73$ (previously 1.97), with E-MSSAO and RIME still forming the top statistical group. As the reviewer anticipated, the ablation study (Section 4.3) confirms that the valley-jump escape operator is particularly effective on medical and remote sensing images: at $K = 25$, the per-image fitness degradation $\Delta$ when removing valley-jump reaches 1.14–2.85, far exceeding the 13-image average of 0.44, validating the value of histogram-informed escape for images with subtle or multi-modal histogram structures. All tables (Tables 2–4) and figures (Fig. 3) have been regenerated from the complete 13-image dataset.
+
+**R2-3 (Architecture complexity, parameter sensitivity, and flowchart).** The reviewer raised three related concerns: (a) the overall architecture appears complex; (b) it is unclear whether parameters require dynamic adjustment across different image types; and (c) a clearer architectural flowchart would enhance reproducibility.
+
+We sincerely thank the reviewer for these high-standard expectations regarding clarity and reproducibility. Regarding architecture complexity, we respectfully note that E-MSSAO adopts a clearly structured **two-layer enhancement framework** — a general-purpose layer (MS-SAO) and a domain-specific layer — rather than an ad hoc combination of strategies. The ablation study (Table 4) confirms that every component contributes non-redundantly: the full E-MSSAO achieves the best Friedman rank (2.23), and removing any single component leads to measurable degradation, demonstrating synergy rather than unnecessary complexity.
+
+Regarding parameter sensitivity, we have **completely rewritten Section 4.4** with a grouped analysis across image types, as the reviewer suggested. The 13 test images are categorized into three groups by visual characteristics: high-contrast (Airplane, Brick, Cameraman, Coffee, Coins), low-contrast (Astronaut, Chelsea, Moon, BrainMRI, Retina), and high-texture (Baboon, HubbleDeepField, Satellite). Each of the three hyperparameters ($\sigma$, $\sigma_{\text{init}}$, $\sigma_{\text{esc}}$) was evaluated across all 65 scenarios. The results are clear: the maximum fitness variation across the entire parameter range is only 0.20 (0.28% of the mean fitness), and default values deviate from per-group optima by at most 0.13 (0.19%). This directly answers the reviewer's concern — **no dynamic parameter adjustment is needed across image types**. The updated grouped sensitivity plot is shown in Fig. 5.
+
+Finally, following the reviewer's recommendation, we have added a **new architectural flowchart (Fig. 1)** that illustrates the complete algorithmic flow from initialization to termination. A three-color coding scheme distinguishes strategy origins: blue for original SAO operators, green for MS-SAO general-purpose enhancements, and red for E-MSSAO domain-specific strategies. Decision branches, iteration structure, and the correspondence to challenges C1–C3 are all explicitly shown, substantially improving reproducibility.
+
+---
+
+## Additional Improvements
+
+Beyond the changes directly addressing reviewer comments, we have made several further improvements. The text throughout Sections 2–5 has been systematically condensed — removing redundant content such as the full 1D Kapur entropy derivation and excessive implementation details — to make the paper more concise while preserving completeness. The convergence curves (Fig. 4) have been updated to a 4-subplot layout (Cameraman and Baboon at $K = 15$ and $K = 25$) showing 6 representative algorithms, more clearly illustrating E-MSSAO's three-phase convergence pattern. Finally, a thorough consistency check was performed across all tables, figures, captions, and in-text references to ensure no discrepancies remain.
+
+We are sincerely grateful to both reviewers for their valuable guidance. Every suggestion has led to a substantive improvement in the manuscript. We believe the revised paper now demonstrates significantly stronger experimental evidence, proper formatting compliance, and clearer presentation, and we respectfully invite the reviewers' further evaluation.

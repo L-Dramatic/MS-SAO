@@ -1,0 +1,21 @@
+PARAMETER SENSITIVITY ANALYSIS BY IMAGE TYPE
+============================================================
+
+Dataset: 13 images, 3 parameters, 5 values each
+Groups: High contrast (5 imgs), Low contrast (5 imgs), High texture (3 imgs)
+
+Max fitness range: 0.1980 (0.28%)
+Max default gap: 0.1306 (0.19%)
+
+Conclusion: All three parameters exhibit excellent robustness across image types. The maximum fitness variation across the entire parameter range is only 0.1980 (0.28%), and the default values deviate from per-group optima by at most 0.1306 (0.19%). This confirms that E-MSSAO does not require task-specific hyperparameter tuning for different image types.
+
+Per-group details:
+  sigma | High contrast: range=0.0201, best_at=3.0, default_gap=0.0008
+  sigma | Low contrast: range=0.0787, best_at=10.0, default_gap=0.0404
+  sigma | High texture: range=0.1980, best_at=1.0, default_gap=0.1306
+  perturbation_init | High contrast: range=0.0335, best_at=3.0, default_gap=0.0000
+  perturbation_init | Low contrast: range=0.1168, best_at=3.0, default_gap=0.0000
+  perturbation_init | High texture: range=0.0872, best_at=5.0, default_gap=0.0347
+  perturbation_escape | High contrast: range=0.0888, best_at=4.0, default_gap=0.0179
+  perturbation_escape | Low contrast: range=0.0494, best_at=8.0, default_gap=0.0092
+  perturbation_escape | High texture: range=0.0770, best_at=1.0, default_gap=0.0128

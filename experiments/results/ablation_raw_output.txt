@@ -1,0 +1,702 @@
+E:\paper2>python plan_b/ablation_experiment.py
+Ablation Study — MEDIUM [2D entropy]
+======================================================================
+  K=[5, 10, 15, 20, 25], pop=30, iter=300, runs=10, workers=16
+  Loaded 10 test images: ['Airplane', 'Astronaut', 'Baboon', 'Brick', 'Cameraman', 'Chelsea', 'Coffee', 'Coins', 'HubbleDF', 'Moon']
+
+======================================================================
+Image: Airplane ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-37.1540±0.0016  PSNR=28.89  SSIM=0.9805  (4s)
+    w/o HistInit   : fit=-37.1535±0.0021  PSNR=28.89  SSIM=0.9804  (4s)
+    w/o Valley     : fit=-37.1545±0.0000  PSNR=28.89  SSIM=0.9805  (5s)
+    w/o Sort       : fit=-37.1540±0.0016  PSNR=28.89  SSIM=0.9805  (6s)
+    w/o LocalRef   : fit=-37.1541±0.0009  PSNR=28.89  SSIM=0.9804  (4s)
+    E-MSSAO        : fit=-37.1540±0.0016  PSNR=28.89  SSIM=0.9805  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-58.4730±0.2092  PSNR=32.92  SSIM=0.9923  (4s)
+    w/o HistInit   : fit=-58.6315±0.0240  PSNR=32.58  SSIM=0.9918  (9s)
+    w/o Valley     : fit=-58.6350±0.0145  PSNR=32.60  SSIM=0.9918  (9s)
+    w/o Sort       : fit=-58.6207±0.0269  PSNR=32.68  SSIM=0.9919  (9s)
+    w/o LocalRef   : fit=-58.6226±0.0255  PSNR=32.51  SSIM=0.9916  (4s)
+    E-MSSAO        : fit=-58.6372±0.0157  PSNR=32.60  SSIM=0.9918  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-75.4528±0.2997  PSNR=35.60  SSIM=0.9959  (5s)
+    w/o HistInit   : fit=-75.8665±0.0785  PSNR=36.37  SSIM=0.9966  (14s)
+    w/o Valley     : fit=-75.8798±0.0455  PSNR=36.32  SSIM=0.9966  (15s)
+    w/o Sort       : fit=-75.7523±0.1710  PSNR=36.16  SSIM=0.9964  (14s)
+    w/o LocalRef   : fit=-75.7847±0.1113  PSNR=36.04  SSIM=0.9963  (5s)
+    E-MSSAO        : fit=-75.8839±0.0285  PSNR=36.25  SSIM=0.9965  (14s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-88.5240±1.2497  PSNR=38.31  SSIM=0.9978  (6s)
+    w/o HistInit   : fit=-90.1287±0.1877  PSNR=38.40  SSIM=0.9979  (21s)
+    w/o Valley     : fit=-90.2219±0.1505  PSNR=38.62  SSIM=0.9979  (20s)
+    w/o Sort       : fit=-89.9788±0.3052  PSNR=38.09  SSIM=0.9977  (20s)
+    w/o LocalRef   : fit=-89.8958±0.1665  PSNR=38.00  SSIM=0.9976  (6s)
+    E-MSSAO        : fit=-90.1593±0.1794  PSNR=38.72  SSIM=0.9980  (21s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-99.0605±1.6375  PSNR=39.64  SSIM=0.9984  (7s)
+    w/o HistInit   : fit=-101.9777±0.6950  PSNR=40.14  SSIM=0.9986  (28s)
+    w/o Valley     : fit=-100.0651±1.4146  PSNR=40.42  SSIM=0.9987  (28s)
+    w/o Sort       : fit=-101.0689±1.0194  PSNR=39.83  SSIM=0.9984  (28s)
+    w/o LocalRef   : fit=-101.5629±0.7888  PSNR=39.06  SSIM=0.9982  (7s)
+    E-MSSAO        : fit=-102.3438±0.2456  PSNR=40.48  SSIM=0.9987  (28s)
+======================================================================
+Image: Astronaut ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-35.4133±0.0133  PSNR=25.40  SSIM=0.9833  (4s)
+    w/o HistInit   : fit=-35.4109±0.0133  PSNR=25.40  SSIM=0.9833  (7s)
+    w/o Valley     : fit=-35.4083±0.0137  PSNR=25.37  SSIM=0.9832  (7s)
+    w/o Sort       : fit=-35.4053±0.0132  PSNR=25.33  SSIM=0.9830  (7s)
+    w/o LocalRef   : fit=-35.4163±0.0109  PSNR=25.42  SSIM=0.9834  (4s)
+    E-MSSAO        : fit=-35.4083±0.0137  PSNR=25.37  SSIM=0.9832  (7s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-57.1985±0.0378  PSNR=30.29  SSIM=0.9945  (5s)
+    w/o HistInit   : fit=-57.2425±0.0497  PSNR=30.24  SSIM=0.9944  (10s)
+    w/o Valley     : fit=-57.2287±0.0486  PSNR=30.26  SSIM=0.9944  (10s)
+    w/o Sort       : fit=-57.2152±0.0475  PSNR=30.48  SSIM=0.9947  (10s)
+    w/o LocalRef   : fit=-57.2526±0.0570  PSNR=30.04  SSIM=0.9942  (5s)
+    E-MSSAO        : fit=-57.2324±0.0575  PSNR=30.50  SSIM=0.9947  (10s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-74.9576±0.2336  PSNR=33.84  SSIM=0.9975  (5s)
+    w/o HistInit   : fit=-75.3999±0.1197  PSNR=34.84  SSIM=0.9981  (15s)
+    w/o Valley     : fit=-75.3699±0.1937  PSNR=34.92  SSIM=0.9982  (15s)
+    w/o Sort       : fit=-75.2854±0.1919  PSNR=34.77  SSIM=0.9981  (14s)
+    w/o LocalRef   : fit=-75.4163±0.1103  PSNR=34.85  SSIM=0.9981  (5s)
+    E-MSSAO        : fit=-75.3819±0.1681  PSNR=34.86  SSIM=0.9981  (15s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-90.0533±0.7506  PSNR=36.49  SSIM=0.9987  (6s)
+    w/o HistInit   : fit=-91.2778±0.1753  PSNR=37.35  SSIM=0.9990  (21s)
+    w/o Valley     : fit=-91.2024±0.1503  PSNR=37.35  SSIM=0.9990  (21s)
+    w/o Sort       : fit=-91.0618±0.1828  PSNR=37.30  SSIM=0.9989  (21s)
+    w/o LocalRef   : fit=-91.0578±0.1251  PSNR=37.28  SSIM=0.9989  (6s)
+    E-MSSAO        : fit=-91.2125±0.1479  PSNR=37.36  SSIM=0.9990  (21s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-102.7502±1.0516  PSNR=38.00  SSIM=0.9991  (7s)
+    w/o HistInit   : fit=-105.0539±0.1226  PSNR=39.18  SSIM=0.9993  (29s)
+    w/o Valley     : fit=-105.0765±0.1690  PSNR=39.22  SSIM=0.9993  (29s)
+    w/o Sort       : fit=-104.8907±0.2662  PSNR=39.16  SSIM=0.9993  (29s)
+    w/o LocalRef   : fit=-104.8119±0.1413  PSNR=39.10  SSIM=0.9993  (7s)
+    E-MSSAO        : fit=-105.1018±0.0786  PSNR=39.24  SSIM=0.9993  (28s)
+======================================================================
+Image: Baboon ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-39.1429±0.0209  PSNR=29.06  SSIM=0.9789  (4s)
+    w/o HistInit   : fit=-39.1535±0.0016  PSNR=29.02  SSIM=0.9786  (6s)
+    w/o Valley     : fit=-39.1531±0.0018  PSNR=29.00  SSIM=0.9786  (6s)
+    w/o Sort       : fit=-39.1511±0.0060  PSNR=28.96  SSIM=0.9784  (6s)
+    w/o LocalRef   : fit=-39.1507±0.0059  PSNR=28.95  SSIM=0.9783  (4s)
+    E-MSSAO        : fit=-39.1535±0.0013  PSNR=29.01  SSIM=0.9786  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-60.4706±0.1100  PSNR=33.81  SSIM=0.9930  (4s)
+    w/o HistInit   : fit=-60.6062±0.0523  PSNR=34.18  SSIM=0.9936  (9s)
+    w/o Valley     : fit=-60.6025±0.0455  PSNR=34.08  SSIM=0.9935  (9s)
+    w/o Sort       : fit=-60.5458±0.0723  PSNR=33.98  SSIM=0.9933  (9s)
+    w/o LocalRef   : fit=-60.6003±0.0330  PSNR=34.10  SSIM=0.9935  (4s)
+    E-MSSAO        : fit=-60.6089±0.0330  PSNR=34.12  SSIM=0.9935  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-76.5022±0.9434  PSNR=36.67  SSIM=0.9964  (5s)
+    w/o HistInit   : fit=-77.3375±0.1854  PSNR=37.13  SSIM=0.9968  (14s)
+    w/o Valley     : fit=-76.6433±1.1971  PSNR=36.95  SSIM=0.9967  (14s)
+    w/o Sort       : fit=-77.1966±0.1937  PSNR=37.08  SSIM=0.9968  (14s)
+    w/o LocalRef   : fit=-77.0646±0.3020  PSNR=37.03  SSIM=0.9967  (5s)
+    E-MSSAO        : fit=-77.2882±0.1741  PSNR=37.05  SSIM=0.9968  (14s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-88.4426±0.8242  PSNR=38.72  SSIM=0.9978  (6s)
+    w/o HistInit   : fit=-90.2902±0.7528  PSNR=39.39  SSIM=0.9981  (20s)
+    w/o Valley     : fit=-89.5170±1.7146  PSNR=39.12  SSIM=0.9980  (21s)
+    w/o Sort       : fit=-89.4251±1.4509  PSNR=39.06  SSIM=0.9980  (20s)
+    w/o LocalRef   : fit=-89.2857±0.9929  PSNR=39.11  SSIM=0.9980  (6s)
+    E-MSSAO        : fit=-90.7301±0.3135  PSNR=39.36  SSIM=0.9981  (20s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-97.4437±2.2875  PSNR=40.15  SSIM=0.9984  (7s)
+    w/o HistInit   : fit=-99.9708±1.2240  PSNR=40.94  SSIM=0.9987  (28s)
+    w/o Valley     : fit=-97.2560±1.3306  PSNR=40.52  SSIM=0.9986  (27s)
+    w/o Sort       : fit=-100.6039±0.9745  PSNR=41.08  SSIM=0.9987  (28s)
+    w/o LocalRef   : fit=-97.8017±1.3522  PSNR=40.38  SSIM=0.9985  (7s)
+    E-MSSAO        : fit=-99.8391±1.1637  PSNR=40.94  SSIM=0.9987  (27s)
+======================================================================
+Image: Brick ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-31.6549±0.0015  PSNR=34.96  SSIM=0.9851  (3s)
+    w/o HistInit   : fit=-31.6555±0.0000  PSNR=34.96  SSIM=0.9851  (5s)
+    w/o Valley     : fit=-31.6555±0.0000  PSNR=34.96  SSIM=0.9851  (5s)
+    w/o Sort       : fit=-31.6555±0.0000  PSNR=34.96  SSIM=0.9851  (5s)
+    w/o LocalRef   : fit=-31.6555±0.0000  PSNR=34.96  SSIM=0.9851  (3s)
+    E-MSSAO        : fit=-31.6555±0.0000  PSNR=34.96  SSIM=0.9851  (5s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-48.0646±0.3221  PSNR=38.03  SSIM=0.9927  (4s)
+    w/o HistInit   : fit=-48.1939±0.1122  PSNR=38.06  SSIM=0.9927  (9s)
+    w/o Valley     : fit=-47.9871±0.3284  PSNR=38.28  SSIM=0.9931  (9s)
+    w/o Sort       : fit=-48.0449±0.4306  PSNR=37.97  SSIM=0.9927  (9s)
+    w/o LocalRef   : fit=-48.1588±0.2396  PSNR=38.04  SSIM=0.9927  (4s)
+    E-MSSAO        : fit=-47.9532±0.3614  PSNR=38.22  SSIM=0.9930  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-58.4760±0.8319  PSNR=39.87  SSIM=0.9952  (5s)
+    w/o HistInit   : fit=-59.6609±0.1769  PSNR=41.25  SSIM=0.9965  (14s)
+    w/o Valley     : fit=-58.3585±1.2897  PSNR=40.58  SSIM=0.9959  (14s)
+    w/o Sort       : fit=-59.4314±0.6445  PSNR=41.14  SSIM=0.9964  (14s)
+    w/o LocalRef   : fit=-59.3752±0.6190  PSNR=40.89  SSIM=0.9963  (5s)
+    E-MSSAO        : fit=-59.3898±0.7042  PSNR=41.08  SSIM=0.9964  (14s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-65.0519±1.6978  PSNR=41.61  SSIM=0.9968  (5s)
+    w/o HistInit   : fit=-66.9614±1.0470  PSNR=42.46  SSIM=0.9976  (20s)
+    w/o Valley     : fit=-65.1479±2.1546  PSNR=42.43  SSIM=0.9975  (20s)
+    w/o Sort       : fit=-66.9006±1.2303  PSNR=43.35  SSIM=0.9980  (20s)
+    w/o LocalRef   : fit=-66.7789±0.5599  PSNR=43.00  SSIM=0.9978  (5s)
+    E-MSSAO        : fit=-67.1257±0.8386  PSNR=42.56  SSIM=0.9976  (20s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-70.6782±0.9743  PSNR=43.66  SSIM=0.9982  (6s)
+    w/o HistInit   : fit=-71.9306±1.0177  PSNR=43.62  SSIM=0.9981  (27s)
+    w/o Valley     : fit=-71.0883±1.8935  PSNR=43.94  SSIM=0.9983  (26s)
+    w/o Sort       : fit=-72.0107±1.3892  PSNR=44.41  SSIM=0.9985  (27s)
+    w/o LocalRef   : fit=-71.4499±0.8013  PSNR=43.85  SSIM=0.9983  (6s)
+    E-MSSAO        : fit=-72.2556±1.5086  PSNR=44.38  SSIM=0.9985  (28s)
+======================================================================
+Image: Cameraman ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-36.5576±0.1185  PSNR=23.09  SSIM=0.9681  (4s)
+    w/o HistInit   : fit=-36.5528±0.1576  PSNR=23.13  SSIM=0.9685  (7s)
+    w/o Valley     : fit=-36.6041±0.0025  PSNR=22.58  SSIM=0.9660  (7s)
+    w/o Sort       : fit=-36.5789±0.0772  PSNR=23.12  SSIM=0.9684  (7s)
+    w/o LocalRef   : fit=-36.6041±0.0025  PSNR=22.58  SSIM=0.9660  (4s)
+    E-MSSAO        : fit=-36.6053±0.0000  PSNR=22.58  SSIM=0.9660  (7s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-59.0560±0.6129  PSNR=31.07  SSIM=0.9953  (5s)
+    w/o HistInit   : fit=-59.2863±0.3023  PSNR=31.18  SSIM=0.9954  (10s)
+    w/o Valley     : fit=-59.3307±0.3329  PSNR=31.44  SSIM=0.9957  (10s)
+    w/o Sort       : fit=-59.3652±0.4867  PSNR=30.95  SSIM=0.9952  (10s)
+    w/o LocalRef   : fit=-59.5093±0.2452  PSNR=31.14  SSIM=0.9954  (5s)
+    E-MSSAO        : fit=-59.2181±0.2577  PSNR=31.56  SSIM=0.9958  (10s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-76.3865±0.4000  PSNR=33.33  SSIM=0.9971  (5s)
+    w/o HistInit   : fit=-77.0889±0.2816  PSNR=33.57  SSIM=0.9974  (15s)
+    w/o Valley     : fit=-76.5843±0.4857  PSNR=34.13  SSIM=0.9976  (15s)
+    w/o Sort       : fit=-76.9830±0.3890  PSNR=34.04  SSIM=0.9976  (15s)
+    w/o LocalRef   : fit=-76.7726±0.3668  PSNR=34.47  SSIM=0.9978  (5s)
+    E-MSSAO        : fit=-76.9961±0.2597  PSNR=33.92  SSIM=0.9976  (15s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-90.2412±0.8182  PSNR=35.87  SSIM=0.9984  (6s)
+    w/o HistInit   : fit=-91.7535±0.3102  PSNR=36.79  SSIM=0.9987  (21s)
+    w/o Valley     : fit=-91.3861±0.4197  PSNR=36.93  SSIM=0.9988  (22s)
+    w/o Sort       : fit=-91.5386±0.2965  PSNR=37.36  SSIM=0.9989  (21s)
+    w/o LocalRef   : fit=-91.5169±0.2781  PSNR=36.72  SSIM=0.9987  (6s)
+    E-MSSAO        : fit=-91.7369±0.3773  PSNR=36.64  SSIM=0.9987  (21s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-102.8103±1.0856  PSNR=37.59  SSIM=0.9989  (7s)
+    w/o HistInit   : fit=-104.6221±0.5272  PSNR=38.36  SSIM=0.9991  (29s)
+    w/o Valley     : fit=-104.5012±0.3125  PSNR=38.16  SSIM=0.9990  (29s)
+    w/o Sort       : fit=-104.4955±0.4575  PSNR=38.61  SSIM=0.9992  (28s)
+    w/o LocalRef   : fit=-104.6760±0.2112  PSNR=38.93  SSIM=0.9993  (7s)
+    E-MSSAO        : fit=-104.7941±0.2875  PSNR=38.28  SSIM=0.9991  (29s)
+======================================================================
+Image: Chelsea ((300, 451))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-34.1300±0.0065  PSNR=29.48  SSIM=0.9643  (3s)
+    w/o HistInit   : fit=-34.1296±0.0021  PSNR=29.62  SSIM=0.9655  (6s)
+    w/o Valley     : fit=-34.1274±0.0085  PSNR=29.47  SSIM=0.9641  (6s)
+    w/o Sort       : fit=-34.1265±0.0082  PSNR=29.50  SSIM=0.9644  (6s)
+    w/o LocalRef   : fit=-34.1309±0.0019  PSNR=29.52  SSIM=0.9647  (4s)
+    E-MSSAO        : fit=-34.1278±0.0086  PSNR=29.45  SSIM=0.9640  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-53.1161±0.1544  PSNR=34.63  SSIM=0.9894  (4s)
+    w/o HistInit   : fit=-53.2540±0.0816  PSNR=34.43  SSIM=0.9889  (9s)
+    w/o Valley     : fit=-53.2745±0.0750  PSNR=34.46  SSIM=0.9890  (9s)
+    w/o Sort       : fit=-53.1921±0.0949  PSNR=34.42  SSIM=0.9888  (9s)
+    w/o LocalRef   : fit=-53.1979±0.0815  PSNR=34.38  SSIM=0.9888  (4s)
+    E-MSSAO        : fit=-53.2939±0.0424  PSNR=34.42  SSIM=0.9889  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-67.7245±0.5530  PSNR=37.66  SSIM=0.9948  (5s)
+    w/o HistInit   : fit=-68.4302±0.1016  PSNR=37.88  SSIM=0.9951  (14s)
+    w/o Valley     : fit=-67.5397±1.1980  PSNR=37.70  SSIM=0.9948  (14s)
+    w/o Sort       : fit=-68.1763±0.2774  PSNR=37.94  SSIM=0.9951  (14s)
+    w/o LocalRef   : fit=-67.7603±0.5125  PSNR=37.97  SSIM=0.9952  (5s)
+    E-MSSAO        : fit=-68.3824±0.1420  PSNR=37.72  SSIM=0.9949  (14s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-78.9627±0.8088  PSNR=39.43  SSIM=0.9966  (6s)
+    w/o HistInit   : fit=-80.0365±0.8498  PSNR=40.06  SSIM=0.9970  (20s)
+    w/o Valley     : fit=-78.4985±1.3653  PSNR=39.81  SSIM=0.9969  (20s)
+    w/o Sort       : fit=-79.8041±1.0037  PSNR=39.53  SSIM=0.9967  (19s)
+    w/o LocalRef   : fit=-78.9625±0.7500  PSNR=39.80  SSIM=0.9969  (6s)
+    E-MSSAO        : fit=-80.3564±0.6881  PSNR=40.09  SSIM=0.9971  (20s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-87.8351±1.8781  PSNR=40.67  SSIM=0.9974  (7s)
+    w/o HistInit   : fit=-89.7209±0.7478  PSNR=41.83  SSIM=0.9981  (28s)
+    w/o Valley     : fit=-86.8413±2.0894  PSNR=41.04  SSIM=0.9977  (28s)
+    w/o Sort       : fit=-88.6088±1.3703  PSNR=41.27  SSIM=0.9978  (27s)
+    w/o LocalRef   : fit=-87.4897±1.6449  PSNR=41.02  SSIM=0.9977  (6s)
+    E-MSSAO        : fit=-90.2053±0.9807  PSNR=41.54  SSIM=0.9979  (27s)
+======================================================================
+Image: Coffee ((400, 600))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-36.2874±0.0022  PSNR=26.87  SSIM=0.9805  (4s)
+    w/o HistInit   : fit=-36.2970±0.0097  PSNR=25.45  SSIM=0.9713  (6s)
+    w/o Valley     : fit=-36.2957±0.0090  PSNR=25.71  SSIM=0.9730  (6s)
+    w/o Sort       : fit=-36.2908±0.0080  PSNR=26.30  SSIM=0.9768  (6s)
+    w/o LocalRef   : fit=-36.3011±0.0082  PSNR=24.88  SSIM=0.9675  (4s)
+    E-MSSAO        : fit=-36.2952±0.0093  PSNR=25.73  SSIM=0.9731  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-58.0594±0.0885  PSNR=31.99  SSIM=0.9941  (4s)
+    w/o HistInit   : fit=-58.0983±0.0585  PSNR=31.99  SSIM=0.9941  (10s)
+    w/o Valley     : fit=-58.1175±0.0525  PSNR=31.97  SSIM=0.9941  (10s)
+    w/o Sort       : fit=-58.1065±0.0699  PSNR=31.95  SSIM=0.9941  (10s)
+    w/o LocalRef   : fit=-58.1119±0.0545  PSNR=32.00  SSIM=0.9941  (5s)
+    E-MSSAO        : fit=-58.0721±0.1250  PSNR=31.95  SSIM=0.9941  (10s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-75.3680±0.3852  PSNR=34.94  SSIM=0.9970  (5s)
+    w/o HistInit   : fit=-75.8301±0.0597  PSNR=34.77  SSIM=0.9969  (14s)
+    w/o Valley     : fit=-75.6571±0.2091  PSNR=34.64  SSIM=0.9968  (15s)
+    w/o Sort       : fit=-75.6362±0.2159  PSNR=34.53  SSIM=0.9967  (14s)
+    w/o LocalRef   : fit=-75.8385±0.0787  PSNR=34.75  SSIM=0.9969  (5s)
+    E-MSSAO        : fit=-75.7058±0.1648  PSNR=34.55  SSIM=0.9967  (15s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-89.7919±0.5084  PSNR=36.50  SSIM=0.9979  (6s)
+    w/o HistInit   : fit=-90.8567±0.2494  PSNR=37.25  SSIM=0.9982  (21s)
+    w/o Valley     : fit=-90.9392±0.3891  PSNR=37.17  SSIM=0.9982  (21s)
+    w/o Sort       : fit=-90.6568±0.3779  PSNR=36.89  SSIM=0.9981  (21s)
+    w/o LocalRef   : fit=-91.0020±0.1558  PSNR=37.37  SSIM=0.9983  (6s)
+    E-MSSAO        : fit=-90.8384±0.3649  PSNR=37.14  SSIM=0.9982  (21s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-101.8778±1.2417  PSNR=37.93  SSIM=0.9985  (7s)
+    w/o HistInit   : fit=-104.0778±0.3951  PSNR=39.24  SSIM=0.9989  (28s)
+    w/o Valley     : fit=-103.8984±0.3362  PSNR=38.96  SSIM=0.9988  (28s)
+    w/o Sort       : fit=-103.6102±0.7455  PSNR=38.79  SSIM=0.9988  (28s)
+    w/o LocalRef   : fit=-103.9294±0.3373  PSNR=38.97  SSIM=0.9988  (7s)
+    E-MSSAO        : fit=-103.9650±0.2755  PSNR=39.00  SSIM=0.9988  (28s)
+======================================================================
+Image: Coins ((303, 384))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-38.1221±0.0012  PSNR=27.87  SSIM=0.9809  (4s)
+    w/o HistInit   : fit=-38.1224±0.0011  PSNR=27.87  SSIM=0.9809  (6s)
+    w/o Valley     : fit=-38.1226±0.0010  PSNR=27.86  SSIM=0.9808  (6s)
+    w/o Sort       : fit=-38.1219±0.0010  PSNR=27.90  SSIM=0.9810  (6s)
+    w/o LocalRef   : fit=-38.1223±0.0010  PSNR=27.86  SSIM=0.9808  (4s)
+    E-MSSAO        : fit=-38.1228±0.0010  PSNR=27.85  SSIM=0.9808  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-59.3803±0.0956  PSNR=33.09  SSIM=0.9943  (4s)
+    w/o HistInit   : fit=-59.4531±0.0374  PSNR=33.04  SSIM=0.9943  (10s)
+    w/o Valley     : fit=-59.4566±0.0604  PSNR=33.15  SSIM=0.9944  (9s)
+    w/o Sort       : fit=-59.4091±0.0527  PSNR=32.94  SSIM=0.9941  (9s)
+    w/o LocalRef   : fit=-59.4674±0.0303  PSNR=33.20  SSIM=0.9945  (4s)
+    E-MSSAO        : fit=-59.4558±0.0609  PSNR=33.15  SSIM=0.9944  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-76.2343±0.2778  PSNR=35.86  SSIM=0.9970  (5s)
+    w/o HistInit   : fit=-76.8498±0.2356  PSNR=36.22  SSIM=0.9973  (15s)
+    w/o Valley     : fit=-77.0570±0.1793  PSNR=36.20  SSIM=0.9973  (14s)
+    w/o Sort       : fit=-76.8150±0.3573  PSNR=36.06  SSIM=0.9972  (15s)
+    w/o LocalRef   : fit=-76.9941±0.1202  PSNR=35.96  SSIM=0.9971  (6s)
+    E-MSSAO        : fit=-77.0731±0.1643  PSNR=36.16  SSIM=0.9972  (11s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-89.0407±1.2811  PSNR=37.31  SSIM=0.9979  (6s)
+    w/o HistInit   : fit=-91.4283±0.3492  PSNR=38.43  SSIM=0.9984  (20s)
+    w/o Valley     : fit=-91.3052±0.7866  PSNR=38.33  SSIM=0.9983  (20s)
+    w/o Sort       : fit=-91.2975±0.4501  PSNR=38.38  SSIM=0.9984  (20s)
+    w/o LocalRef   : fit=-91.3755±0.1639  PSNR=38.17  SSIM=0.9983  (6s)
+    E-MSSAO        : fit=-91.5996±0.0667  PSNR=38.40  SSIM=0.9984  (20s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-101.2565±1.1651  PSNR=38.82  SSIM=0.9985  (7s)
+    w/o HistInit   : fit=-103.3389±0.8513  PSNR=39.96  SSIM=0.9989  (28s)
+    w/o Valley     : fit=-103.4912±0.6441  PSNR=40.06  SSIM=0.9989  (28s)
+    w/o Sort       : fit=-102.9602±0.8710  PSNR=40.01  SSIM=0.9989  (28s)
+    w/o LocalRef   : fit=-102.9290±0.5772  PSNR=39.80  SSIM=0.9988  (7s)
+    E-MSSAO        : fit=-103.6944±0.1904  PSNR=40.10  SSIM=0.9989  (28s)
+======================================================================
+Image: HubbleDF ((872, 1000))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-39.6239±0.0008  PSNR=32.62  SSIM=0.9739  (4s)
+    w/o HistInit   : fit=-39.6237±0.0008  PSNR=32.65  SSIM=0.9740  (6s)
+    w/o Valley     : fit=-39.6243±0.0007  PSNR=32.63  SSIM=0.9739  (6s)
+    w/o Sort       : fit=-39.6243±0.0007  PSNR=32.63  SSIM=0.9739  (6s)
+    w/o LocalRef   : fit=-39.6243±0.0007  PSNR=32.63  SSIM=0.9739  (4s)
+    E-MSSAO        : fit=-39.6242±0.0007  PSNR=32.64  SSIM=0.9740  (6s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-63.2901±0.1702  PSNR=34.63  SSIM=0.9837  (4s)
+    w/o HistInit   : fit=-63.4455±0.0331  PSNR=34.83  SSIM=0.9846  (10s)
+    w/o Valley     : fit=-63.4299±0.0358  PSNR=34.78  SSIM=0.9844  (10s)
+    w/o Sort       : fit=-63.4233±0.0256  PSNR=34.65  SSIM=0.9839  (10s)
+    w/o LocalRef   : fit=-63.4546±0.0086  PSNR=34.79  SSIM=0.9844  (4s)
+    E-MSSAO        : fit=-63.4278±0.0359  PSNR=34.76  SSIM=0.9843  (10s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-81.9528±0.3563  PSNR=35.78  SSIM=0.9871  (5s)
+    w/o HistInit   : fit=-82.4223±0.0456  PSNR=36.34  SSIM=0.9890  (15s)
+    w/o Valley     : fit=-82.3658±0.1195  PSNR=36.24  SSIM=0.9887  (16s)
+    w/o Sort       : fit=-82.2357±0.1730  PSNR=36.12  SSIM=0.9883  (15s)
+    w/o LocalRef   : fit=-82.3737±0.0664  PSNR=36.07  SSIM=0.9882  (5s)
+    E-MSSAO        : fit=-82.3804±0.0872  PSNR=36.27  SSIM=0.9888  (15s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-96.7373±0.9724  PSNR=36.87  SSIM=0.9898  (6s)
+    w/o HistInit   : fit=-98.1853±0.0995  PSNR=37.58  SSIM=0.9916  (22s)
+    w/o Valley     : fit=-98.1327±0.0961  PSNR=37.27  SSIM=0.9910  (23s)
+    w/o Sort       : fit=-97.7624±0.7819  PSNR=37.25  SSIM=0.9910  (22s)
+    w/o LocalRef   : fit=-98.1560±0.1095  PSNR=37.48  SSIM=0.9914  (6s)
+    E-MSSAO        : fit=-98.1231±0.1741  PSNR=37.32  SSIM=0.9912  (22s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-108.6626±1.9011  PSNR=38.06  SSIM=0.9919  (7s)
+    w/o HistInit   : fit=-111.3960±0.2128  PSNR=38.86  SSIM=0.9935  (30s)
+    w/o Valley     : fit=-111.4079±0.1392  PSNR=38.79  SSIM=0.9935  (29s)
+    w/o Sort       : fit=-111.0081±0.2958  PSNR=38.97  SSIM=0.9937  (29s)
+    w/o LocalRef   : fit=-111.1655±0.1787  PSNR=39.80  SSIM=0.9948  (7s)
+    E-MSSAO        : fit=-111.4424±0.1449  PSNR=38.70  SSIM=0.9935  (28s)
+======================================================================
+Image: Moon ((512, 512))
+
+  --- K=5 thresholds ---
+    MS-SAO         : fit=-34.3567±0.0065  PSNR=33.14  SSIM=0.9187  (3s)
+    w/o HistInit   : fit=-34.3621±0.0008  PSNR=33.16  SSIM=0.9192  (5s)
+    w/o Valley     : fit=-34.3620±0.0008  PSNR=33.16  SSIM=0.9191  (6s)
+    w/o Sort       : fit=-34.3621±0.0017  PSNR=33.17  SSIM=0.9192  (5s)
+    w/o LocalRef   : fit=-34.3608±0.0029  PSNR=33.16  SSIM=0.9190  (3s)
+    E-MSSAO        : fit=-34.3617±0.0017  PSNR=33.16  SSIM=0.9191  (5s)
+
+  --- K=10 thresholds ---
+    MS-SAO         : fit=-54.9481±0.1242  PSNR=34.82  SSIM=0.9461  (4s)
+    w/o HistInit   : fit=-54.8707±0.2565  PSNR=34.85  SSIM=0.9461  (9s)
+    w/o Valley     : fit=-54.9353±0.2518  PSNR=34.53  SSIM=0.9422  (9s)
+    w/o Sort       : fit=-54.8125±0.2604  PSNR=34.49  SSIM=0.9417  (9s)
+    w/o LocalRef   : fit=-55.0794±0.1074  PSNR=34.64  SSIM=0.9437  (4s)
+    E-MSSAO        : fit=-54.9622±0.1969  PSNR=34.54  SSIM=0.9424  (9s)
+
+  --- K=15 thresholds ---
+    MS-SAO         : fit=-70.7166±0.3095  PSNR=37.69  SSIM=0.9718  (5s)
+    w/o HistInit   : fit=-71.5353±0.1257  PSNR=36.28  SSIM=0.9618  (15s)
+    w/o Valley     : fit=-71.2228±0.3116  PSNR=35.85  SSIM=0.9578  (14s)
+    w/o Sort       : fit=-71.1257±0.5032  PSNR=36.14  SSIM=0.9593  (14s)
+    w/o LocalRef   : fit=-71.3677±0.2541  PSNR=36.73  SSIM=0.9661  (5s)
+    E-MSSAO        : fit=-71.3471±0.3402  PSNR=35.84  SSIM=0.9576  (14s)
+
+  --- K=20 thresholds ---
+    MS-SAO         : fit=-83.2896±0.7420  PSNR=38.25  SSIM=0.9733  (6s)
+    w/o HistInit   : fit=-84.9136±0.1308  PSNR=38.85  SSIM=0.9781  (21s)
+    w/o Valley     : fit=-84.5985±0.4061  PSNR=38.77  SSIM=0.9778  (21s)
+    w/o Sort       : fit=-84.5667±0.3926  PSNR=39.78  SSIM=0.9820  (22s)
+    w/o LocalRef   : fit=-84.6110±0.2952  PSNR=39.55  SSIM=0.9824  (6s)
+    E-MSSAO        : fit=-84.6437±0.4317  PSNR=38.92  SSIM=0.9789  (21s)
+
+  --- K=25 thresholds ---
+    MS-SAO         : fit=-93.5383±1.0133  PSNR=40.36  SSIM=0.9849  (7s)
+    w/o HistInit   : fit=-95.5036±0.4704  PSNR=40.73  SSIM=0.9868  (30s)
+    w/o Valley     : fit=-95.4428±0.5868  PSNR=40.60  SSIM=0.9860  (30s)
+    w/o Sort       : fit=-95.1276±0.7949  PSNR=40.73  SSIM=0.9865  (28s)
+    w/o LocalRef   : fit=-95.5402±0.3740  PSNR=41.25  SSIM=0.9889  (6s)
+    E-MSSAO        : fit=-95.5466±0.5901  PSNR=40.59  SSIM=0.9863  (28s)
+
+Results saved to: E:\paper2\experiments\results\ablation_results.csv
+
+Wilcoxon Rank-Sum Tests (E-MSSAO vs ablation variants):
+  Airplane K= 5 vs          MS-SAO: p=1.0000 =
+  Airplane K= 5 vs    w/o HistInit: p=0.7055 =
+  Airplane K= 5 vs      w/o Valley: p=0.7055 =
+  Airplane K= 5 vs        w/o Sort: p=1.0000 =
+  Airplane K= 5 vs    w/o LocalRef: p=0.7624 =
+  Airplane K=10 vs          MS-SAO: p=0.0032 +
+  Airplane K=10 vs    w/o HistInit: p=0.8798 =
+  Airplane K=10 vs      w/o Valley: p=0.4963 =
+  Airplane K=10 vs        w/o Sort: p=0.0696 =
+  Airplane K=10 vs    w/o LocalRef: p=0.1988 =
+  Airplane K=15 vs          MS-SAO: p=0.0002 +
+  Airplane K=15 vs    w/o HistInit: p=0.9397 =
+  Airplane K=15 vs      w/o Valley: p=0.9097 =
+  Airplane K=15 vs        w/o Sort: p=0.0028 +
+  Airplane K=15 vs    w/o LocalRef: p=0.0588 =
+  Airplane K=20 vs          MS-SAO: p=0.0003 +
+  Airplane K=20 vs    w/o HistInit: p=0.7055 =
+  Airplane K=20 vs      w/o Valley: p=0.3643 =
+  Airplane K=20 vs        w/o Sort: p=0.2265 =
+  Airplane K=20 vs    w/o LocalRef: p=0.0052 +
+  Airplane K=25 vs          MS-SAO: p=0.0002 +
+  Airplane K=25 vs    w/o HistInit: p=0.1988 =
+  Airplane K=25 vs      w/o Valley: p=0.0012 +
+  Airplane K=25 vs        w/o Sort: p=0.0126 +
+  Airplane K=25 vs    w/o LocalRef: p=0.0015 +
+  Astronaut K= 5 vs          MS-SAO: p=0.4727 =
+  Astronaut K= 5 vs    w/o HistInit: p=0.7624 =
+  Astronaut K= 5 vs      w/o Valley: p=1.0000 =
+  Astronaut K= 5 vs        w/o Sort: p=0.3847 =
+  Astronaut K= 5 vs    w/o LocalRef: p=0.3643 =
+  Astronaut K=10 vs          MS-SAO: p=0.2899 =
+  Astronaut K=10 vs    w/o HistInit: p=0.5453 =
+  Astronaut K=10 vs      w/o Valley: p=0.9397 =
+  Astronaut K=10 vs        w/o Sort: p=0.5453 =
+  Astronaut K=10 vs    w/o LocalRef: p=1.0000 =
+  Astronaut K=15 vs          MS-SAO: p=0.0015 +
+  Astronaut K=15 vs    w/o HistInit: p=0.9397 =
+  Astronaut K=15 vs      w/o Valley: p=0.9397 =
+  Astronaut K=15 vs        w/o Sort: p=0.1306 =
+  Astronaut K=15 vs    w/o LocalRef: p=0.6501 =
+  Astronaut K=20 vs          MS-SAO: p=0.0004 +
+  Astronaut K=20 vs    w/o HistInit: p=0.1306 =
+  Astronaut K=20 vs      w/o Valley: p=0.9097 =
+  Astronaut K=20 vs        w/o Sort: p=0.1405 =
+  Astronaut K=20 vs    w/o LocalRef: p=0.0343 +
+  Astronaut K=25 vs          MS-SAO: p=0.0002 +
+  Astronaut K=25 vs    w/o HistInit: p=0.4497 =
+  Astronaut K=25 vs      w/o Valley: p=0.6501 =
+  Astronaut K=25 vs        w/o Sort: p=0.0890 =
+  Astronaut K=25 vs    w/o LocalRef: p=0.0003 +
+  Baboon K= 5 vs          MS-SAO: p=0.2413 =
+  Baboon K= 5 vs    w/o HistInit: p=0.9698 =
+  Baboon K= 5 vs      w/o Valley: p=0.7055 =
+  Baboon K= 5 vs        w/o Sort: p=0.4274 =
+  Baboon K= 5 vs    w/o LocalRef: p=0.2413 =
+  Baboon K=10 vs          MS-SAO: p=0.0007 +
+  Baboon K=10 vs    w/o HistInit: p=0.8501 =
+  Baboon K=10 vs      w/o Valley: p=0.7055 =
+  Baboon K=10 vs        w/o Sort: p=0.0091 +
+  Baboon K=10 vs    w/o LocalRef: p=0.1306 =
+  Baboon K=15 vs          MS-SAO: p=0.0156 +
+  Baboon K=15 vs    w/o HistInit: p=0.4963 =
+  Baboon K=15 vs      w/o Valley: p=0.1405 =
+  Baboon K=15 vs        w/o Sort: p=0.2123 =
+  Baboon K=15 vs    w/o LocalRef: p=0.0963 =
+  Baboon K=20 vs          MS-SAO: p=0.0002 +
+  Baboon K=20 vs    w/o HistInit: p=0.1124 =
+  Baboon K=20 vs      w/o Valley: p=0.1212 =
+  Baboon K=20 vs        w/o Sort: p=0.0065 +
+  Baboon K=20 vs    w/o LocalRef: p=0.0007 +
+  Baboon K=25 vs          MS-SAO: p=0.0233 +
+  Baboon K=25 vs    w/o HistInit: p=0.8798 =
+  Baboon K=25 vs      w/o Valley: p=0.0008 +
+  Baboon K=25 vs        w/o Sort: p=0.0963 =
+  Baboon K=25 vs    w/o LocalRef: p=0.0032 +
+  Brick K= 5 vs          MS-SAO: p=0.4497 =
+  Brick K= 5 vs    w/o HistInit: p=1.0000 =
+  Brick K= 5 vs      w/o Valley: p=1.0000 =
+  Brick K= 5 vs        w/o Sort: p=1.0000 =
+  Brick K= 5 vs    w/o LocalRef: p=1.0000 =
+  Brick K=10 vs          MS-SAO: p=0.7055 =
+  Brick K=10 vs    w/o HistInit: p=0.4963 =
+  Brick K=10 vs      w/o Valley: p=0.8798 =
+  Brick K=10 vs        w/o Sort: p=0.5708 =
+  Brick K=10 vs    w/o LocalRef: p=0.4497 =
+  Brick K=15 vs          MS-SAO: p=0.0015 +
+  Brick K=15 vs    w/o HistInit: p=0.4057 =
+  Brick K=15 vs      w/o Valley: p=0.0539 =
+  Brick K=15 vs        w/o Sort: p=0.4963 =
+  Brick K=15 vs    w/o LocalRef: p=0.8206 =
+  Brick K=20 vs          MS-SAO: p=0.0102 +
+  Brick K=20 vs    w/o HistInit: p=0.5708 =
+  Brick K=20 vs      w/o Valley: p=0.0257 +
+  Brick K=20 vs        w/o Sort: p=0.7624 =
+  Brick K=20 vs    w/o LocalRef: p=0.1509 =
+  Brick K=25 vs          MS-SAO: p=0.0233 +
+  Brick K=25 vs    w/o HistInit: p=0.5967 =
+  Brick K=25 vs      w/o Valley: p=0.2568 =
+  Brick K=25 vs        w/o Sort: p=0.8206 =
+  Brick K=25 vs    w/o LocalRef: p=0.1736 =
+  Cameraman K= 5 vs          MS-SAO: p=0.2568 =
+  Cameraman K= 5 vs    w/o HistInit: p=0.7055 =
+  Cameraman K= 5 vs      w/o Valley: p=0.4497 =
+  Cameraman K= 5 vs        w/o Sort: p=0.4497 =
+  Cameraman K= 5 vs    w/o LocalRef: p=0.4497 =
+  Cameraman K=10 vs          MS-SAO: p=0.2265 =
+  Cameraman K=10 vs    w/o HistInit: p=0.3075 =
+  Cameraman K=10 vs      w/o Valley: p=0.2899 =
+  Cameraman K=10 vs        w/o Sort: p=0.0890 =
+  Cameraman K=10 vs    w/o LocalRef: p=0.0821 =
+  Cameraman K=15 vs          MS-SAO: p=0.0015 +
+  Cameraman K=15 vs    w/o HistInit: p=0.3643 =
+  Cameraman K=15 vs      w/o Valley: p=0.0494 +
+  Cameraman K=15 vs        w/o Sort: p=0.8501 =
+  Cameraman K=15 vs    w/o LocalRef: p=0.0821 =
+  Cameraman K=20 vs          MS-SAO: p=0.0004 +
+  Cameraman K=20 vs    w/o HistInit: p=0.9397 =
+  Cameraman K=20 vs      w/o Valley: p=0.0640 =
+  Cameraman K=20 vs        w/o Sort: p=0.1405 =
+  Cameraman K=20 vs    w/o LocalRef: p=0.1306 =
+  Cameraman K=25 vs          MS-SAO: p=0.0002 +
+  Cameraman K=25 vs    w/o HistInit: p=0.8206 =
+  Cameraman K=25 vs      w/o Valley: p=0.0343 +
+  Cameraman K=25 vs        w/o Sort: p=0.2413 =
+  Cameraman K=25 vs    w/o LocalRef: p=0.4497 =
+  Chelsea K= 5 vs          MS-SAO: p=0.7055 =
+  Chelsea K= 5 vs    w/o HistInit: p=0.2899 =
+  Chelsea K= 5 vs      w/o Valley: p=0.7624 =
+  Chelsea K= 5 vs        w/o Sort: p=0.3643 =
+  Chelsea K= 5 vs    w/o LocalRef: p=0.8798 =
+  Chelsea K=10 vs          MS-SAO: p=0.0019 +
+  Chelsea K=10 vs    w/o HistInit: p=0.3075 =
+  Chelsea K=10 vs      w/o Valley: p=0.8798 =
+  Chelsea K=10 vs        w/o Sort: p=0.0173 +
+  Chelsea K=10 vs    w/o LocalRef: p=0.0058 +
+  Chelsea K=15 vs          MS-SAO: p=0.0012 +
+  Chelsea K=15 vs    w/o HistInit: p=0.3447 =
+  Chelsea K=15 vs      w/o Valley: p=0.1736 =
+  Chelsea K=15 vs        w/o Sort: p=0.2123 =
+  Chelsea K=15 vs    w/o LocalRef: p=0.0012 +
+  Chelsea K=20 vs          MS-SAO: p=0.0025 +
+  Chelsea K=20 vs    w/o HistInit: p=0.2568 =
+  Chelsea K=20 vs      w/o Valley: p=0.0019 +
+  Chelsea K=20 vs        w/o Sort: p=0.1306 =
+  Chelsea K=20 vs    w/o LocalRef: p=0.0015 +
+  Chelsea K=25 vs          MS-SAO: p=0.0025 +
+  Chelsea K=25 vs    w/o HistInit: p=0.1988 =
+  Chelsea K=25 vs      w/o Valley: p=0.0022 +
+  Chelsea K=25 vs        w/o Sort: p=0.0233 +
+  Chelsea K=25 vs    w/o LocalRef: p=0.0019 +
+  Coffee K= 5 vs          MS-SAO: p=0.1124 =
+  Coffee K= 5 vs    w/o HistInit: p=0.6232 =
+  Coffee K= 5 vs      w/o Valley: p=0.7913 =
+  Coffee K= 5 vs        w/o Sort: p=0.2123 =
+  Coffee K= 5 vs    w/o LocalRef: p=0.1736 =
+  Coffee K=10 vs          MS-SAO: p=0.3643 =
+  Coffee K=10 vs    w/o HistInit: p=0.8501 =
+  Coffee K=10 vs      w/o Valley: p=0.7624 =
+  Coffee K=10 vs        w/o Sort: p=0.6232 =
+  Coffee K=10 vs    w/o LocalRef: p=0.6232 =
+  Coffee K=15 vs          MS-SAO: p=0.0494 +
+  Coffee K=15 vs    w/o HistInit: p=0.0494 -
+  Coffee K=15 vs      w/o Valley: p=0.9097 =
+  Coffee K=15 vs        w/o Sort: p=0.4963 =
+  Coffee K=15 vs    w/o LocalRef: p=0.0284 -
+  Coffee K=20 vs          MS-SAO: p=0.0007 +
+  Coffee K=20 vs    w/o HistInit: p=1.0000 =
+  Coffee K=20 vs      w/o Valley: p=0.4274 =
+  Coffee K=20 vs        w/o Sort: p=0.2568 =
+  Coffee K=20 vs    w/o LocalRef: p=0.6501 =
+  Coffee K=25 vs          MS-SAO: p=0.0002 +
+  Coffee K=25 vs    w/o HistInit: p=0.1306 =
+  Coffee K=25 vs      w/o Valley: p=0.8798 =
+  Coffee K=25 vs        w/o Sort: p=0.2730 =
+  Coffee K=25 vs    w/o LocalRef: p=1.0000 =
+  Coins K= 5 vs          MS-SAO: p=0.2123 =
+  Coins K= 5 vs    w/o HistInit: p=0.4274 =
+  Coins K= 5 vs      w/o Valley: p=0.7055 =
+  Coins K= 5 vs        w/o Sort: p=0.0696 =
+  Coins K= 5 vs    w/o LocalRef: p=0.3643 =
+  Coins K=10 vs          MS-SAO: p=0.0452 +
+  Coins K=10 vs    w/o HistInit: p=0.5205 =
+  Coins K=10 vs      w/o Valley: p=0.9097 =
+  Coins K=10 vs        w/o Sort: p=0.0343 +
+  Coins K=10 vs    w/o LocalRef: p=0.4274 =
+  Coins K=15 vs          MS-SAO: p=0.0002 +
+  Coins K=15 vs    w/o HistInit: p=0.0284 +
+  Coins K=15 vs      w/o Valley: p=0.8501 =
+  Coins K=15 vs        w/o Sort: p=0.0696 =
+  Coins K=15 vs    w/o LocalRef: p=0.1736 =
+  Coins K=20 vs          MS-SAO: p=0.0002 +
+  Coins K=20 vs    w/o HistInit: p=0.5967 =
+  Coins K=20 vs      w/o Valley: p=0.2568 =
+  Coins K=20 vs        w/o Sort: p=0.4274 =
+  Coins K=20 vs    w/o LocalRef: p=0.0032 +
+  Coins K=25 vs          MS-SAO: p=0.0002 +
+  Coins K=25 vs    w/o HistInit: p=0.1306 =
+  Coins K=25 vs      w/o Valley: p=0.4727 =
+  Coins K=25 vs        w/o Sort: p=0.0233 +
+  Coins K=25 vs    w/o LocalRef: p=0.0005 +
+  HubbleDF K= 5 vs          MS-SAO: p=0.3258 =
+  HubbleDF K= 5 vs    w/o HistInit: p=0.2568 =
+  HubbleDF K= 5 vs      w/o Valley: p=0.7913 =
+  HubbleDF K= 5 vs        w/o Sort: p=0.7913 =
+  HubbleDF K= 5 vs    w/o LocalRef: p=1.0000 =
+  HubbleDF K=10 vs          MS-SAO: p=0.0126 +
+  HubbleDF K=10 vs    w/o HistInit: p=0.0696 =
+  HubbleDF K=10 vs      w/o Valley: p=0.7913 =
+  HubbleDF K=10 vs        w/o Sort: p=0.5967 =
+  HubbleDF K=10 vs    w/o LocalRef: p=0.0413 -
+  HubbleDF K=15 vs          MS-SAO: p=0.0015 +
+  HubbleDF K=15 vs    w/o HistInit: p=0.3075 =
+  HubbleDF K=15 vs      w/o Valley: p=0.9397 =
+  HubbleDF K=15 vs        w/o Sort: p=0.0696 =
+  HubbleDF K=15 vs    w/o LocalRef: p=0.8206 =
+  HubbleDF K=20 vs          MS-SAO: p=0.0002 +
+  HubbleDF K=20 vs    w/o HistInit: p=0.5453 =
+  HubbleDF K=20 vs      w/o Valley: p=0.5205 =
+  HubbleDF K=20 vs        w/o Sort: p=0.1509 =
+  HubbleDF K=20 vs    w/o LocalRef: p=0.9397 =
+  HubbleDF K=25 vs          MS-SAO: p=0.0002 +
+  HubbleDF K=25 vs    w/o HistInit: p=0.7624 =
+  HubbleDF K=25 vs      w/o Valley: p=0.6232 =
+  HubbleDF K=25 vs        w/o Sort: p=0.0012 +
+  HubbleDF K=25 vs    w/o LocalRef: p=0.0032 +
+  Moon K= 5 vs          MS-SAO: p=0.0640 =
+  Moon K= 5 vs    w/o HistInit: p=0.9097 =
+  Moon K= 5 vs      w/o Valley: p=0.8206 =
+  Moon K= 5 vs        w/o Sort: p=0.4963 =
+  Moon K= 5 vs    w/o LocalRef: p=0.6232 =
+  Moon K=10 vs          MS-SAO: p=0.5453 =
+  Moon K=10 vs    w/o HistInit: p=0.8798 =
+  Moon K=10 vs      w/o Valley: p=0.6776 =
+  Moon K=10 vs        w/o Sort: p=0.1859 =
+  Moon K=10 vs    w/o LocalRef: p=0.2899 =
+  Moon K=15 vs          MS-SAO: p=0.0019 +
+  Moon K=15 vs    w/o HistInit: p=0.4057 =
+  Moon K=15 vs      w/o Valley: p=0.2899 =
+  Moon K=15 vs        w/o Sort: p=0.4727 =
+  Moon K=15 vs    w/o LocalRef: p=0.4963 =
+  Moon K=20 vs          MS-SAO: p=0.0007 +
+  Moon K=20 vs    w/o HistInit: p=0.1736 =
+  Moon K=20 vs      w/o Valley: p=0.8206 =
+  Moon K=20 vs        w/o Sort: p=0.5205 =
+  Moon K=20 vs    w/o LocalRef: p=0.7624 =
+  Moon K=25 vs          MS-SAO: p=0.0005 +
+  Moon K=25 vs    w/o HistInit: p=1.0000 =
+  Moon K=25 vs      w/o Valley: p=0.8798 =
+  Moon K=25 vs        w/o Sort: p=0.1988 =
+  Moon K=25 vs    w/o LocalRef: p=0.8206 =
+
+  Summary (E-MSSAO vs each variant):
+    vs MS-SAO         : 35W / 15T / 0L (total 50)
+    vs w/o HistInit   : 1W / 48T / 1L (total 50)
+    vs w/o Valley     : 7W / 43T / 0L (total 50)
+    vs w/o Sort       : 9W / 41T / 0L (total 50)
+    vs w/o LocalRef   : 13W / 35T / 2L (total 50)
+
+  Average Rank Across All Configurations:
+          Algorithm  Avg Rank                  Interpretation
+    ----------------------------------------------------------
+            E-MSSAO      2.40                  Full algorithm
+       w/o HistInit      2.46       Contribution of Hist Init
+       w/o LocalRef      3.08  Contribution of Local Refinement
+         w/o Valley      3.48   Contribution of Valley Escape
+           w/o Sort      4.10     Contribution of Sort Repair
+             MS-SAO      5.48      Baseline (no enhancements)
+Figure saved: E:\paper2\experiments\figures\ablation_heatmap.png
+
+======================================================================
+ABLATION STUDY COMPLETED!
+======================================================================

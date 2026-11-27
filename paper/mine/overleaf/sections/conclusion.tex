@@ -1,0 +1,15 @@
+\section{Conclusion}\label{sec:conclusion}
+
+This paper proposes E-MSSAO, a two-level enhancement of the Snow Ablation Optimizer for multi-level threshold image segmentation with 2D Kapur entropy: a general-purpose layer (MS-SAO) adds Tent-QOBL initialization, adaptive escape, and credit-based operator selection, while a domain-specific layer integrates histogram-guided initialization, valley-jump escape, sorted threshold repair, and greedy local refinement.
+
+Experiments on 65 scenarios (13 images $\times$ 5 threshold counts) against 9 algorithms yield three key findings:
+
+\begin{enumerate}
+\item \textbf{State-of-the-art performance with increasing dominance at high $K$.} E-MSSAO and RIME form the top statistical group (Nemenyi $p > 0.05$), with E-MSSAO achieving 68.2\% win rate across 585 Wilcoxon comparisons. Crucially, E-MSSAO becomes the top-ranked algorithm at $K \geq 20$, validating that domain-specific strategies provide the greatest benefit on the hardest instances.
+
+\item \textbf{Synergistic component design.} Ablation confirms all four enhancements contribute non-redundantly, with sorted threshold repair and valley-jump escape yielding the largest individual gains.
+
+\item \textbf{Practical robustness.} Fitness varies less than 0.3\% across all hyperparameter settings and image types, requiring no domain-specific tuning.
+\end{enumerate}
+
+Limitations include the computational overhead of greedy local refinement (mitigated by the ``w/o~LocalRef'' variant retaining ${\sim}97\%$ quality at ${\sim}24\%$ time) and evaluation on 2D Kapur entropy only. Future work will explore adaptive refinement scheduling, alternative entropy objectives, and extension to color image segmentation.

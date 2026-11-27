@@ -1,0 +1,31 @@
+
+KEY FINDINGS FOR R2-1 RESPONSE:
+
+1. TIME DECOMPOSITION:
+   - The 3.8x overhead comes almost entirely from greedy local refinement.
+   - w/o LocalRef runs in 3.9-6.7s (comparable to MS-SAO's 3.8-6.7s).
+   - E-MSSAO runs in 6.1-28.1s.
+   - The other three enhancements (HistInit, Valley, Sort) add negligible time.
+
+2. PRECISION-EFFICIENCY TRADEOFF:
+   - At K=5: Delta = 0.01, overhead = 1.6x → NOT justified (minimal gain)
+   - At K=10: Delta = 0.01, overhead = 2.2x → marginal
+   - At K=15: Delta = 0.08, overhead = 2.7x → moderate gain
+   - At K=20: Delta = 0.29, overhead = 3.5x → significant gain
+   - At K=25: Delta = 0.78, overhead = 4.2x → LARGE gain
+   → The fitness improvement SCALES with K, while the speedup ratio is roughly constant.
+   → At high K, the tradeoff is clearly favorable.
+
+3. PRACTICAL ARGUMENT:
+   - Even at K=25, E-MSSAO takes ~28s per image (averaged over ablation setup).
+   - In the main experiment (pop=30, iter=500), it takes ~67s at K=25.
+   - This is under 2 minutes, practically acceptable for offline segmentation.
+
+4. LIGHTWEIGHT ALTERNATIVE:
+   - "w/o LocalRef" provides ~97% of E-MSSAO's quality at ~24% of the time.
+   - This variant can be recommended for time-sensitive applications.
+
+RECOMMENDED PAPER ADDITIONS:
+- Add a "Time_s" column to the ablation table (Table 4)
+- Add a paragraph in Section 4.2 discussing the efficiency-precision tradeoff
+- Mention "w/o LocalRef" as a practical lightweight alternative

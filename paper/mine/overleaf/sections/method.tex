@@ -1,0 +1,84 @@
+\section{Proposed E-MSSAO Algorithm}\label{sec:method}
+
+\subsection{Background and Motivation}\label{sec:background}
+
+\subsubsection{Snow Ablation Optimizer (SAO)}
+SAO~\cite{deng2023} is a physics-inspired metaheuristic that models snow sublimation and melting. It dynamically splits a population of $N$ individuals into exploration ($N_1$) and exploitation ($N_2 = N - N_1$) subgroups, with $N_1$ decreasing linearly over iterations to shift from global search to local refinement.
+
+\subsubsection{Multi-Strategy Snow Ablation Optimizer (MS-SAO)}
+We first propose MS-SAO as a general-purpose enhancement of SAO with three mechanisms: (1)~Tent chaotic map and quasi-opposition-based learning (QOBL) for improved initialization diversity; (2)~stagnation-triggered adaptive escape via L\'{e}vy flight and DE mutation, with escape probability increasing proportionally with stagnation duration; and (3)~sliding-window credit assignment that adapts operator selection probabilities based on recent performance. MS-SAO preserves SAO's original operators as default and only activates escape strategies during stagnation, ensuring zero performance degradation on easy problems.
+
+\subsubsection{Domain-Specific Challenges}
+When applied to multi-level image thresholding with 2D Kapur entropy, MS-SAO faces three challenges not addressed by its general-purpose mechanisms: \textbf{(C1) Blind initialization} --- random or chaotic initialization ignores the strong correlation between optimal thresholds and histogram structure; valleys between histogram peaks are natural class boundaries that should inform the starting population. \textbf{(C2) Permutation redundancy} --- any permutation of a threshold vector yields an identical segmentation, yet generic optimizers treat all $K!$ permutations as distinct solutions, inflating the search space dramatically. \textbf{(C3) Near-optimal plateaus} --- for high $K$ ($\geq 20$), the 2D entropy landscape contains extensive near-optimal plateaus where solutions differ by only 1--2 gray levels; global search operators lack the precision to navigate these regions.
+
+E-MSSAO addresses C1--C3 by integrating four problem-specific strategies into the MS-SAO framework, as shown in Algorithm~\ref{alg:emssao} and Fig.~\ref{fig:architecture}. The key design principle is to inject domain knowledge from the image histogram into initialization, escape, constraint handling, and local search --- without modifying the core SAO operators.
+
+\begin{algorithm}[!htbp]
+\caption{E-MSSAO}\label{alg:emssao}
+\begin{algorithmic}[1]
+\Require fitness $f$, dimension $K$, bounds $[0,255]^K$, pop size $N$, max iter $T_{\max}$, histogram $h$
+\Ensure best threshold vector $\mathbf{t}^*$, best fitness $f^*$
+\State Analyze $h \to$ candidate set $\mathcal{C}$ (valleys + peak midpoints) \Comment{Sec.~\ref{sec:histinit}}
+\State Init pool: $P_{\text{hist}}(N, \mathcal{C}) \cup P_{\text{tent}}(N) \cup P_{\text{qobl}}(N)$ \Comment{Sec.~\ref{sec:histinit}}
+\State Evaluate $3N$ individuals; select best $N \to \mathbf{X}$; apply sorted repair \Comment{Sec.~\ref{sec:sortrepair}}
+\For{$t = 1$ to $T_{\max}$}
+  \State $N_1 \gets \lfloor N \cdot (1 - t/T_{\max}) \rfloor$; compute $p_{\text{esc}}$ from stagnation
+  \For{$i = 1$ to $N_1$} \Comment{exploration}
+    \If{$\text{rand} < p_{\text{esc}}$}
+      \State Select escape $\in \{\text{L\'{e}vy},\, \text{DE},\, \text{Valley-jump}\}$ \Comment{Sec.~\ref{sec:valleyjump}}
+    \Else
+      \State Apply SAO exploration operator
+    \EndIf
+  \EndFor
+  \For{$i = N_1{+}1$ to $N$} \Comment{exploitation}
+    \State Apply SAO exploitation operator
+  \EndFor
+  \State Apply sorted repair to all $\mathbf{x}_i'$; evaluate; greedy update \Comment{Sec.~\ref{sec:sortrepair}}
+  \State Update escape credits and stagnation counter
+  \State $\mathbf{x}_{\text{best}} \gets \textsc{GreedyLocalRefine}(\mathbf{x}_{\text{best}})$ \Comment{Sec.~\ref{sec:localrefine}}
+\EndFor
+\State \Return $\mathbf{t}^* = \mathbf{x}_{\text{best}},\; f^*$
+\end{algorithmic}
+\end{algorithm}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{figures/fig5.pdf}
+\caption{Architecture of E-MSSAO. Colors distinguish components by origin: \textcolor{blue}{blue} = SAO original operators, \textcolor{green}{green} = MS-SAO general-purpose enhancements, \textcolor{red}{red} = E-MSSAO domain-specific strategies. Labels C1--C3 refer to the challenges defined in Section~\ref{sec:background}.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Histogram-Guided Initialization}\label{sec:histinit}
+
+The first enhancement exploits the structural information in the image's 1D gray-level histogram to generate informed initial solutions. The histogram is smoothed with a Gaussian kernel of width~$\sigma$ (default $\sigma = 5$) to suppress noise while preserving significant modes. Local minima (valleys) and local maxima (peaks) of the smoothed histogram are then identified. Valleys represent natural boundaries between gray-level classes and are direct candidates for threshold positions. Additionally, midpoints between consecutive peaks are computed as supplementary candidates, capturing boundaries in regions where valleys may be shallow. The combined candidate set~$\mathcal{C}$ is:
+\begin{equation}\label{eq:candidates}
+\mathcal{C} = \{v_1, v_2, \ldots\} \cup \left\{\left\lfloor \frac{p_i + p_{i+1}}{2} \right\rfloor : i = 1, \ldots, n_p - 1 \right\},
+\end{equation}
+where $\{v_j\}$ are valley positions and $\{p_i\}$ are peak positions. For initialization, $N$ individuals are generated by randomly sampling $K$ candidates from $\mathcal{C}$ with Gaussian perturbation $\mathcal{N}(0, \sigma_{\text{init}})$, $\sigma_{\text{init}} = 3.0$. These are pooled with $N$ Tent chaotic and $N$ QOBL individuals; the best $N$ from the combined $3N$ pool form the initial population.
+
+\subsection{Valley-Jump Escape Operator}\label{sec:valleyjump}
+
+MS-SAO provides two domain-agnostic escape operators (L\'{e}vy flight and DE mutation). E-MSSAO introduces a third operator --- \emph{valley-jump} --- that leverages histogram structure to guide escape from local optima. When selected for individual $\mathbf{x}_i$, a random subset of $\lceil K/3 \rceil$ dimensions is chosen, and each selected dimension~$d$ is redirected to a randomly chosen candidate position from~$\mathcal{C}$ with small Gaussian perturbation:
+\begin{equation}\label{eq:valleyjump}
+x_{i,d}' = c_{\text{rand}} + \mathcal{N}(0, \sigma_{\text{esc}}),\quad c_{\text{rand}} \sim \text{Uniform}(\mathcal{C}),
+\end{equation}
+where $\sigma_{\text{esc}} = 2.0$. The remaining dimensions are left unchanged, preserving useful information while injecting histogram-informed diversity. The three escape operators (L\'{e}vy, DE, valley-jump) compete under the credit assignment system described in Section~\ref{sec:background}, allowing adaptive selection of the most effective mechanism.
+
+\subsection{Sorted Threshold Repair}\label{sec:sortrepair}
+
+A valid segmentation requires thresholds in strictly ascending order: $t_1 < t_2 < \cdots < t_K$. Without this constraint, the search space contains $K!$ equivalent permutations of each functionally distinct solution (e.g., $25! \approx 1.55 \times 10^{25}$ for $K = 25$). E-MSSAO enforces this constraint by applying a deterministic repair operator after every position update:
+\begin{equation}\label{eq:repair}
+\mathbf{x}_i \leftarrow \text{sort}(\text{clip}(\mathbf{x}_i, 0, 255)).
+\end{equation}
+This eliminates the permutation redundancy entirely, reducing the effective search space by a factor of $K!$. Although conceptually simple, this operator has a significant impact on convergence speed, as the ablation study (Section~\ref{sec:ablation}) confirms.
+
+\subsection{Greedy Local Refinement}\label{sec:localrefine}
+
+To address the near-optimal plateau challenge (C3), E-MSSAO applies a lightweight greedy local search to the global best solution $\mathbf{x}_{\text{best}}$ at the end of each iteration. The refinement sequentially perturbs each dimension $d \in \{1, \ldots, K\}$ by small offsets $\delta \in \{-2, -1, +1, +2\}$ gray levels:
+\begin{equation}\label{eq:refine}
+\tilde{x}_d = x_{\text{best},d} + \delta,\quad \tilde{\mathbf{x}} = \text{repair}(x_{\text{best},1}, \ldots, \tilde{x}_d, \ldots, x_{\text{best},K}).
+\end{equation}
+If $f(\tilde{\mathbf{x}}) < f(\mathbf{x}_{\text{best}})$, the improvement is accepted immediately, and subsequent perturbations operate on the updated solution. This single-pass refinement requires at most $4K$ additional fitness evaluations per iteration. The perturbation range of $\pm 2$ gray levels is deliberately narrow: sufficient to fine-tune threshold positions on near-optimal plateaus without disrupting the global search structure.
+
+\subsubsection{Computational Overhead}
+The total fitness evaluations of E-MSSAO are $\text{FE} = 3N + T_{\max} \cdot (N + 4K)$, compared to MS-SAO's $3N + T_{\max} \cdot N$. The per-iteration overhead ratio is $(N + 4K)/N$: $1.7\times$ at $K{=}5$ and $4.3\times$ at $K{=}25$ (with $N{=}30$). The efficiency--quality trade-off is analyzed in Section~\ref{sec:experiments}.

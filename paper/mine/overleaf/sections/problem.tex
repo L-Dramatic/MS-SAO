@@ -1,0 +1,31 @@
+\section{Problem Formulation}\label{sec:problem}
+
+\subsection{Multi-Level Image Thresholding}\label{sec:thresholding}
+
+Given a grayscale image $I$ with $L$ gray levels ($L = 256$), the multi-level thresholding problem seeks $K$ threshold values $\mathbf{t} = (t_1, t_2, \ldots, t_K)$, $0 < t_1 < t_2 < \cdots < t_K < L$, that partition the pixels into $K + 1$ disjoint classes:
+\begin{equation}\label{eq:classes}
+C_0 = [0, t_1),\quad C_1 = [t_1, t_2),\quad \ldots,\quad C_K = [t_K, L).
+\end{equation}
+Among threshold selection criteria, we adopt Kapur's entropy~\cite{kapur1985} over Otsu's between-class variance~\cite{otsu1979} for its effectiveness in preserving structural details. The standard 1D Kapur entropy maximizes the sum of per-class entropies computed from the marginal gray-level histogram. However, 1D methods discard spatial information and are susceptible to noise~\cite{abutaleb1989}. To address this, we employ the 2D formulation described below.
+
+\subsection{2D Kapur's Entropy}\label{sec:kapur2d}
+
+To incorporate spatial context, we adopt the 2D formulation based on the joint histogram of pixel gray level and local neighborhood average~\cite{abutaleb1989}. For each pixel at position $(x, y)$, two attributes are considered: its gray level $g(x, y)$ and the average gray level $\bar{g}(x, y)$ computed over a local $w \times w$ neighborhood (we use $w = 3$):
+\begin{equation}\label{eq:neighbor}
+\bar{g}(x, y) = \frac{1}{w^2} \sum_{(x', y') \in \Omega(x,y)} g(x', y'),
+\end{equation}
+where $\Omega(x,y)$ denotes the set of pixels in the $w \times w$ neighborhood centered at $(x, y)$. The 2D joint histogram $H_{2D}(i, j)$ records the normalized frequency of pixels with gray level~$i$ and neighborhood average~$j$, forming an $L \times L$ matrix that encodes spatial co-occurrence patterns.
+
+Given threshold vector~$\mathbf{t}$, the 2D histogram is partitioned into $K + 1$ diagonal blocks. The $k$-th block $B_k = \{(i, j) : i \in C_k,\, j \in C_k\}$ contains entries where both the pixel gray level and its neighborhood average fall within the same class range, representing spatially homogeneous regions. The 2D Kapur entropy is:
+\begin{equation}\label{eq:kapur2d}
+H_{\text{2D}}(\mathbf{t}) = \sum_{k=0}^{K} H_k^{(2D)},\quad H_k^{(2D)} = -\sum_{(i,j) \in B_k} \frac{H_{2D}(i,j)}{P_k^{(2D)}} \ln \frac{H_{2D}(i,j)}{P_k^{(2D)}},
+\end{equation}
+where $P_k^{(2D)} = \sum_{(i,j) \in B_k} H_{2D}(i,j)$ is the total probability mass within block~$B_k$.
+
+\subsection{Optimization Formulation}\label{sec:optform}
+
+The multi-level thresholding problem can now be cast as a $K$-dimensional continuous optimization problem. Since all optimizers in this study follow a minimization convention, we define the fitness function as the negative 2D Kapur entropy:
+\begin{equation}\label{eq:fitness}
+\min_{\mathbf{t}} \quad f(\mathbf{t}) = -H_{\text{2D}}(\mathbf{t}),\quad \text{s.t.} \quad 0 \leq t_k \leq 255,\;\; k = 1, \ldots, K,
+\end{equation}
+where the box constraint $[0, 255]$ is relaxed for the optimizer and the strict ascending order $t_1 < t_2 < \cdots < t_K$ is enforced by the sorted repair operator (Section~\ref{sec:sortrepair}). The search space grows exponentially with~$K$, and the 2D entropy landscape is highly multimodal, motivating the metaheuristic approach presented in the next section.

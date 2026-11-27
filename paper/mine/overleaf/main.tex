@@ -1,0 +1,58 @@
+% main.tex — E-MSSAO paper for ICIC 2026, LNCS format
+\documentclass[runningheads]{llncs}
+
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage[colorlinks,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{placeins}
+
+% Springer eBook style for URLs (recommended by template)
+%\usepackage{color}
+%\renewcommand\UrlFont{\color{blue}\rmfamily}
+%\urlstyle{rm}
+
+\begin{document}
+
+\title{E-MSSAO: Enhanced Multi-Strategy Snow Ablation Optimizer for Multi-Level Threshold Image Segmentation Using 2D Kapur Entropy}
+
+\titlerunning{E-MSSAO for Multi-Level Threshold Image Segmentation}
+
+%%% Double-blind review: author information hidden %%%
+%%% Uncomment and fill in for camera-ready version  %%%
+%\author{First Author\inst{1} \and Second Author\inst{2}}
+%\authorrunning{F. Author et al.}
+%\institute{University Name, City, Country
+%\email{author@example.com}}
+
+\author{Anonymous Author(s)}
+\authorrunning{Anonymous}
+\institute{Anonymous Institution}
+
+\maketitle
+
+\begin{abstract}
+Multi-level threshold image segmentation requires determining $K$ optimal thresholds to partition an image into $K{+}1$ homogeneous regions. As $K$ grows, the search space expands exponentially, necessitating metaheuristic optimization; yet existing approaches treat this as a generic problem without exploiting the structural information inherent in image histograms. This paper first proposes MS-SAO (Multi-Strategy Snow Ablation Optimizer), a general-purpose enhancement of SAO incorporating Tent-QOBL initialization, stagnation-triggered adaptive escape, and credit-based operator selection, and then develops E-MSSAO (Enhanced MS-SAO), a problem-specific variant that integrates four domain-aware strategies---histogram-guided initialization, valley-jump escape, sorted threshold repair, and greedy local refinement---tailored to 2D Kapur entropy, which captures spatial context via a pixel--neighborhood joint histogram. Comprehensive experiments on 13 images spanning standard, medical, and remote sensing domains with $K \in \{5,10,15,20,25\}$ compare E-MSSAO against 9 algorithms. E-MSSAO and RIME form the top statistical group (Nemenyi $p > 0.05$), while E-MSSAO achieves the best Friedman rank and absolute fitness at $K \geq 20$, demonstrating that domain-specific strategies provide the greatest advantage on the most challenging instances. Wilcoxon rank-sum tests yield 399 wins, 171 ties, and only 15 losses across 585 pairwise comparisons. Ablation and sensitivity analyses confirm the synergistic contribution of each component and robustness to hyperparameter choices across diverse image types.
+
+\keywords{Image segmentation \and Multi-level thresholding \and 2D Kapur entropy \and Snow ablation optimizer \and Metaheuristic optimization}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/conclusion}
+
+\begin{credits}
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{refs}
+
+\end{document}

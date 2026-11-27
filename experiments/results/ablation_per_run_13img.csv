@@ -1,0 +1,3901 @@
+Image,K,Algorithm,Run,Fitness
+Airplane,5,MS-SAO,1,-37.15454829
+Airplane,5,MS-SAO,2,-37.15454829
+Airplane,5,MS-SAO,3,-37.15454829
+Airplane,5,MS-SAO,4,-37.15454829
+Airplane,5,MS-SAO,5,-37.15454829
+Airplane,5,MS-SAO,6,-37.15454829
+Airplane,5,MS-SAO,7,-37.15454829
+Airplane,5,MS-SAO,8,-37.14934342
+Airplane,5,MS-SAO,9,-37.15454829
+Airplane,5,MS-SAO,10,-37.15454829
+Airplane,5,w/o HistInit,1,-37.15454829
+Airplane,5,w/o HistInit,2,-37.15454829
+Airplane,5,w/o HistInit,3,-37.15454829
+Airplane,5,w/o HistInit,4,-37.14934342
+Airplane,5,w/o HistInit,5,-37.15454829
+Airplane,5,w/o HistInit,6,-37.15454829
+Airplane,5,w/o HistInit,7,-37.15454829
+Airplane,5,w/o HistInit,8,-37.14934342
+Airplane,5,w/o HistInit,9,-37.15454829
+Airplane,5,w/o HistInit,10,-37.15454829
+Airplane,5,w/o Valley,1,-37.15454829
+Airplane,5,w/o Valley,2,-37.15454829
+Airplane,5,w/o Valley,3,-37.15454829
+Airplane,5,w/o Valley,4,-37.15454829
+Airplane,5,w/o Valley,5,-37.15454829
+Airplane,5,w/o Valley,6,-37.15454829
+Airplane,5,w/o Valley,7,-37.15454829
+Airplane,5,w/o Valley,8,-37.15454829
+Airplane,5,w/o Valley,9,-37.15454829
+Airplane,5,w/o Valley,10,-37.15454829
+Airplane,5,w/o Sort,1,-37.15454829
+Airplane,5,w/o Sort,2,-37.15454829
+Airplane,5,w/o Sort,3,-37.15454829
+Airplane,5,w/o Sort,4,-37.15454829
+Airplane,5,w/o Sort,5,-37.15454829
+Airplane,5,w/o Sort,6,-37.15454829
+Airplane,5,w/o Sort,7,-37.14934342
+Airplane,5,w/o Sort,8,-37.15454829
+Airplane,5,w/o Sort,9,-37.15454829
+Airplane,5,w/o Sort,10,-37.15454829
+Airplane,5,w/o LocalRef,1,-37.15454829
+Airplane,5,w/o LocalRef,2,-37.15454829
+Airplane,5,w/o LocalRef,3,-37.15454829
+Airplane,5,w/o LocalRef,4,-37.15234573
+Airplane,5,w/o LocalRef,5,-37.15454829
+Airplane,5,w/o LocalRef,6,-37.15234573
+Airplane,5,w/o LocalRef,7,-37.15454829
+Airplane,5,w/o LocalRef,8,-37.15454829
+Airplane,5,w/o LocalRef,9,-37.15454829
+Airplane,5,w/o LocalRef,10,-37.15454829
+Airplane,5,E-MSSAO,1,-37.15454829
+Airplane,5,E-MSSAO,2,-37.15454829
+Airplane,5,E-MSSAO,3,-37.15454829
+Airplane,5,E-MSSAO,4,-37.15454829
+Airplane,5,E-MSSAO,5,-37.14934342
+Airplane,5,E-MSSAO,6,-37.15454829
+Airplane,5,E-MSSAO,7,-37.15454829
+Airplane,5,E-MSSAO,8,-37.15454829
+Airplane,5,E-MSSAO,9,-37.15454829
+Airplane,5,E-MSSAO,10,-37.15454829
+Airplane,10,MS-SAO,1,-58.57174176
+Airplane,10,MS-SAO,2,-58.50658702
+Airplane,10,MS-SAO,3,-58.55703004
+Airplane,10,MS-SAO,4,-58.54904666
+Airplane,10,MS-SAO,5,-58.65125114
+Airplane,10,MS-SAO,6,-58.30322415
+Airplane,10,MS-SAO,7,-57.91668224
+Airplane,10,MS-SAO,8,-58.6061151
+Airplane,10,MS-SAO,9,-58.4374393
+Airplane,10,MS-SAO,10,-58.63101735
+Airplane,10,w/o HistInit,1,-58.64244672
+Airplane,10,w/o HistInit,2,-58.65125114
+Airplane,10,w/o HistInit,3,-58.65125114
+Airplane,10,w/o HistInit,4,-58.63458963
+Airplane,10,w/o HistInit,5,-58.5937631
+Airplane,10,w/o HistInit,6,-58.5937631
+Airplane,10,w/o HistInit,7,-58.6454956
+Airplane,10,w/o HistInit,8,-58.59946299
+Airplane,10,w/o HistInit,9,-58.65125114
+Airplane,10,w/o HistInit,10,-58.65125114
+Airplane,10,w/o Valley,1,-58.63617627
+Airplane,10,w/o Valley,2,-58.6454956
+Airplane,10,w/o Valley,3,-58.5937631
+Airplane,10,w/o Valley,4,-58.63458963
+Airplane,10,w/o Valley,5,-58.6454956
+Airplane,10,w/o Valley,6,-58.63458963
+Airplane,10,w/o Valley,7,-58.63458963
+Airplane,10,w/o Valley,8,-58.6454956
+Airplane,10,w/o Valley,9,-58.64364387
+Airplane,10,w/o Valley,10,-58.63617627
+Airplane,10,w/o Sort,1,-58.63121174
+Airplane,10,w/o Sort,2,-58.5937631
+Airplane,10,w/o Sort,3,-58.56717052
+Airplane,10,w/o Sort,4,-58.58383353
+Airplane,10,w/o Sort,5,-58.64364387
+Airplane,10,w/o Sort,6,-58.63121174
+Airplane,10,w/o Sort,7,-58.64653938
+Airplane,10,w/o Sort,8,-58.63121174
+Airplane,10,w/o Sort,9,-58.64653938
+Airplane,10,w/o Sort,10,-58.63158668
+Airplane,10,w/o LocalRef,1,-58.63010731
+Airplane,10,w/o LocalRef,2,-58.57719537
+Airplane,10,w/o LocalRef,3,-58.64970901
+Airplane,10,w/o LocalRef,4,-58.65125114
+Airplane,10,w/o LocalRef,5,-58.63588916
+Airplane,10,w/o LocalRef,6,-58.58251943
+Airplane,10,w/o LocalRef,7,-58.62107447
+Airplane,10,w/o LocalRef,8,-58.65125114
+Airplane,10,w/o LocalRef,9,-58.61944375
+Airplane,10,w/o LocalRef,10,-58.60799138
+Airplane,10,E-MSSAO,1,-58.63617627
+Airplane,10,E-MSSAO,2,-58.6454956
+Airplane,10,E-MSSAO,3,-58.5937631
+Airplane,10,E-MSSAO,4,-58.63458963
+Airplane,10,E-MSSAO,5,-58.6454956
+Airplane,10,E-MSSAO,6,-58.63458963
+Airplane,10,E-MSSAO,7,-58.65125114
+Airplane,10,E-MSSAO,8,-58.63617627
+Airplane,10,E-MSSAO,9,-58.64364387
+Airplane,10,E-MSSAO,10,-58.65125114
+Airplane,15,MS-SAO,1,-75.33965984
+Airplane,15,MS-SAO,2,-75.75367095
+Airplane,15,MS-SAO,3,-75.51914862
+Airplane,15,MS-SAO,4,-75.74798715
+Airplane,15,MS-SAO,5,-74.76388769
+Airplane,15,MS-SAO,6,-75.38401287
+Airplane,15,MS-SAO,7,-75.7960933
+Airplane,15,MS-SAO,8,-75.49246623
+Airplane,15,MS-SAO,9,-75.5769805
+Airplane,15,MS-SAO,10,-75.15379793
+Airplane,15,w/o HistInit,1,-75.92667488
+Airplane,15,w/o HistInit,2,-75.90786532
+Airplane,15,w/o HistInit,3,-75.8784029
+Airplane,15,w/o HistInit,4,-75.93546085
+Airplane,15,w/o HistInit,5,-75.86158396
+Airplane,15,w/o HistInit,6,-75.86604518
+Airplane,15,w/o HistInit,7,-75.83283487
+Airplane,15,w/o HistInit,8,-75.92809129
+Airplane,15,w/o HistInit,9,-75.65119247
+Airplane,15,w/o HistInit,10,-75.87641844
+Airplane,15,w/o Valley,1,-75.93666144
+Airplane,15,w/o Valley,2,-75.86457243
+Airplane,15,w/o Valley,3,-75.77997916
+Airplane,15,w/o Valley,4,-75.93412213
+Airplane,15,w/o Valley,5,-75.93546085
+Airplane,15,w/o Valley,6,-75.88544487
+Airplane,15,w/o Valley,7,-75.87724621
+Airplane,15,w/o Valley,8,-75.86835399
+Airplane,15,w/o Valley,9,-75.86604518
+Airplane,15,w/o Valley,10,-75.84986198
+Airplane,15,w/o Sort,1,-75.68956269
+Airplane,15,w/o Sort,2,-75.65914547
+Airplane,15,w/o Sort,3,-75.85773413
+Airplane,15,w/o Sort,4,-75.80392234
+Airplane,15,w/o Sort,5,-75.7864671
+Airplane,15,w/o Sort,6,-75.81706015
+Airplane,15,w/o Sort,7,-75.86219172
+Airplane,15,w/o Sort,8,-75.92555198
+Airplane,15,w/o Sort,9,-75.29134685
+Airplane,15,w/o Sort,10,-75.83002185
+Airplane,15,w/o LocalRef,1,-75.87681558
+Airplane,15,w/o LocalRef,2,-75.83772638
+Airplane,15,w/o LocalRef,3,-75.87082382
+Airplane,15,w/o LocalRef,4,-75.63782663
+Airplane,15,w/o LocalRef,5,-75.72847787
+Airplane,15,w/o LocalRef,6,-75.82050579
+Airplane,15,w/o LocalRef,7,-75.71457538
+Airplane,15,w/o LocalRef,8,-75.56560687
+Airplane,15,w/o LocalRef,9,-75.91893388
+Airplane,15,w/o LocalRef,10,-75.87528243
+Airplane,15,E-MSSAO,1,-75.93666144
+Airplane,15,E-MSSAO,2,-75.89333696
+Airplane,15,E-MSSAO,3,-75.88131977
+Airplane,15,E-MSSAO,4,-75.93826771
+Airplane,15,E-MSSAO,5,-75.86158396
+Airplane,15,E-MSSAO,6,-75.87088244
+Airplane,15,E-MSSAO,7,-75.86219172
+Airplane,15,E-MSSAO,8,-75.86835399
+Airplane,15,E-MSSAO,9,-75.86604518
+Airplane,15,E-MSSAO,10,-75.85991089
+Airplane,20,MS-SAO,1,-88.04585688
+Airplane,20,MS-SAO,2,-89.29078905
+Airplane,20,MS-SAO,3,-86.75225164
+Airplane,20,MS-SAO,4,-89.27675987
+Airplane,20,MS-SAO,5,-87.80555308
+Airplane,20,MS-SAO,6,-89.89121318
+Airplane,20,MS-SAO,7,-88.95573413
+Airplane,20,MS-SAO,8,-89.27588114
+Airplane,20,MS-SAO,9,-86.05581555
+Airplane,20,MS-SAO,10,-89.8899274
+Airplane,20,w/o HistInit,1,-90.28215829
+Airplane,20,w/o HistInit,2,-90.09973718
+Airplane,20,w/o HistInit,3,-89.73457531
+Airplane,20,w/o HistInit,4,-90.15299519
+Airplane,20,w/o HistInit,5,-90.05179221
+Airplane,20,w/o HistInit,6,-90.20932801
+Airplane,20,w/o HistInit,7,-90.19931772
+Airplane,20,w/o HistInit,8,-90.42656223
+Airplane,20,w/o HistInit,9,-90.23541663
+Airplane,20,w/o HistInit,10,-89.89488285
+Airplane,20,w/o Valley,1,-90.19057475
+Airplane,20,w/o Valley,2,-90.33896727
+Airplane,20,w/o Valley,3,-90.36292724
+Airplane,20,w/o Valley,4,-90.2755938
+Airplane,20,w/o Valley,5,-90.21047463
+Airplane,20,w/o Valley,6,-90.14831408
+Airplane,20,w/o Valley,7,-90.2456506
+Airplane,20,w/o Valley,8,-89.82157296
+Airplane,20,w/o Valley,9,-90.25639803
+Airplane,20,w/o Valley,10,-90.36867468
+Airplane,20,w/o Sort,1,-90.1079371
+Airplane,20,w/o Sort,2,-89.99017039
+Airplane,20,w/o Sort,3,-90.33253919
+Airplane,20,w/o Sort,4,-90.3967741
+Airplane,20,w/o Sort,5,-89.78473611
+Airplane,20,w/o Sort,6,-89.52674591
+Airplane,20,w/o Sort,7,-90.0231197
+Airplane,20,w/o Sort,8,-89.44767176
+Airplane,20,w/o Sort,9,-90.26867159
+Airplane,20,w/o Sort,10,-89.91011404
+Airplane,20,w/o LocalRef,1,-89.89124225
+Airplane,20,w/o LocalRef,2,-89.59539907
+Airplane,20,w/o LocalRef,3,-90.11713273
+Airplane,20,w/o LocalRef,4,-89.95670978
+Airplane,20,w/o LocalRef,5,-89.88869613
+Airplane,20,w/o LocalRef,6,-89.759123
+Airplane,20,w/o LocalRef,7,-89.97133813
+Airplane,20,w/o LocalRef,8,-89.663285
+Airplane,20,w/o LocalRef,9,-90.09810628
+Airplane,20,w/o LocalRef,10,-90.0170484
+Airplane,20,E-MSSAO,1,-90.19057475
+Airplane,20,E-MSSAO,2,-89.95937329
+Airplane,20,E-MSSAO,3,-90.32313067
+Airplane,20,E-MSSAO,4,-90.2755938
+Airplane,20,E-MSSAO,5,-90.10810162
+Airplane,20,E-MSSAO,6,-90.14831408
+Airplane,20,E-MSSAO,7,-90.19377863
+Airplane,20,E-MSSAO,8,-89.74392303
+Airplane,20,E-MSSAO,9,-90.25639803
+Airplane,20,E-MSSAO,10,-90.39341806
+Airplane,25,MS-SAO,1,-96.53872175
+Airplane,25,MS-SAO,2,-98.32045691
+Airplane,25,MS-SAO,3,-96.48268201
+Airplane,25,MS-SAO,4,-100.59768771
+Airplane,25,MS-SAO,5,-97.57352946
+Airplane,25,MS-SAO,6,-99.53090568
+Airplane,25,MS-SAO,7,-99.56189957
+Airplane,25,MS-SAO,8,-101.18246049
+Airplane,25,MS-SAO,9,-100.2121193
+Airplane,25,MS-SAO,10,-100.60490539
+Airplane,25,w/o HistInit,1,-101.81530859
+Airplane,25,w/o HistInit,2,-102.33324593
+Airplane,25,w/o HistInit,3,-101.72418266
+Airplane,25,w/o HistInit,4,-102.22721939
+Airplane,25,w/o HistInit,5,-102.76639356
+Airplane,25,w/o HistInit,6,-101.89532871
+Airplane,25,w/o HistInit,7,-102.23490834
+Airplane,25,w/o HistInit,8,-102.7223083
+Airplane,25,w/o HistInit,9,-101.89601743
+Airplane,25,w/o HistInit,10,-100.16246289
+Airplane,25,w/o Valley,1,-100.22600641
+Airplane,25,w/o Valley,2,-99.79534837
+Airplane,25,w/o Valley,3,-102.38990619
+Airplane,25,w/o Valley,4,-100.45555043
+Airplane,25,w/o Valley,5,-102.16380501
+Airplane,25,w/o Valley,6,-97.81611444
+Airplane,25,w/o Valley,7,-99.74932719
+Airplane,25,w/o Valley,8,-100.11723211
+Airplane,25,w/o Valley,9,-97.87668782
+Airplane,25,w/o Valley,10,-100.06130717
+Airplane,25,w/o Sort,1,-100.47964449
+Airplane,25,w/o Sort,2,-101.1544434
+Airplane,25,w/o Sort,3,-100.0249283
+Airplane,25,w/o Sort,4,-99.75265749
+Airplane,25,w/o Sort,5,-100.08952296
+Airplane,25,w/o Sort,6,-102.63546847
+Airplane,25,w/o Sort,7,-101.77373493
+Airplane,25,w/o Sort,8,-101.90886552
+Airplane,25,w/o Sort,9,-100.35508328
+Airplane,25,w/o Sort,10,-102.51463626
+Airplane,25,w/o LocalRef,1,-101.62798611
+Airplane,25,w/o LocalRef,2,-101.98319833
+Airplane,25,w/o LocalRef,3,-102.2003683
+Airplane,25,w/o LocalRef,4,-101.64968301
+Airplane,25,w/o LocalRef,5,-101.8444407
+Airplane,25,w/o LocalRef,6,-101.22517594
+Airplane,25,w/o LocalRef,7,-102.01732845
+Airplane,25,w/o LocalRef,8,-101.91578814
+Airplane,25,w/o LocalRef,9,-101.84343603
+Airplane,25,w/o LocalRef,10,-99.32136497
+Airplane,25,E-MSSAO,1,-102.3977852
+Airplane,25,E-MSSAO,2,-101.80716596
+Airplane,25,E-MSSAO,3,-102.40102029
+Airplane,25,E-MSSAO,4,-102.65712578
+Airplane,25,E-MSSAO,5,-102.14745061
+Airplane,25,E-MSSAO,6,-102.27285488
+Airplane,25,E-MSSAO,7,-102.13983771
+Airplane,25,E-MSSAO,8,-102.44908782
+Airplane,25,E-MSSAO,9,-102.59852029
+Airplane,25,E-MSSAO,10,-102.56669855
+Astronaut,5,MS-SAO,1,-35.4220353
+Astronaut,5,MS-SAO,2,-35.39466031
+Astronaut,5,MS-SAO,3,-35.4220353
+Astronaut,5,MS-SAO,4,-35.4220353
+Astronaut,5,MS-SAO,5,-35.4220353
+Astronaut,5,MS-SAO,6,-35.4220353
+Astronaut,5,MS-SAO,7,-35.39466031
+Astronaut,5,MS-SAO,8,-35.4220353
+Astronaut,5,MS-SAO,9,-35.38981977
+Astronaut,5,MS-SAO,10,-35.4220353
+Astronaut,5,w/o HistInit,1,-35.4220353
+Astronaut,5,w/o HistInit,2,-35.4220353
+Astronaut,5,w/o HistInit,3,-35.4220353
+Astronaut,5,w/o HistInit,4,-35.39466031
+Astronaut,5,w/o HistInit,5,-35.39453948
+Astronaut,5,w/o HistInit,6,-35.39466031
+Astronaut,5,w/o HistInit,7,-35.39466031
+Astronaut,5,w/o HistInit,8,-35.4220353
+Astronaut,5,w/o HistInit,9,-35.4220353
+Astronaut,5,w/o HistInit,10,-35.41991234
+Astronaut,5,w/o Valley,1,-35.4220353
+Astronaut,5,w/o Valley,2,-35.4220353
+Astronaut,5,w/o Valley,3,-35.39466031
+Astronaut,5,w/o Valley,4,-35.39453948
+Astronaut,5,w/o Valley,5,-35.4220353
+Astronaut,5,w/o Valley,6,-35.39453948
+Astronaut,5,w/o Valley,7,-35.4220353
+Astronaut,5,w/o Valley,8,-35.39466031
+Astronaut,5,w/o Valley,9,-35.39466031
+Astronaut,5,w/o Valley,10,-35.4220353
+Astronaut,5,w/o Sort,1,-35.4220353
+Astronaut,5,w/o Sort,2,-35.4220353
+Astronaut,5,w/o Sort,3,-35.39453948
+Astronaut,5,w/o Sort,4,-35.39466031
+Astronaut,5,w/o Sort,5,-35.41991234
+Astronaut,5,w/o Sort,6,-35.39453948
+Astronaut,5,w/o Sort,7,-35.39466031
+Astronaut,5,w/o Sort,8,-35.39453948
+Astronaut,5,w/o Sort,9,-35.4220353
+Astronaut,5,w/o Sort,10,-35.39453948
+Astronaut,5,w/o LocalRef,1,-35.4220353
+Astronaut,5,w/o LocalRef,2,-35.39466031
+Astronaut,5,w/o LocalRef,3,-35.4220353
+Astronaut,5,w/o LocalRef,4,-35.39453948
+Astronaut,5,w/o LocalRef,5,-35.4220353
+Astronaut,5,w/o LocalRef,6,-35.4220353
+Astronaut,5,w/o LocalRef,7,-35.4220353
+Astronaut,5,w/o LocalRef,8,-35.4220353
+Astronaut,5,w/o LocalRef,9,-35.4220353
+Astronaut,5,w/o LocalRef,10,-35.41991234
+Astronaut,5,E-MSSAO,1,-35.4220353
+Astronaut,5,E-MSSAO,2,-35.4220353
+Astronaut,5,E-MSSAO,3,-35.39453948
+Astronaut,5,E-MSSAO,4,-35.39453948
+Astronaut,5,E-MSSAO,5,-35.4220353
+Astronaut,5,E-MSSAO,6,-35.39466031
+Astronaut,5,E-MSSAO,7,-35.4220353
+Astronaut,5,E-MSSAO,8,-35.39466031
+Astronaut,5,E-MSSAO,9,-35.39466031
+Astronaut,5,E-MSSAO,10,-35.4220353
+Astronaut,10,MS-SAO,1,-57.19375602
+Astronaut,10,MS-SAO,2,-57.18026144
+Astronaut,10,MS-SAO,3,-57.14982279
+Astronaut,10,MS-SAO,4,-57.26138706
+Astronaut,10,MS-SAO,5,-57.25124512
+Astronaut,10,MS-SAO,6,-57.23096015
+Astronaut,10,MS-SAO,7,-57.19923126
+Astronaut,10,MS-SAO,8,-57.19193058
+Astronaut,10,MS-SAO,9,-57.13802473
+Astronaut,10,MS-SAO,10,-57.18811692
+Astronaut,10,w/o HistInit,1,-57.30779244
+Astronaut,10,w/o HistInit,2,-57.20100904
+Astronaut,10,w/o HistInit,3,-57.19173684
+Astronaut,10,w/o HistInit,4,-57.23970182
+Astronaut,10,w/o HistInit,5,-57.31448784
+Astronaut,10,w/o HistInit,6,-57.25944608
+Astronaut,10,w/o HistInit,7,-57.19800478
+Astronaut,10,w/o HistInit,8,-57.31311646
+Astronaut,10,w/o HistInit,9,-57.19661214
+Astronaut,10,w/o HistInit,10,-57.2026707
+Astronaut,10,w/o Valley,1,-57.19173684
+Astronaut,10,w/o Valley,2,-57.20100904
+Astronaut,10,w/o Valley,3,-57.31845802
+Astronaut,10,w/o Valley,4,-57.20700049
+Astronaut,10,w/o Valley,5,-57.27605918
+Astronaut,10,w/o Valley,6,-57.17505729
+Astronaut,10,w/o Valley,7,-57.1738091
+Astronaut,10,w/o Valley,8,-57.25817735
+Astronaut,10,w/o Valley,9,-57.28518287
+Astronaut,10,w/o Valley,10,-57.20100904
+Astronaut,10,w/o Sort,1,-57.19173684
+Astronaut,10,w/o Sort,2,-57.19173684
+Astronaut,10,w/o Sort,3,-57.28208395
+Astronaut,10,w/o Sort,4,-57.18485092
+Astronaut,10,w/o Sort,5,-57.2026707
+Astronaut,10,w/o Sort,6,-57.25470354
+Astronaut,10,w/o Sort,7,-57.15163877
+Astronaut,10,w/o Sort,8,-57.25944608
+Astronaut,10,w/o Sort,9,-57.28113901
+Astronaut,10,w/o Sort,10,-57.15163877
+Astronaut,10,w/o LocalRef,1,-57.25772319
+Astronaut,10,w/o LocalRef,2,-57.31087139
+Astronaut,10,w/o LocalRef,3,-57.30375467
+Astronaut,10,w/o LocalRef,4,-57.18872454
+Astronaut,10,w/o LocalRef,5,-57.30850381
+Astronaut,10,w/o LocalRef,6,-57.30495381
+Astronaut,10,w/o LocalRef,7,-57.17012364
+Astronaut,10,w/o LocalRef,8,-57.29921579
+Astronaut,10,w/o LocalRef,9,-57.18790428
+Astronaut,10,w/o LocalRef,10,-57.19429908
+Astronaut,10,E-MSSAO,1,-57.19173684
+Astronaut,10,E-MSSAO,2,-57.20100904
+Astronaut,10,E-MSSAO,3,-57.31845802
+Astronaut,10,E-MSSAO,4,-57.19173684
+Astronaut,10,E-MSSAO,5,-57.31125207
+Astronaut,10,E-MSSAO,6,-57.1738091
+Astronaut,10,E-MSSAO,7,-57.17505729
+Astronaut,10,E-MSSAO,8,-57.24186277
+Astronaut,10,E-MSSAO,9,-57.31845802
+Astronaut,10,E-MSSAO,10,-57.20100904
+Astronaut,15,MS-SAO,1,-74.99230942
+Astronaut,15,MS-SAO,2,-74.65993333
+Astronaut,15,MS-SAO,3,-74.80854454
+Astronaut,15,MS-SAO,4,-75.07626755
+Astronaut,15,MS-SAO,5,-74.95478283
+Astronaut,15,MS-SAO,6,-75.33048935
+Astronaut,15,MS-SAO,7,-74.93489639
+Astronaut,15,MS-SAO,8,-74.53177646
+Astronaut,15,MS-SAO,9,-75.02209868
+Astronaut,15,MS-SAO,10,-75.26472176
+Astronaut,15,w/o HistInit,1,-75.34518861
+Astronaut,15,w/o HistInit,2,-75.41400659
+Astronaut,15,w/o HistInit,3,-75.25669991
+Astronaut,15,w/o HistInit,4,-75.50478554
+Astronaut,15,w/o HistInit,5,-75.48727028
+Astronaut,15,w/o HistInit,6,-75.39965727
+Astronaut,15,w/o HistInit,7,-75.14040008
+Astronaut,15,w/o HistInit,8,-75.52370926
+Astronaut,15,w/o HistInit,9,-75.53516001
+Astronaut,15,w/o HistInit,10,-75.39236662
+Astronaut,15,w/o Valley,1,-75.43384036
+Astronaut,15,w/o Valley,2,-75.48799588
+Astronaut,15,w/o Valley,3,-75.5326228
+Astronaut,15,w/o Valley,4,-75.50731559
+Astronaut,15,w/o Valley,5,-75.41132291
+Astronaut,15,w/o Valley,6,-74.85450233
+Astronaut,15,w/o Valley,7,-75.24410585
+Astronaut,15,w/o Valley,8,-75.45936634
+Astronaut,15,w/o Valley,9,-75.28365008
+Astronaut,15,w/o Valley,10,-75.48399503
+Astronaut,15,w/o Sort,1,-75.08879726
+Astronaut,15,w/o Sort,2,-75.48799588
+Astronaut,15,w/o Sort,3,-75.23964664
+Astronaut,15,w/o Sort,4,-75.45643705
+Astronaut,15,w/o Sort,5,-75.46230486
+Astronaut,15,w/o Sort,6,-74.85450233
+Astronaut,15,w/o Sort,7,-75.3406539
+Astronaut,15,w/o Sort,8,-75.45514614
+Astronaut,15,w/o Sort,9,-75.27465844
+Astronaut,15,w/o Sort,10,-75.19375703
+Astronaut,15,w/o LocalRef,1,-75.39890603
+Astronaut,15,w/o LocalRef,2,-75.28440227
+Astronaut,15,w/o LocalRef,3,-75.4899163
+Astronaut,15,w/o LocalRef,4,-75.49074883
+Astronaut,15,w/o LocalRef,5,-75.45496635
+Astronaut,15,w/o LocalRef,6,-75.44484949
+Astronaut,15,w/o LocalRef,7,-75.491993
+Astronaut,15,w/o LocalRef,8,-75.14056129
+Astronaut,15,w/o LocalRef,9,-75.48795851
+Astronaut,15,w/o LocalRef,10,-75.47825782
+Astronaut,15,E-MSSAO,1,-75.41995381
+Astronaut,15,E-MSSAO,2,-75.48799588
+Astronaut,15,E-MSSAO,3,-75.51999632
+Astronaut,15,E-MSSAO,4,-75.48448493
+Astronaut,15,E-MSSAO,5,-75.41132291
+Astronaut,15,E-MSSAO,6,-74.92281141
+Astronaut,15,E-MSSAO,7,-75.3406539
+Astronaut,15,E-MSSAO,8,-75.45936634
+Astronaut,15,E-MSSAO,9,-75.28365008
+Astronaut,15,E-MSSAO,10,-75.48856594
+Astronaut,20,MS-SAO,1,-90.25528811
+Astronaut,20,MS-SAO,2,-90.29037364
+Astronaut,20,MS-SAO,3,-89.33694465
+Astronaut,20,MS-SAO,4,-88.26090822
+Astronaut,20,MS-SAO,5,-91.04041856
+Astronaut,20,MS-SAO,6,-90.03220641
+Astronaut,20,MS-SAO,7,-90.94779448
+Astronaut,20,MS-SAO,8,-90.00424505
+Astronaut,20,MS-SAO,9,-90.20696853
+Astronaut,20,MS-SAO,10,-90.15759427
+Astronaut,20,w/o HistInit,1,-91.4014253
+Astronaut,20,w/o HistInit,2,-91.37051413
+Astronaut,20,w/o HistInit,3,-90.91815552
+Astronaut,20,w/o HistInit,4,-91.37724813
+Astronaut,20,w/o HistInit,5,-90.94370894
+Astronaut,20,w/o HistInit,6,-91.31426675
+Astronaut,20,w/o HistInit,7,-91.38285538
+Astronaut,20,w/o HistInit,8,-91.34274469
+Astronaut,20,w/o HistInit,9,-91.33943678
+Astronaut,20,w/o HistInit,10,-91.38796542
+Astronaut,20,w/o Valley,1,-91.20760668
+Astronaut,20,w/o Valley,2,-91.26077817
+Astronaut,20,w/o Valley,3,-90.99068632
+Astronaut,20,w/o Valley,4,-91.29595829
+Astronaut,20,w/o Valley,5,-91.09072999
+Astronaut,20,w/o Valley,6,-90.92759834
+Astronaut,20,w/o Valley,7,-91.21686666
+Astronaut,20,w/o Valley,8,-91.4004826
+Astronaut,20,w/o Valley,9,-91.40402673
+Astronaut,20,w/o Valley,10,-91.22936576
+Astronaut,20,w/o Sort,1,-91.08504167
+Astronaut,20,w/o Sort,2,-91.25569989
+Astronaut,20,w/o Sort,3,-91.20967268
+Astronaut,20,w/o Sort,4,-91.34274469
+Astronaut,20,w/o Sort,5,-91.21487825
+Astronaut,20,w/o Sort,6,-90.9077062
+Astronaut,20,w/o Sort,7,-90.73034317
+Astronaut,20,w/o Sort,8,-90.92708595
+Astronaut,20,w/o Sort,9,-90.92708595
+Astronaut,20,w/o Sort,10,-91.01761671
+Astronaut,20,w/o LocalRef,1,-91.02847856
+Astronaut,20,w/o LocalRef,2,-90.92030743
+Astronaut,20,w/o LocalRef,3,-91.11322456
+Astronaut,20,w/o LocalRef,4,-91.00997975
+Astronaut,20,w/o LocalRef,5,-91.06728656
+Astronaut,20,w/o LocalRef,6,-90.8255352
+Astronaut,20,w/o LocalRef,7,-91.16533305
+Astronaut,20,w/o LocalRef,8,-91.14822175
+Astronaut,20,w/o LocalRef,9,-91.00753388
+Astronaut,20,w/o LocalRef,10,-91.29222237
+Astronaut,20,E-MSSAO,1,-91.19057644
+Astronaut,20,E-MSSAO,2,-91.23913257
+Astronaut,20,E-MSSAO,3,-91.0012307
+Astronaut,20,E-MSSAO,4,-91.34153776
+Astronaut,20,E-MSSAO,5,-91.2908571
+Astronaut,20,E-MSSAO,6,-90.9077062
+Astronaut,20,E-MSSAO,7,-91.20430053
+Astronaut,20,E-MSSAO,8,-91.4004826
+Astronaut,20,E-MSSAO,9,-91.35819702
+Astronaut,20,E-MSSAO,10,-91.1912533
+Astronaut,25,MS-SAO,1,-103.86940717
+Astronaut,25,MS-SAO,2,-102.39695436
+Astronaut,25,MS-SAO,3,-103.25998143
+Astronaut,25,MS-SAO,4,-100.86717404
+Astronaut,25,MS-SAO,5,-103.58274222
+Astronaut,25,MS-SAO,6,-102.14864719
+Astronaut,25,MS-SAO,7,-101.35865653
+Astronaut,25,MS-SAO,8,-102.23120217
+Astronaut,25,MS-SAO,9,-103.89936203
+Astronaut,25,MS-SAO,10,-103.88759194
+Astronaut,25,w/o HistInit,1,-105.19558936
+Astronaut,25,w/o HistInit,2,-105.09643449
+Astronaut,25,w/o HistInit,3,-105.23968847
+Astronaut,25,w/o HistInit,4,-104.89408741
+Astronaut,25,w/o HistInit,5,-104.88580031
+Astronaut,25,w/o HistInit,6,-105.20049156
+Astronaut,25,w/o HistInit,7,-105.04987691
+Astronaut,25,w/o HistInit,8,-105.04559352
+Astronaut,25,w/o HistInit,9,-104.92769168
+Astronaut,25,w/o HistInit,10,-105.00364291
+Astronaut,25,w/o Valley,1,-104.99063521
+Astronaut,25,w/o Valley,2,-105.11205133
+Astronaut,25,w/o Valley,3,-105.12232568
+Astronaut,25,w/o Valley,4,-105.07371346
+Astronaut,25,w/o Valley,5,-105.09809629
+Astronaut,25,w/o Valley,6,-104.60696207
+Astronaut,25,w/o Valley,7,-105.19885089
+Astronaut,25,w/o Valley,8,-105.22190308
+Astronaut,25,w/o Valley,9,-105.16205379
+Astronaut,25,w/o Valley,10,-105.17854403
+Astronaut,25,w/o Sort,1,-105.06898009
+Astronaut,25,w/o Sort,2,-105.08036277
+Astronaut,25,w/o Sort,3,-105.09200865
+Astronaut,25,w/o Sort,4,-104.8383589
+Astronaut,25,w/o Sort,5,-104.7710642
+Astronaut,25,w/o Sort,6,-104.35083689
+Astronaut,25,w/o Sort,7,-104.5276874
+Astronaut,25,w/o Sort,8,-105.17929603
+Astronaut,25,w/o Sort,9,-105.16205379
+Astronaut,25,w/o Sort,10,-104.83605541
+Astronaut,25,w/o LocalRef,1,-104.92029487
+Astronaut,25,w/o LocalRef,2,-104.86130255
+Astronaut,25,w/o LocalRef,3,-104.85405442
+Astronaut,25,w/o LocalRef,4,-104.94283458
+Astronaut,25,w/o LocalRef,5,-104.70613084
+Astronaut,25,w/o LocalRef,6,-104.78951975
+Astronaut,25,w/o LocalRef,7,-104.7740631
+Astronaut,25,w/o LocalRef,8,-104.80528112
+Astronaut,25,w/o LocalRef,9,-104.99795782
+Astronaut,25,w/o LocalRef,10,-104.46740471
+Astronaut,25,E-MSSAO,1,-104.99063521
+Astronaut,25,E-MSSAO,2,-105.07037445
+Astronaut,25,E-MSSAO,3,-105.04633289
+Astronaut,25,E-MSSAO,4,-105.07371346
+Astronaut,25,E-MSSAO,5,-105.09809629
+Astronaut,25,E-MSSAO,6,-104.98819854
+Astronaut,25,E-MSSAO,7,-105.18763658
+Astronaut,25,E-MSSAO,8,-105.22419815
+Astronaut,25,E-MSSAO,9,-105.16205379
+Astronaut,25,E-MSSAO,10,-105.17700034
+Baboon,5,MS-SAO,1,-39.10112043
+Baboon,5,MS-SAO,2,-39.15398735
+Baboon,5,MS-SAO,3,-39.15358302
+Baboon,5,MS-SAO,4,-39.10112043
+Baboon,5,MS-SAO,5,-39.14958892
+Baboon,5,MS-SAO,6,-39.15398735
+Baboon,5,MS-SAO,7,-39.15398735
+Baboon,5,MS-SAO,8,-39.15398735
+Baboon,5,MS-SAO,9,-39.15398735
+Baboon,5,MS-SAO,10,-39.15398735
+Baboon,5,w/o HistInit,1,-39.15398735
+Baboon,5,w/o HistInit,2,-39.14863094
+Baboon,5,w/o HistInit,3,-39.15398735
+Baboon,5,w/o HistInit,4,-39.15398735
+Baboon,5,w/o HistInit,5,-39.15398735
+Baboon,5,w/o HistInit,6,-39.15398735
+Baboon,5,w/o HistInit,7,-39.15398735
+Baboon,5,w/o HistInit,8,-39.15398735
+Baboon,5,w/o HistInit,9,-39.15398735
+Baboon,5,w/o HistInit,10,-39.15398735
+Baboon,5,w/o Valley,1,-39.14958892
+Baboon,5,w/o Valley,2,-39.15398735
+Baboon,5,w/o Valley,3,-39.15398735
+Baboon,5,w/o Valley,4,-39.15398735
+Baboon,5,w/o Valley,5,-39.15398735
+Baboon,5,w/o Valley,6,-39.15398735
+Baboon,5,w/o Valley,7,-39.15398735
+Baboon,5,w/o Valley,8,-39.15398735
+Baboon,5,w/o Valley,9,-39.14958892
+Baboon,5,w/o Valley,10,-39.15398735
+Baboon,5,w/o Sort,1,-39.14958892
+Baboon,5,w/o Sort,2,-39.15398735
+Baboon,5,w/o Sort,3,-39.14958892
+Baboon,5,w/o Sort,4,-39.15398735
+Baboon,5,w/o Sort,5,-39.15398735
+Baboon,5,w/o Sort,6,-39.15398735
+Baboon,5,w/o Sort,7,-39.13390188
+Baboon,5,w/o Sort,8,-39.15398735
+Baboon,5,w/o Sort,9,-39.15398735
+Baboon,5,w/o Sort,10,-39.15398735
+Baboon,5,w/o LocalRef,1,-39.14958892
+Baboon,5,w/o LocalRef,2,-39.14958892
+Baboon,5,w/o LocalRef,3,-39.15398735
+Baboon,5,w/o LocalRef,4,-39.13390188
+Baboon,5,w/o LocalRef,5,-39.15398735
+Baboon,5,w/o LocalRef,6,-39.15398735
+Baboon,5,w/o LocalRef,7,-39.15398735
+Baboon,5,w/o LocalRef,8,-39.15398735
+Baboon,5,w/o LocalRef,9,-39.14958892
+Baboon,5,w/o LocalRef,10,-39.15398735
+Baboon,5,E-MSSAO,1,-39.14958892
+Baboon,5,E-MSSAO,2,-39.15398735
+Baboon,5,E-MSSAO,3,-39.15398735
+Baboon,5,E-MSSAO,4,-39.15398735
+Baboon,5,E-MSSAO,5,-39.15398735
+Baboon,5,E-MSSAO,6,-39.15398735
+Baboon,5,E-MSSAO,7,-39.15398735
+Baboon,5,E-MSSAO,8,-39.15398735
+Baboon,5,E-MSSAO,9,-39.15398735
+Baboon,5,E-MSSAO,10,-39.15398735
+Baboon,10,MS-SAO,1,-60.24636342
+Baboon,10,MS-SAO,2,-60.46793199
+Baboon,10,MS-SAO,3,-60.49617441
+Baboon,10,MS-SAO,4,-60.60526691
+Baboon,10,MS-SAO,5,-60.56144961
+Baboon,10,MS-SAO,6,-60.44865371
+Baboon,10,MS-SAO,7,-60.32086746
+Baboon,10,MS-SAO,8,-60.43599274
+Baboon,10,MS-SAO,9,-60.60084807
+Baboon,10,MS-SAO,10,-60.52243845
+Baboon,10,w/o HistInit,1,-60.44954298
+Baboon,10,w/o HistInit,2,-60.62492024
+Baboon,10,w/o HistInit,3,-60.62646169
+Baboon,10,w/o HistInit,4,-60.62492024
+Baboon,10,w/o HistInit,5,-60.62458384
+Baboon,10,w/o HistInit,6,-60.62347342
+Baboon,10,w/o HistInit,7,-60.62646169
+Baboon,10,w/o HistInit,8,-60.62646169
+Baboon,10,w/o HistInit,9,-60.62106921
+Baboon,10,w/o HistInit,10,-60.614059
+Baboon,10,w/o Valley,1,-60.62408638
+Baboon,10,w/o Valley,2,-60.62550125
+Baboon,10,w/o Valley,3,-60.50582965
+Baboon,10,w/o Valley,4,-60.62654781
+Baboon,10,w/o Valley,5,-60.62848562
+Baboon,10,w/o Valley,6,-60.62052099
+Baboon,10,w/o Valley,7,-60.62458384
+Baboon,10,w/o Valley,8,-60.51774502
+Baboon,10,w/o Valley,9,-60.62646169
+Baboon,10,w/o Valley,10,-60.62550125
+Baboon,10,w/o Sort,1,-60.47007174
+Baboon,10,w/o Sort,2,-60.614059
+Baboon,10,w/o Sort,3,-60.47252339
+Baboon,10,w/o Sort,4,-60.47484701
+Baboon,10,w/o Sort,5,-60.62052099
+Baboon,10,w/o Sort,6,-60.62052099
+Baboon,10,w/o Sort,7,-60.6091534
+Baboon,10,w/o Sort,8,-60.62550125
+Baboon,10,w/o Sort,9,-60.47802608
+Baboon,10,w/o Sort,10,-60.47252339
+Baboon,10,w/o LocalRef,1,-60.59610446
+Baboon,10,w/o LocalRef,2,-60.53197543
+Baboon,10,w/o LocalRef,3,-60.60673492
+Baboon,10,w/o LocalRef,4,-60.62550125
+Baboon,10,w/o LocalRef,5,-60.6196072
+Baboon,10,w/o LocalRef,6,-60.61794088
+Baboon,10,w/o LocalRef,7,-60.54137203
+Baboon,10,w/o LocalRef,8,-60.614059
+Baboon,10,w/o LocalRef,9,-60.62550125
+Baboon,10,w/o LocalRef,10,-60.62376525
+Baboon,10,E-MSSAO,1,-60.62408638
+Baboon,10,E-MSSAO,2,-60.62550125
+Baboon,10,E-MSSAO,3,-60.62408638
+Baboon,10,E-MSSAO,4,-60.62654781
+Baboon,10,E-MSSAO,5,-60.62302918
+Baboon,10,E-MSSAO,6,-60.56359107
+Baboon,10,E-MSSAO,7,-60.62449772
+Baboon,10,E-MSSAO,8,-60.52652734
+Baboon,10,E-MSSAO,9,-60.62646169
+Baboon,10,E-MSSAO,10,-60.6247916
+Baboon,15,MS-SAO,1,-77.17073318
+Baboon,15,MS-SAO,2,-74.86764674
+Baboon,15,MS-SAO,3,-77.02930027
+Baboon,15,MS-SAO,4,-76.19575387
+Baboon,15,MS-SAO,5,-77.13938835
+Baboon,15,MS-SAO,6,-76.77605064
+Baboon,15,MS-SAO,7,-76.71649944
+Baboon,15,MS-SAO,8,-74.5804013
+Baboon,15,MS-SAO,9,-77.2768484
+Baboon,15,MS-SAO,10,-77.26949443
+Baboon,15,w/o HistInit,1,-77.40807463
+Baboon,15,w/o HistInit,2,-77.47876194
+Baboon,15,w/o HistInit,3,-77.39185628
+Baboon,15,w/o HistInit,4,-77.45497925
+Baboon,15,w/o HistInit,5,-77.00522312
+Baboon,15,w/o HistInit,6,-77.02117876
+Baboon,15,w/o HistInit,7,-77.16795341
+Baboon,15,w/o HistInit,8,-77.48413493
+Baboon,15,w/o HistInit,9,-77.48413493
+Baboon,15,w/o HistInit,10,-77.47876194
+Baboon,15,w/o Valley,1,-77.08738764
+Baboon,15,w/o Valley,2,-77.42046079
+Baboon,15,w/o Valley,3,-77.06908265
+Baboon,15,w/o Valley,4,-77.42715769
+Baboon,15,w/o Valley,5,-74.26731012
+Baboon,15,w/o Valley,6,-77.22664891
+Baboon,15,w/o Valley,7,-77.06938168
+Baboon,15,w/o Valley,8,-77.49730753
+Baboon,15,w/o Valley,9,-77.09777603
+Baboon,15,w/o Valley,10,-74.27019005
+Baboon,15,w/o Sort,1,-77.06640036
+Baboon,15,w/o Sort,2,-77.33557608
+Baboon,15,w/o Sort,3,-76.9215499
+Baboon,15,w/o Sort,4,-77.18787496
+Baboon,15,w/o Sort,5,-76.98978267
+Baboon,15,w/o Sort,6,-77.00424564
+Baboon,15,w/o Sort,7,-77.47115941
+Baboon,15,w/o Sort,8,-77.4338662
+Baboon,15,w/o Sort,9,-77.41657989
+Baboon,15,w/o Sort,10,-77.13911826
+Baboon,15,w/o LocalRef,1,-77.34060442
+Baboon,15,w/o LocalRef,2,-77.32179682
+Baboon,15,w/o LocalRef,3,-77.25856978
+Baboon,15,w/o LocalRef,4,-76.46423678
+Baboon,15,w/o LocalRef,5,-76.71831844
+Baboon,15,w/o LocalRef,6,-76.91419436
+Baboon,15,w/o LocalRef,7,-77.42661659
+Baboon,15,w/o LocalRef,8,-77.14146156
+Baboon,15,w/o LocalRef,9,-77.24211663
+Baboon,15,w/o LocalRef,10,-76.81835921
+Baboon,15,E-MSSAO,1,-77.13053294
+Baboon,15,E-MSSAO,2,-77.42046079
+Baboon,15,E-MSSAO,3,-77.47115941
+Baboon,15,E-MSSAO,4,-77.42715769
+Baboon,15,E-MSSAO,5,-77.15731082
+Baboon,15,E-MSSAO,6,-77.46878619
+Baboon,15,E-MSSAO,7,-77.01510992
+Baboon,15,E-MSSAO,8,-77.49730753
+Baboon,15,E-MSSAO,9,-77.14692064
+Baboon,15,E-MSSAO,10,-77.14692064
+Baboon,20,MS-SAO,1,-89.00856913
+Baboon,20,MS-SAO,2,-88.96143974
+Baboon,20,MS-SAO,3,-88.41246185
+Baboon,20,MS-SAO,4,-87.27209829
+Baboon,20,MS-SAO,5,-89.71277579
+Baboon,20,MS-SAO,6,-88.5640167
+Baboon,20,MS-SAO,7,-89.55694056
+Baboon,20,MS-SAO,8,-87.45395705
+Baboon,20,MS-SAO,9,-87.77530962
+Baboon,20,MS-SAO,10,-87.70829115
+Baboon,20,w/o HistInit,1,-90.90135626
+Baboon,20,w/o HistInit,2,-90.37063607
+Baboon,20,w/o HistInit,3,-91.03407311
+Baboon,20,w/o HistInit,4,-88.22212399
+Baboon,20,w/o HistInit,5,-90.35525478
+Baboon,20,w/o HistInit,6,-90.24946507
+Baboon,20,w/o HistInit,7,-90.24842502
+Baboon,20,w/o HistInit,8,-90.95719146
+Baboon,20,w/o HistInit,9,-90.32461183
+Baboon,20,w/o HistInit,10,-90.23921154
+Baboon,20,w/o Valley,1,-91.02364058
+Baboon,20,w/o Valley,2,-90.43130192
+Baboon,20,w/o Valley,3,-90.7576159
+Baboon,20,w/o Valley,4,-88.13490009
+Baboon,20,w/o Valley,5,-91.01463639
+Baboon,20,w/o Valley,6,-88.50617011
+Baboon,20,w/o Valley,7,-90.7121447
+Baboon,20,w/o Valley,8,-88.1016138
+Baboon,20,w/o Valley,9,-90.78390589
+Baboon,20,w/o Valley,10,-85.70382371
+Baboon,20,w/o Sort,1,-90.61741708
+Baboon,20,w/o Sort,2,-88.95983424
+Baboon,20,w/o Sort,3,-86.00664951
+Baboon,20,w/o Sort,4,-90.13208747
+Baboon,20,w/o Sort,5,-87.96016895
+Baboon,20,w/o Sort,6,-90.82924992
+Baboon,20,w/o Sort,7,-90.07556638
+Baboon,20,w/o Sort,8,-90.37308267
+Baboon,20,w/o Sort,9,-88.72938934
+Baboon,20,w/o Sort,10,-90.56750675
+Baboon,20,w/o LocalRef,1,-89.09844256
+Baboon,20,w/o LocalRef,2,-89.69856585
+Baboon,20,w/o LocalRef,3,-89.3348277
+Baboon,20,w/o LocalRef,4,-90.6068302
+Baboon,20,w/o LocalRef,5,-90.01926598
+Baboon,20,w/o LocalRef,6,-87.83441496
+Baboon,20,w/o LocalRef,7,-90.35694099
+Baboon,20,w/o LocalRef,8,-87.69717441
+Baboon,20,w/o LocalRef,9,-88.23219371
+Baboon,20,w/o LocalRef,10,-89.978816
+Baboon,20,E-MSSAO,1,-90.9948936
+Baboon,20,E-MSSAO,2,-90.43130192
+Baboon,20,E-MSSAO,3,-90.7576159
+Baboon,20,E-MSSAO,4,-90.18716573
+Baboon,20,E-MSSAO,5,-91.03491426
+Baboon,20,E-MSSAO,6,-91.08353526
+Baboon,20,E-MSSAO,7,-90.73069916
+Baboon,20,E-MSSAO,8,-90.26538848
+Baboon,20,E-MSSAO,9,-90.78390589
+Baboon,20,E-MSSAO,10,-91.03187313
+Baboon,25,MS-SAO,1,-98.74322321
+Baboon,25,MS-SAO,2,-99.13951112
+Baboon,25,MS-SAO,3,-93.80276477
+Baboon,25,MS-SAO,4,-95.82575343
+Baboon,25,MS-SAO,5,-99.51354504
+Baboon,25,MS-SAO,6,-96.3960262
+Baboon,25,MS-SAO,7,-99.75099343
+Baboon,25,MS-SAO,8,-96.52579298
+Baboon,25,MS-SAO,9,-94.18157607
+Baboon,25,MS-SAO,10,-100.55797049
+Baboon,25,w/o HistInit,1,-99.27121202
+Baboon,25,w/o HistInit,2,-101.10395409
+Baboon,25,w/o HistInit,3,-99.8354822
+Baboon,25,w/o HistInit,4,-101.54574145
+Baboon,25,w/o HistInit,5,-100.89437433
+Baboon,25,w/o HistInit,6,-99.25386983
+Baboon,25,w/o HistInit,7,-100.96631195
+Baboon,25,w/o HistInit,8,-97.70229461
+Baboon,25,w/o HistInit,9,-98.36722462
+Baboon,25,w/o HistInit,10,-100.76760556
+Baboon,25,w/o Valley,1,-96.85918216
+Baboon,25,w/o Valley,2,-99.38157813
+Baboon,25,w/o Valley,3,-97.66336444
+Baboon,25,w/o Valley,4,-97.64562042
+Baboon,25,w/o Valley,5,-97.7389946
+Baboon,25,w/o Valley,6,-95.58593898
+Baboon,25,w/o Valley,7,-95.52389251
+Baboon,25,w/o Valley,8,-99.14710022
+Baboon,25,w/o Valley,9,-97.50471006
+Baboon,25,w/o Valley,10,-95.50967728
+Baboon,25,w/o Sort,1,-99.28648471
+Baboon,25,w/o Sort,2,-101.16543466
+Baboon,25,w/o Sort,3,-101.09250649
+Baboon,25,w/o Sort,4,-101.28087688
+Baboon,25,w/o Sort,5,-101.56360396
+Baboon,25,w/o Sort,6,-99.77534669
+Baboon,25,w/o Sort,7,-101.61225356
+Baboon,25,w/o Sort,8,-99.11084678
+Baboon,25,w/o Sort,9,-99.60277157
+Baboon,25,w/o Sort,10,-101.54880406
+Baboon,25,w/o LocalRef,1,-96.9169059
+Baboon,25,w/o LocalRef,2,-97.72702681
+Baboon,25,w/o LocalRef,3,-99.06803522
+Baboon,25,w/o LocalRef,4,-98.72793886
+Baboon,25,w/o LocalRef,5,-96.29075738
+Baboon,25,w/o LocalRef,6,-99.23270853
+Baboon,25,w/o LocalRef,7,-98.67842709
+Baboon,25,w/o LocalRef,8,-95.14085229
+Baboon,25,w/o LocalRef,9,-96.9648518
+Baboon,25,w/o LocalRef,10,-99.26938607
+Baboon,25,E-MSSAO,1,-98.47312209
+Baboon,25,E-MSSAO,2,-99.40648674
+Baboon,25,E-MSSAO,3,-97.66336444
+Baboon,25,E-MSSAO,4,-101.11153926
+Baboon,25,E-MSSAO,5,-99.52642967
+Baboon,25,E-MSSAO,6,-99.579034
+Baboon,25,E-MSSAO,7,-100.8570626
+Baboon,25,E-MSSAO,8,-100.82756886
+Baboon,25,E-MSSAO,9,-101.51062984
+Baboon,25,E-MSSAO,10,-99.43594923
+Brick,5,MS-SAO,1,-31.65548837
+Brick,5,MS-SAO,2,-31.65548837
+Brick,5,MS-SAO,3,-31.65548837
+Brick,5,MS-SAO,4,-31.65548837
+Brick,5,MS-SAO,5,-31.65548837
+Brick,5,MS-SAO,6,-31.65548837
+Brick,5,MS-SAO,7,-31.65410336
+Brick,5,MS-SAO,8,-31.65063612
+Brick,5,MS-SAO,9,-31.65548837
+Brick,5,MS-SAO,10,-31.65548837
+Brick,5,w/o HistInit,1,-31.65548837
+Brick,5,w/o HistInit,2,-31.65548837
+Brick,5,w/o HistInit,3,-31.65548837
+Brick,5,w/o HistInit,4,-31.65548837
+Brick,5,w/o HistInit,5,-31.65548837
+Brick,5,w/o HistInit,6,-31.65548837
+Brick,5,w/o HistInit,7,-31.65548837
+Brick,5,w/o HistInit,8,-31.65548837
+Brick,5,w/o HistInit,9,-31.65548837
+Brick,5,w/o HistInit,10,-31.65548837
+Brick,5,w/o Valley,1,-31.65548837
+Brick,5,w/o Valley,2,-31.65548837
+Brick,5,w/o Valley,3,-31.65548837
+Brick,5,w/o Valley,4,-31.65548837
+Brick,5,w/o Valley,5,-31.65548837
+Brick,5,w/o Valley,6,-31.65548837
+Brick,5,w/o Valley,7,-31.65548837
+Brick,5,w/o Valley,8,-31.65548837
+Brick,5,w/o Valley,9,-31.65548837
+Brick,5,w/o Valley,10,-31.65548837
+Brick,5,w/o Sort,1,-31.65548837
+Brick,5,w/o Sort,2,-31.65548837
+Brick,5,w/o Sort,3,-31.65548837
+Brick,5,w/o Sort,4,-31.65548837
+Brick,5,w/o Sort,5,-31.65548837
+Brick,5,w/o Sort,6,-31.65548837
+Brick,5,w/o Sort,7,-31.65548837
+Brick,5,w/o Sort,8,-31.65548837
+Brick,5,w/o Sort,9,-31.65548837
+Brick,5,w/o Sort,10,-31.65548837
+Brick,5,w/o LocalRef,1,-31.65548837
+Brick,5,w/o LocalRef,2,-31.65548837
+Brick,5,w/o LocalRef,3,-31.65548837
+Brick,5,w/o LocalRef,4,-31.65548837
+Brick,5,w/o LocalRef,5,-31.65548837
+Brick,5,w/o LocalRef,6,-31.65548837
+Brick,5,w/o LocalRef,7,-31.65548837
+Brick,5,w/o LocalRef,8,-31.65548837
+Brick,5,w/o LocalRef,9,-31.65548837
+Brick,5,w/o LocalRef,10,-31.65548837
+Brick,5,E-MSSAO,1,-31.65548837
+Brick,5,E-MSSAO,2,-31.65548837
+Brick,5,E-MSSAO,3,-31.65548837
+Brick,5,E-MSSAO,4,-31.65548837
+Brick,5,E-MSSAO,5,-31.65548837
+Brick,5,E-MSSAO,6,-31.65548837
+Brick,5,E-MSSAO,7,-31.65548837
+Brick,5,E-MSSAO,8,-31.65548837
+Brick,5,E-MSSAO,9,-31.65548837
+Brick,5,E-MSSAO,10,-31.65548837
+Brick,10,MS-SAO,1,-47.3347218
+Brick,10,MS-SAO,2,-47.95808527
+Brick,10,MS-SAO,3,-48.14879939
+Brick,10,MS-SAO,4,-47.98345769
+Brick,10,MS-SAO,5,-48.13178973
+Brick,10,MS-SAO,6,-48.35463159
+Brick,10,MS-SAO,7,-48.36818925
+Brick,10,MS-SAO,8,-48.41429679
+Brick,10,MS-SAO,9,-47.6920791
+Brick,10,MS-SAO,10,-48.25976737
+Brick,10,w/o HistInit,1,-48.13008722
+Brick,10,w/o HistInit,2,-48.13008722
+Brick,10,w/o HistInit,3,-48.13008653
+Brick,10,w/o HistInit,4,-48.14879939
+Brick,10,w/o HistInit,5,-48.40890869
+Brick,10,w/o HistInit,6,-48.42428506
+Brick,10,w/o HistInit,7,-48.14979982
+Brick,10,w/o HistInit,8,-48.15639998
+Brick,10,w/o HistInit,9,-48.14979982
+Brick,10,w/o HistInit,10,-48.11037392
+Brick,10,w/o Valley,1,-48.1544764
+Brick,10,w/o Valley,2,-48.11037392
+Brick,10,w/o Valley,3,-47.52784618
+Brick,10,w/o Valley,4,-47.5268855
+Brick,10,w/o Valley,5,-47.56246466
+Brick,10,w/o Valley,6,-48.40890869
+Brick,10,w/o Valley,7,-48.15639998
+Brick,10,w/o Valley,8,-48.13008722
+Brick,10,w/o Valley,9,-48.42428506
+Brick,10,w/o Valley,10,-47.8696674
+Brick,10,w/o Sort,1,-48.41387419
+Brick,10,w/o Sort,2,-47.49365217
+Brick,10,w/o Sort,3,-48.38868725
+Brick,10,w/o Sort,4,-47.5268855
+Brick,10,w/o Sort,5,-47.56101009
+Brick,10,w/o Sort,6,-48.42428506
+Brick,10,w/o Sort,7,-48.33148198
+Brick,10,w/o Sort,8,-47.49365217
+Brick,10,w/o Sort,9,-48.40560302
+Brick,10,w/o Sort,10,-48.40982468
+Brick,10,w/o LocalRef,1,-48.41377157
+Brick,10,w/o LocalRef,2,-48.1211398
+Brick,10,w/o LocalRef,3,-48.15066125
+Brick,10,w/o LocalRef,4,-48.0800922
+Brick,10,w/o LocalRef,5,-47.55237902
+Brick,10,w/o LocalRef,6,-48.28866693
+Brick,10,w/o LocalRef,7,-48.12014855
+Brick,10,w/o LocalRef,8,-48.08125704
+Brick,10,w/o LocalRef,9,-48.35597944
+Brick,10,w/o LocalRef,10,-48.42428506
+Brick,10,E-MSSAO,1,-48.1544764
+Brick,10,E-MSSAO,2,-47.52784618
+Brick,10,E-MSSAO,3,-47.52784618
+Brick,10,E-MSSAO,4,-47.49365217
+Brick,10,E-MSSAO,5,-47.56101009
+Brick,10,E-MSSAO,6,-48.40890869
+Brick,10,E-MSSAO,7,-48.15639998
+Brick,10,E-MSSAO,8,-48.13008722
+Brick,10,E-MSSAO,9,-48.42174165
+Brick,10,E-MSSAO,10,-48.14979982
+Brick,15,MS-SAO,1,-57.1446169
+Brick,15,MS-SAO,2,-58.75009072
+Brick,15,MS-SAO,3,-58.65858481
+Brick,15,MS-SAO,4,-58.9585265
+Brick,15,MS-SAO,5,-59.38179674
+Brick,15,MS-SAO,6,-56.91208773
+Brick,15,MS-SAO,7,-58.91300644
+Brick,15,MS-SAO,8,-59.37019778
+Brick,15,MS-SAO,9,-57.83052654
+Brick,15,MS-SAO,10,-58.84033354
+Brick,15,w/o HistInit,1,-59.81699849
+Brick,15,w/o HistInit,2,-59.52379254
+Brick,15,w/o HistInit,3,-59.44103146
+Brick,15,w/o HistInit,4,-59.4282807
+Brick,15,w/o HistInit,5,-59.73322441
+Brick,15,w/o HistInit,6,-59.74020127
+Brick,15,w/o HistInit,7,-59.4932963
+Brick,15,w/o HistInit,8,-59.81699849
+Brick,15,w/o HistInit,9,-59.6334566
+Brick,15,w/o HistInit,10,-59.98146184
+Brick,15,w/o Valley,1,-59.71231543
+Brick,15,w/o Valley,2,-57.57515539
+Brick,15,w/o Valley,3,-59.46301503
+Brick,15,w/o Valley,4,-59.57042377
+Brick,15,w/o Valley,5,-59.4282807
+Brick,15,w/o Valley,6,-55.65355187
+Brick,15,w/o Valley,7,-59.41809168
+Brick,15,w/o Valley,8,-57.54118429
+Brick,15,w/o Valley,9,-57.86708023
+Brick,15,w/o Valley,10,-57.3560555
+Brick,15,w/o Sort,1,-59.567479
+Brick,15,w/o Sort,2,-59.4831983
+Brick,15,w/o Sort,3,-59.67490061
+Brick,15,w/o Sort,4,-59.86652516
+Brick,15,w/o Sort,5,-59.48491641
+Brick,15,w/o Sort,6,-57.53720457
+Brick,15,w/o Sort,7,-59.61737391
+Brick,15,w/o Sort,8,-59.58853325
+Brick,15,w/o Sort,9,-59.6138215
+Brick,15,w/o Sort,10,-59.87988198
+Brick,15,w/o LocalRef,1,-57.60930372
+Brick,15,w/o LocalRef,2,-59.56848491
+Brick,15,w/o LocalRef,3,-59.82146791
+Brick,15,w/o LocalRef,4,-59.24502032
+Brick,15,w/o LocalRef,5,-59.5738351
+Brick,15,w/o LocalRef,6,-59.44524076
+Brick,15,w/o LocalRef,7,-59.59368757
+Brick,15,w/o LocalRef,8,-59.30948599
+Brick,15,w/o LocalRef,9,-59.70692621
+Brick,15,w/o LocalRef,10,-59.87851435
+Brick,15,E-MSSAO,1,-59.51448814
+Brick,15,E-MSSAO,2,-59.39135326
+Brick,15,E-MSSAO,3,-59.46301503
+Brick,15,E-MSSAO,4,-59.94796517
+Brick,15,E-MSSAO,5,-59.80290135
+Brick,15,E-MSSAO,6,-59.75518172
+Brick,15,E-MSSAO,7,-59.46229207
+Brick,15,E-MSSAO,8,-59.45951471
+Brick,15,E-MSSAO,9,-59.75518172
+Brick,15,E-MSSAO,10,-57.34572115
+Brick,20,MS-SAO,1,-63.57095579
+Brick,20,MS-SAO,2,-64.93672309
+Brick,20,MS-SAO,3,-62.37008737
+Brick,20,MS-SAO,4,-66.97753569
+Brick,20,MS-SAO,5,-66.53752047
+Brick,20,MS-SAO,6,-64.27596324
+Brick,20,MS-SAO,7,-64.82769932
+Brick,20,MS-SAO,8,-63.42605352
+Brick,20,MS-SAO,9,-68.2330597
+Brick,20,MS-SAO,10,-65.3635808
+Brick,20,w/o HistInit,1,-65.57393341
+Brick,20,w/o HistInit,2,-66.51005173
+Brick,20,w/o HistInit,3,-66.51641695
+Brick,20,w/o HistInit,4,-67.99063588
+Brick,20,w/o HistInit,5,-66.51005173
+Brick,20,w/o HistInit,6,-67.90944089
+Brick,20,w/o HistInit,7,-65.38238333
+Brick,20,w/o HistInit,8,-68.40626851
+Brick,20,w/o HistInit,9,-66.54318408
+Brick,20,w/o HistInit,10,-68.27204533
+Brick,20,w/o Valley,1,-67.75165819
+Brick,20,w/o Valley,2,-66.51005173
+Brick,20,w/o Valley,3,-63.72661736
+Brick,20,w/o Valley,4,-61.25226964
+Brick,20,w/o Valley,5,-65.56156
+Brick,20,w/o Valley,6,-66.66599999
+Brick,20,w/o Valley,7,-67.76212032
+Brick,20,w/o Valley,8,-65.17284491
+Brick,20,w/o Valley,9,-61.79158569
+Brick,20,w/o Valley,10,-65.28451014
+Brick,20,w/o Sort,1,-68.25119783
+Brick,20,w/o Sort,2,-64.99572339
+Brick,20,w/o Sort,3,-67.20882673
+Brick,20,w/o Sort,4,-67.7371289
+Brick,20,w/o Sort,5,-65.30604373
+Brick,20,w/o Sort,6,-68.38646375
+Brick,20,w/o Sort,7,-66.83338604
+Brick,20,w/o Sort,8,-66.45768835
+Brick,20,w/o Sort,9,-68.31787881
+Brick,20,w/o Sort,10,-65.51189395
+Brick,20,w/o LocalRef,1,-67.44825239
+Brick,20,w/o LocalRef,2,-66.49413578
+Brick,20,w/o LocalRef,3,-67.69201687
+Brick,20,w/o LocalRef,4,-67.41148488
+Brick,20,w/o LocalRef,5,-65.73175784
+Brick,20,w/o LocalRef,6,-66.36003784
+Brick,20,w/o LocalRef,7,-66.76809781
+Brick,20,w/o LocalRef,8,-66.64766724
+Brick,20,w/o LocalRef,9,-66.49306629
+Brick,20,w/o LocalRef,10,-66.74264538
+Brick,20,E-MSSAO,1,-67.75165819
+Brick,20,E-MSSAO,2,-67.43208035
+Brick,20,E-MSSAO,3,-67.74900956
+Brick,20,E-MSSAO,4,-65.31758832
+Brick,20,E-MSSAO,5,-66.61886381
+Brick,20,E-MSSAO,6,-68.34277117
+Brick,20,E-MSSAO,7,-66.76414619
+Brick,20,E-MSSAO,8,-66.78110032
+Brick,20,E-MSSAO,9,-67.90944089
+Brick,20,E-MSSAO,10,-66.59024632
+Brick,25,MS-SAO,1,-70.64135952
+Brick,25,MS-SAO,2,-69.6661764
+Brick,25,MS-SAO,3,-71.69950055
+Brick,25,MS-SAO,4,-69.48930598
+Brick,25,MS-SAO,5,-70.76574699
+Brick,25,MS-SAO,6,-71.04023631
+Brick,25,MS-SAO,7,-70.54149938
+Brick,25,MS-SAO,8,-70.70027598
+Brick,25,MS-SAO,9,-72.77182131
+Brick,25,MS-SAO,10,-69.46627701
+Brick,25,w/o HistInit,1,-73.20325285
+Brick,25,w/o HistInit,2,-70.52916534
+Brick,25,w/o HistInit,3,-71.9390554
+Brick,25,w/o HistInit,4,-73.11799727
+Brick,25,w/o HistInit,5,-72.23285411
+Brick,25,w/o HistInit,6,-73.51820703
+Brick,25,w/o HistInit,7,-71.0364084
+Brick,25,w/o HistInit,8,-71.28141603
+Brick,25,w/o HistInit,9,-71.7390019
+Brick,25,w/o HistInit,10,-70.7083574
+Brick,25,w/o Valley,1,-71.27309269
+Brick,25,w/o Valley,2,-72.64747472
+Brick,25,w/o Valley,3,-71.23981307
+Brick,25,w/o Valley,4,-71.95833128
+Brick,25,w/o Valley,5,-66.05039239
+Brick,25,w/o Valley,6,-71.95115195
+Brick,25,w/o Valley,7,-70.96537155
+Brick,25,w/o Valley,8,-73.31357226
+Brick,25,w/o Valley,9,-71.54109737
+Brick,25,w/o Valley,10,-69.94313383
+Brick,25,w/o Sort,1,-71.73399922
+Brick,25,w/o Sort,2,-71.39177294
+Brick,25,w/o Sort,3,-73.30303198
+Brick,25,w/o Sort,4,-74.54712273
+Brick,25,w/o Sort,5,-73.31907799
+Brick,25,w/o Sort,6,-70.40630471
+Brick,25,w/o Sort,7,-72.32442863
+Brick,25,w/o Sort,8,-69.80571713
+Brick,25,w/o Sort,9,-72.41617346
+Brick,25,w/o Sort,10,-70.85932924
+Brick,25,w/o LocalRef,1,-70.47759783
+Brick,25,w/o LocalRef,2,-71.98222455
+Brick,25,w/o LocalRef,3,-71.33237323
+Brick,25,w/o LocalRef,4,-71.3211236
+Brick,25,w/o LocalRef,5,-70.83635055
+Brick,25,w/o LocalRef,6,-70.61646867
+Brick,25,w/o LocalRef,7,-71.78046414
+Brick,25,w/o LocalRef,8,-73.43782392
+Brick,25,w/o LocalRef,9,-71.27988
+Brick,25,w/o LocalRef,10,-71.43481077
+Brick,25,E-MSSAO,1,-73.14669862
+Brick,25,E-MSSAO,2,-73.91515975
+Brick,25,E-MSSAO,3,-74.31239317
+Brick,25,E-MSSAO,4,-72.02916493
+Brick,25,E-MSSAO,5,-69.60213894
+Brick,25,E-MSSAO,6,-71.68401429
+Brick,25,E-MSSAO,7,-71.92488442
+Brick,25,E-MSSAO,8,-74.15474821
+Brick,25,E-MSSAO,9,-70.63324482
+Brick,25,E-MSSAO,10,-71.15353944
+Cameraman,5,MS-SAO,1,-36.60532477
+Cameraman,5,MS-SAO,2,-36.60532477
+Cameraman,5,MS-SAO,3,-36.2083958
+Cameraman,5,MS-SAO,4,-36.53118175
+Cameraman,5,MS-SAO,5,-36.60532477
+Cameraman,5,MS-SAO,6,-36.60532477
+Cameraman,5,MS-SAO,7,-36.60532477
+Cameraman,5,MS-SAO,8,-36.59906663
+Cameraman,5,MS-SAO,9,-36.60532477
+Cameraman,5,MS-SAO,10,-36.60532477
+Cameraman,5,w/o HistInit,1,-36.60532477
+Cameraman,5,w/o HistInit,2,-36.08000503
+Cameraman,5,w/o HistInit,3,-36.60532477
+Cameraman,5,w/o HistInit,4,-36.60532477
+Cameraman,5,w/o HistInit,5,-36.60532477
+Cameraman,5,w/o HistInit,6,-36.60532477
+Cameraman,5,w/o HistInit,7,-36.60532477
+Cameraman,5,w/o HistInit,8,-36.60532477
+Cameraman,5,w/o HistInit,9,-36.60532477
+Cameraman,5,w/o HistInit,10,-36.60532477
+Cameraman,5,w/o Valley,1,-36.60532477
+Cameraman,5,w/o Valley,2,-36.60532477
+Cameraman,5,w/o Valley,3,-36.60532477
+Cameraman,5,w/o Valley,4,-36.59906663
+Cameraman,5,w/o Valley,5,-36.59906663
+Cameraman,5,w/o Valley,6,-36.60532477
+Cameraman,5,w/o Valley,7,-36.60532477
+Cameraman,5,w/o Valley,8,-36.60532477
+Cameraman,5,w/o Valley,9,-36.60532477
+Cameraman,5,w/o Valley,10,-36.60532477
+Cameraman,5,w/o Sort,1,-36.60532477
+Cameraman,5,w/o Sort,2,-36.34747525
+Cameraman,5,w/o Sort,3,-36.60532477
+Cameraman,5,w/o Sort,4,-36.60532477
+Cameraman,5,w/o Sort,5,-36.60532477
+Cameraman,5,w/o Sort,6,-36.59906663
+Cameraman,5,w/o Sort,7,-36.60532477
+Cameraman,5,w/o Sort,8,-36.60532477
+Cameraman,5,w/o Sort,9,-36.60532477
+Cameraman,5,w/o Sort,10,-36.60532477
+Cameraman,5,w/o LocalRef,1,-36.60532477
+Cameraman,5,w/o LocalRef,2,-36.59906663
+Cameraman,5,w/o LocalRef,3,-36.60532477
+Cameraman,5,w/o LocalRef,4,-36.60532477
+Cameraman,5,w/o LocalRef,5,-36.60532477
+Cameraman,5,w/o LocalRef,6,-36.60532477
+Cameraman,5,w/o LocalRef,7,-36.60532477
+Cameraman,5,w/o LocalRef,8,-36.60532477
+Cameraman,5,w/o LocalRef,9,-36.60532477
+Cameraman,5,w/o LocalRef,10,-36.59906663
+Cameraman,5,E-MSSAO,1,-36.60532477
+Cameraman,5,E-MSSAO,2,-36.60532477
+Cameraman,5,E-MSSAO,3,-36.60532477
+Cameraman,5,E-MSSAO,4,-36.60532477
+Cameraman,5,E-MSSAO,5,-36.60532477
+Cameraman,5,E-MSSAO,6,-36.60532477
+Cameraman,5,E-MSSAO,7,-36.60532477
+Cameraman,5,E-MSSAO,8,-36.60532477
+Cameraman,5,E-MSSAO,9,-36.60532477
+Cameraman,5,E-MSSAO,10,-36.60532477
+Cameraman,10,MS-SAO,1,-59.12447115
+Cameraman,10,MS-SAO,2,-59.17562508
+Cameraman,10,MS-SAO,3,-58.97559467
+Cameraman,10,MS-SAO,4,-57.85266591
+Cameraman,10,MS-SAO,5,-59.19005123
+Cameraman,10,MS-SAO,6,-58.05731853
+Cameraman,10,MS-SAO,7,-59.06726039
+Cameraman,10,MS-SAO,8,-59.67020509
+Cameraman,10,MS-SAO,9,-59.71314868
+Cameraman,10,MS-SAO,10,-59.73326102
+Cameraman,10,w/o HistInit,1,-59.29667205
+Cameraman,10,w/o HistInit,2,-59.20086074
+Cameraman,10,w/o HistInit,3,-58.61009222
+Cameraman,10,w/o HistInit,4,-59.29667205
+Cameraman,10,w/o HistInit,5,-59.27361685
+Cameraman,10,w/o HistInit,6,-59.20680686
+Cameraman,10,w/o HistInit,7,-59.75381613
+Cameraman,10,w/o HistInit,8,-59.23794773
+Cameraman,10,w/o HistInit,9,-59.23230525
+Cameraman,10,w/o HistInit,10,-59.75381613
+Cameraman,10,w/o Valley,1,-59.23230525
+Cameraman,10,w/o Valley,2,-59.27361685
+Cameraman,10,w/o Valley,3,-58.61009222
+Cameraman,10,w/o Valley,4,-59.75381613
+Cameraman,10,w/o Valley,5,-59.17543292
+Cameraman,10,w/o Valley,6,-59.75381613
+Cameraman,10,w/o Valley,7,-59.23230525
+Cameraman,10,w/o Valley,8,-59.74699474
+Cameraman,10,w/o Valley,9,-59.23230525
+Cameraman,10,w/o Valley,10,-59.29667205
+Cameraman,10,w/o Sort,1,-59.75381613
+Cameraman,10,w/o Sort,2,-59.27361685
+Cameraman,10,w/o Sort,3,-59.75381613
+Cameraman,10,w/o Sort,4,-59.20680686
+Cameraman,10,w/o Sort,5,-59.59030767
+Cameraman,10,w/o Sort,6,-59.75381613
+Cameraman,10,w/o Sort,7,-58.07768239
+Cameraman,10,w/o Sort,8,-59.74699474
+Cameraman,10,w/o Sort,9,-59.25741996
+Cameraman,10,w/o Sort,10,-59.23757311
+Cameraman,10,w/o LocalRef,1,-59.62532325
+Cameraman,10,w/o LocalRef,2,-59.7416894
+Cameraman,10,w/o LocalRef,3,-59.22497473
+Cameraman,10,w/o LocalRef,4,-59.73414047
+Cameraman,10,w/o LocalRef,5,-59.73599229
+Cameraman,10,w/o LocalRef,6,-59.64762485
+Cameraman,10,w/o LocalRef,7,-59.23615954
+Cameraman,10,w/o LocalRef,8,-59.75312987
+Cameraman,10,w/o LocalRef,9,-59.15952619
+Cameraman,10,w/o LocalRef,10,-59.23434595
+Cameraman,10,E-MSSAO,1,-59.23230525
+Cameraman,10,E-MSSAO,2,-59.27361685
+Cameraman,10,E-MSSAO,3,-58.61009222
+Cameraman,10,E-MSSAO,4,-59.20680686
+Cameraman,10,E-MSSAO,5,-59.17543292
+Cameraman,10,E-MSSAO,6,-59.75381613
+Cameraman,10,E-MSSAO,7,-59.23230525
+Cameraman,10,E-MSSAO,8,-59.25741996
+Cameraman,10,E-MSSAO,9,-59.23230525
+Cameraman,10,E-MSSAO,10,-59.20680686
+Cameraman,15,MS-SAO,1,-76.67798931
+Cameraman,15,MS-SAO,2,-76.32869781
+Cameraman,15,MS-SAO,3,-76.27866293
+Cameraman,15,MS-SAO,4,-76.79238469
+Cameraman,15,MS-SAO,5,-77.02659795
+Cameraman,15,MS-SAO,6,-76.22082632
+Cameraman,15,MS-SAO,7,-75.74159007
+Cameraman,15,MS-SAO,8,-75.72739945
+Cameraman,15,MS-SAO,9,-76.57625678
+Cameraman,15,MS-SAO,10,-76.49456751
+Cameraman,15,w/o HistInit,1,-77.46227287
+Cameraman,15,w/o HistInit,2,-76.83311989
+Cameraman,15,w/o HistInit,3,-76.71279845
+Cameraman,15,w/o HistInit,4,-76.94146811
+Cameraman,15,w/o HistInit,5,-77.46227287
+Cameraman,15,w/o HistInit,6,-76.99125755
+Cameraman,15,w/o HistInit,7,-77.10608623
+Cameraman,15,w/o HistInit,8,-76.70124326
+Cameraman,15,w/o HistInit,9,-77.35347053
+Cameraman,15,w/o HistInit,10,-77.32455108
+Cameraman,15,w/o Valley,1,-76.79883843
+Cameraman,15,w/o Valley,2,-75.97922308
+Cameraman,15,w/o Valley,3,-76.27832592
+Cameraman,15,w/o Valley,4,-77.3715494
+Cameraman,15,w/o Valley,5,-76.49008287
+Cameraman,15,w/o Valley,6,-77.45200275
+Cameraman,15,w/o Valley,7,-76.24597394
+Cameraman,15,w/o Valley,8,-76.24719711
+Cameraman,15,w/o Valley,9,-76.15369194
+Cameraman,15,w/o Valley,10,-76.82621865
+Cameraman,15,w/o Sort,1,-76.70796846
+Cameraman,15,w/o Sort,2,-76.83777384
+Cameraman,15,w/o Sort,3,-77.10608623
+Cameraman,15,w/o Sort,4,-77.34232962
+Cameraman,15,w/o Sort,5,-77.3715494
+Cameraman,15,w/o Sort,6,-77.46227287
+Cameraman,15,w/o Sort,7,-77.36524906
+Cameraman,15,w/o Sort,8,-76.24719711
+Cameraman,15,w/o Sort,9,-76.83311989
+Cameraman,15,w/o Sort,10,-76.55655431
+Cameraman,15,w/o LocalRef,1,-77.25824404
+Cameraman,15,w/o LocalRef,2,-76.28885933
+Cameraman,15,w/o LocalRef,3,-76.71063371
+Cameraman,15,w/o LocalRef,4,-77.25562259
+Cameraman,15,w/o LocalRef,5,-76.51618899
+Cameraman,15,w/o LocalRef,6,-76.71748643
+Cameraman,15,w/o LocalRef,7,-76.20148503
+Cameraman,15,w/o LocalRef,8,-76.69299139
+Cameraman,15,w/o LocalRef,9,-76.82816361
+Cameraman,15,w/o LocalRef,10,-77.25607904
+Cameraman,15,E-MSSAO,1,-76.79883843
+Cameraman,15,E-MSSAO,2,-76.92560058
+Cameraman,15,E-MSSAO,3,-76.82082243
+Cameraman,15,E-MSSAO,4,-76.7877419
+Cameraman,15,E-MSSAO,5,-77.31732667
+Cameraman,15,E-MSSAO,6,-77.46227287
+Cameraman,15,E-MSSAO,7,-76.81925153
+Cameraman,15,E-MSSAO,8,-77.37838359
+Cameraman,15,E-MSSAO,9,-76.82621865
+Cameraman,15,E-MSSAO,10,-76.82449688
+Cameraman,20,MS-SAO,1,-91.25233914
+Cameraman,20,MS-SAO,2,-89.68493158
+Cameraman,20,MS-SAO,3,-91.40828224
+Cameraman,20,MS-SAO,4,-90.33634516
+Cameraman,20,MS-SAO,5,-90.41287788
+Cameraman,20,MS-SAO,6,-90.7261162
+Cameraman,20,MS-SAO,7,-88.33461662
+Cameraman,20,MS-SAO,8,-90.09736959
+Cameraman,20,MS-SAO,9,-90.17476312
+Cameraman,20,MS-SAO,10,-89.98434252
+Cameraman,20,w/o HistInit,1,-91.54156979
+Cameraman,20,w/o HistInit,2,-92.13685736
+Cameraman,20,w/o HistInit,3,-91.32681335
+Cameraman,20,w/o HistInit,4,-92.04801815
+Cameraman,20,w/o HistInit,5,-91.39153767
+Cameraman,20,w/o HistInit,6,-92.08665038
+Cameraman,20,w/o HistInit,7,-91.88315267
+Cameraman,20,w/o HistInit,8,-91.31642181
+Cameraman,20,w/o HistInit,9,-91.96358878
+Cameraman,20,w/o HistInit,10,-91.84064131
+Cameraman,20,w/o Valley,1,-90.63022837
+Cameraman,20,w/o Valley,2,-90.89331117
+Cameraman,20,w/o Valley,3,-90.92084469
+Cameraman,20,w/o Valley,4,-91.57202141
+Cameraman,20,w/o Valley,5,-91.34350152
+Cameraman,20,w/o Valley,6,-91.83000129
+Cameraman,20,w/o Valley,7,-92.02117582
+Cameraman,20,w/o Valley,8,-91.55739318
+Cameraman,20,w/o Valley,9,-91.46510418
+Cameraman,20,w/o Valley,10,-91.62713939
+Cameraman,20,w/o Sort,1,-91.39042073
+Cameraman,20,w/o Sort,2,-90.89331117
+Cameraman,20,w/o Sort,3,-91.47074384
+Cameraman,20,w/o Sort,4,-91.92190582
+Cameraman,20,w/o Sort,5,-92.03579337
+Cameraman,20,w/o Sort,6,-91.43773468
+Cameraman,20,w/o Sort,7,-91.46902046
+Cameraman,20,w/o Sort,8,-91.47870607
+Cameraman,20,w/o Sort,9,-91.66764297
+Cameraman,20,w/o Sort,10,-91.62045574
+Cameraman,20,w/o LocalRef,1,-91.08003291
+Cameraman,20,w/o LocalRef,2,-91.19535811
+Cameraman,20,w/o LocalRef,3,-91.57609067
+Cameraman,20,w/o LocalRef,4,-91.76480903
+Cameraman,20,w/o LocalRef,5,-91.27973016
+Cameraman,20,w/o LocalRef,6,-91.67624182
+Cameraman,20,w/o LocalRef,7,-91.89014998
+Cameraman,20,w/o LocalRef,8,-91.71418894
+Cameraman,20,w/o LocalRef,9,-91.77315417
+Cameraman,20,w/o LocalRef,10,-91.21955765
+Cameraman,20,E-MSSAO,1,-91.94513099
+Cameraman,20,E-MSSAO,2,-90.89331117
+Cameraman,20,E-MSSAO,3,-92.08011873
+Cameraman,20,E-MSSAO,4,-91.65458442
+Cameraman,20,E-MSSAO,5,-91.76370123
+Cameraman,20,E-MSSAO,6,-92.03111566
+Cameraman,20,E-MSSAO,7,-92.02117582
+Cameraman,20,E-MSSAO,8,-91.55739318
+Cameraman,20,E-MSSAO,9,-92.12503491
+Cameraman,20,E-MSSAO,10,-91.29780993
+Cameraman,25,MS-SAO,1,-103.3079587
+Cameraman,25,MS-SAO,2,-102.90258389
+Cameraman,25,MS-SAO,3,-103.53714903
+Cameraman,25,MS-SAO,4,-100.87160965
+Cameraman,25,MS-SAO,5,-100.57707561
+Cameraman,25,MS-SAO,6,-103.03901957
+Cameraman,25,MS-SAO,7,-102.9676646
+Cameraman,25,MS-SAO,8,-103.33692105
+Cameraman,25,MS-SAO,9,-103.86337182
+Cameraman,25,MS-SAO,10,-103.6997161
+Cameraman,25,w/o HistInit,1,-104.75329913
+Cameraman,25,w/o HistInit,2,-104.84713132
+Cameraman,25,w/o HistInit,3,-104.97732283
+Cameraman,25,w/o HistInit,4,-104.52837225
+Cameraman,25,w/o HistInit,5,-103.34143662
+Cameraman,25,w/o HistInit,6,-104.85597689
+Cameraman,25,w/o HistInit,7,-105.18120414
+Cameraman,25,w/o HistInit,8,-104.56847444
+Cameraman,25,w/o HistInit,9,-105.11497656
+Cameraman,25,w/o HistInit,10,-104.05309853
+Cameraman,25,w/o Valley,1,-104.29486078
+Cameraman,25,w/o Valley,2,-104.79586435
+Cameraman,25,w/o Valley,3,-104.36056847
+Cameraman,25,w/o Valley,4,-104.4397298
+Cameraman,25,w/o Valley,5,-104.09307209
+Cameraman,25,w/o Valley,6,-104.5270566
+Cameraman,25,w/o Valley,7,-104.6590523
+Cameraman,25,w/o Valley,8,-104.28220887
+Cameraman,25,w/o Valley,9,-104.31749616
+Cameraman,25,w/o Valley,10,-105.24245339
+Cameraman,25,w/o Sort,1,-104.29486078
+Cameraman,25,w/o Sort,2,-104.79327355
+Cameraman,25,w/o Sort,3,-104.36056847
+Cameraman,25,w/o Sort,4,-105.15020666
+Cameraman,25,w/o Sort,5,-104.74519664
+Cameraman,25,w/o Sort,6,-103.9851477
+Cameraman,25,w/o Sort,7,-105.07152972
+Cameraman,25,w/o Sort,8,-104.7875752
+Cameraman,25,w/o Sort,9,-104.0005682
+Cameraman,25,w/o Sort,10,-103.76594792
+Cameraman,25,w/o LocalRef,1,-104.68408642
+Cameraman,25,w/o LocalRef,2,-104.72437247
+Cameraman,25,w/o LocalRef,3,-104.5657066
+Cameraman,25,w/o LocalRef,4,-104.53407691
+Cameraman,25,w/o LocalRef,5,-104.81997863
+Cameraman,25,w/o LocalRef,6,-104.28495388
+Cameraman,25,w/o LocalRef,7,-104.95785278
+Cameraman,25,w/o LocalRef,8,-104.97643741
+Cameraman,25,w/o LocalRef,9,-104.77688446
+Cameraman,25,w/o LocalRef,10,-104.4358995
+Cameraman,25,E-MSSAO,1,-104.41009276
+Cameraman,25,E-MSSAO,2,-104.79586435
+Cameraman,25,E-MSSAO,3,-104.36056847
+Cameraman,25,E-MSSAO,4,-105.2349086
+Cameraman,25,E-MSSAO,5,-104.73508795
+Cameraman,25,E-MSSAO,6,-105.02026446
+Cameraman,25,E-MSSAO,7,-104.66332241
+Cameraman,25,E-MSSAO,8,-104.72411564
+Cameraman,25,E-MSSAO,9,-104.73691064
+Cameraman,25,E-MSSAO,10,-105.2596463
+Chelsea,5,MS-SAO,1,-34.13212535
+Chelsea,5,MS-SAO,2,-34.13212535
+Chelsea,5,MS-SAO,3,-34.13212535
+Chelsea,5,MS-SAO,4,-34.13212535
+Chelsea,5,MS-SAO,5,-34.13212535
+Chelsea,5,MS-SAO,6,-34.13212535
+Chelsea,5,MS-SAO,7,-34.13212535
+Chelsea,5,MS-SAO,8,-34.11052353
+Chelsea,5,MS-SAO,9,-34.13212535
+Chelsea,5,MS-SAO,10,-34.13212535
+Chelsea,5,w/o HistInit,1,-34.13212535
+Chelsea,5,w/o HistInit,2,-34.12784404
+Chelsea,5,w/o HistInit,3,-34.13212535
+Chelsea,5,w/o HistInit,4,-34.12784404
+Chelsea,5,w/o HistInit,5,-34.12784404
+Chelsea,5,w/o HistInit,6,-34.12784404
+Chelsea,5,w/o HistInit,7,-34.12784404
+Chelsea,5,w/o HistInit,8,-34.13212535
+Chelsea,5,w/o HistInit,9,-34.12784404
+Chelsea,5,w/o HistInit,10,-34.13212535
+Chelsea,5,w/o Valley,1,-34.13212535
+Chelsea,5,w/o Valley,2,-34.13212535
+Chelsea,5,w/o Valley,3,-34.13212535
+Chelsea,5,w/o Valley,4,-34.13212535
+Chelsea,5,w/o Valley,5,-34.11052353
+Chelsea,5,w/o Valley,6,-34.13212535
+Chelsea,5,w/o Valley,7,-34.12784404
+Chelsea,5,w/o Valley,8,-34.13212535
+Chelsea,5,w/o Valley,9,-34.11052353
+Chelsea,5,w/o Valley,10,-34.13212535
+Chelsea,5,w/o Sort,1,-34.13212535
+Chelsea,5,w/o Sort,2,-34.12784404
+Chelsea,5,w/o Sort,3,-34.13212535
+Chelsea,5,w/o Sort,4,-34.12784404
+Chelsea,5,w/o Sort,5,-34.11052353
+Chelsea,5,w/o Sort,6,-34.13212535
+Chelsea,5,w/o Sort,7,-34.11052353
+Chelsea,5,w/o Sort,8,-34.13212535
+Chelsea,5,w/o Sort,9,-34.12784404
+Chelsea,5,w/o Sort,10,-34.13212535
+Chelsea,5,w/o LocalRef,1,-34.13212535
+Chelsea,5,w/o LocalRef,2,-34.13212535
+Chelsea,5,w/o LocalRef,3,-34.13212535
+Chelsea,5,w/o LocalRef,4,-34.12784404
+Chelsea,5,w/o LocalRef,5,-34.12911662
+Chelsea,5,w/o LocalRef,6,-34.12723625
+Chelsea,5,w/o LocalRef,7,-34.13212535
+Chelsea,5,w/o LocalRef,8,-34.13212535
+Chelsea,5,w/o LocalRef,9,-34.13212535
+Chelsea,5,w/o LocalRef,10,-34.13212535
+Chelsea,5,E-MSSAO,1,-34.13212535
+Chelsea,5,E-MSSAO,2,-34.13212535
+Chelsea,5,E-MSSAO,3,-34.13212535
+Chelsea,5,E-MSSAO,4,-34.13212535
+Chelsea,5,E-MSSAO,5,-34.13212535
+Chelsea,5,E-MSSAO,6,-34.11052353
+Chelsea,5,E-MSSAO,7,-34.13212535
+Chelsea,5,E-MSSAO,8,-34.13212535
+Chelsea,5,E-MSSAO,9,-34.11052353
+Chelsea,5,E-MSSAO,10,-34.13212535
+Chelsea,10,MS-SAO,1,-53.04596144
+Chelsea,10,MS-SAO,2,-52.74020699
+Chelsea,10,MS-SAO,3,-53.00892028
+Chelsea,10,MS-SAO,4,-53.07683451
+Chelsea,10,MS-SAO,5,-53.19858881
+Chelsea,10,MS-SAO,6,-53.30564009
+Chelsea,10,MS-SAO,7,-53.27670028
+Chelsea,10,MS-SAO,8,-53.15859467
+Chelsea,10,MS-SAO,9,-53.20634088
+Chelsea,10,MS-SAO,10,-53.14297599
+Chelsea,10,w/o HistInit,1,-53.28698117
+Chelsea,10,w/o HistInit,2,-53.14159973
+Chelsea,10,w/o HistInit,3,-53.3042769
+Chelsea,10,w/o HistInit,4,-53.17320861
+Chelsea,10,w/o HistInit,5,-53.31340034
+Chelsea,10,w/o HistInit,6,-53.08724586
+Chelsea,10,w/o HistInit,7,-53.29023923
+Chelsea,10,w/o HistInit,8,-53.32395766
+Chelsea,10,w/o HistInit,9,-53.30866943
+Chelsea,10,w/o HistInit,10,-53.31073635
+Chelsea,10,w/o Valley,1,-53.31073635
+Chelsea,10,w/o Valley,2,-53.30866943
+Chelsea,10,w/o Valley,3,-53.08724586
+Chelsea,10,w/o Valley,4,-53.17467568
+Chelsea,10,w/o Valley,5,-53.33013442
+Chelsea,10,w/o Valley,6,-53.31340034
+Chelsea,10,w/o Valley,7,-53.29315803
+Chelsea,10,w/o Valley,8,-53.32022385
+Chelsea,10,w/o Valley,9,-53.30866943
+Chelsea,10,w/o Valley,10,-53.2980869
+Chelsea,10,w/o Sort,1,-53.28698117
+Chelsea,10,w/o Sort,2,-53.08724586
+Chelsea,10,w/o Sort,3,-53.32093402
+Chelsea,10,w/o Sort,4,-53.17467568
+Chelsea,10,w/o Sort,5,-53.16081594
+Chelsea,10,w/o Sort,6,-53.14159973
+Chelsea,10,w/o Sort,7,-53.30866943
+Chelsea,10,w/o Sort,8,-53.28698117
+Chelsea,10,w/o Sort,9,-53.08724586
+Chelsea,10,w/o Sort,10,-53.06538958
+Chelsea,10,w/o LocalRef,1,-53.21125326
+Chelsea,10,w/o LocalRef,2,-53.04555802
+Chelsea,10,w/o LocalRef,3,-53.23079121
+Chelsea,10,w/o LocalRef,4,-53.29315803
+Chelsea,10,w/o LocalRef,5,-53.15518536
+Chelsea,10,w/o LocalRef,6,-53.16189433
+Chelsea,10,w/o LocalRef,7,-53.26648644
+Chelsea,10,w/o LocalRef,8,-53.32923861
+Chelsea,10,w/o LocalRef,9,-53.11263199
+Chelsea,10,w/o LocalRef,10,-53.17320861
+Chelsea,10,E-MSSAO,1,-53.30087735
+Chelsea,10,E-MSSAO,2,-53.31340034
+Chelsea,10,E-MSSAO,3,-53.28402172
+Chelsea,10,E-MSSAO,4,-53.17467568
+Chelsea,10,E-MSSAO,5,-53.33221557
+Chelsea,10,E-MSSAO,6,-53.33013442
+Chelsea,10,E-MSSAO,7,-53.29315803
+Chelsea,10,E-MSSAO,8,-53.31404699
+Chelsea,10,E-MSSAO,9,-53.2980869
+Chelsea,10,E-MSSAO,10,-53.2980869
+Chelsea,15,MS-SAO,1,-67.60672735
+Chelsea,15,MS-SAO,2,-68.35783909
+Chelsea,15,MS-SAO,3,-68.26965311
+Chelsea,15,MS-SAO,4,-68.09183603
+Chelsea,15,MS-SAO,5,-68.26379659
+Chelsea,15,MS-SAO,6,-67.86423613
+Chelsea,15,MS-SAO,7,-67.38967165
+Chelsea,15,MS-SAO,8,-67.02428623
+Chelsea,15,MS-SAO,9,-66.58704213
+Chelsea,15,MS-SAO,10,-67.79040281
+Chelsea,15,w/o HistInit,1,-68.54910307
+Chelsea,15,w/o HistInit,2,-68.44468909
+Chelsea,15,w/o HistInit,3,-68.20663235
+Chelsea,15,w/o HistInit,4,-68.48324142
+Chelsea,15,w/o HistInit,5,-68.54938936
+Chelsea,15,w/o HistInit,6,-68.45706966
+Chelsea,15,w/o HistInit,7,-68.45105199
+Chelsea,15,w/o HistInit,8,-68.28970896
+Chelsea,15,w/o HistInit,9,-68.45685934
+Chelsea,15,w/o HistInit,10,-68.4144341
+Chelsea,15,w/o Valley,1,-68.06291255
+Chelsea,15,w/o Valley,2,-68.43688907
+Chelsea,15,w/o Valley,3,-68.42809206
+Chelsea,15,w/o Valley,4,-68.54910307
+Chelsea,15,w/o Valley,5,-65.798758
+Chelsea,15,w/o Valley,6,-67.79324648
+Chelsea,15,w/o Valley,7,-65.755872
+Chelsea,15,w/o Valley,8,-68.42945182
+Chelsea,15,w/o Valley,9,-68.47806523
+Chelsea,15,w/o Valley,10,-65.66458018
+Chelsea,15,w/o Sort,1,-67.81335481
+Chelsea,15,w/o Sort,2,-67.79954436
+Chelsea,15,w/o Sort,3,-68.50626025
+Chelsea,15,w/o Sort,4,-68.44837489
+Chelsea,15,w/o Sort,5,-68.06291255
+Chelsea,15,w/o Sort,6,-68.47231185
+Chelsea,15,w/o Sort,7,-68.28886238
+Chelsea,15,w/o Sort,8,-67.87678696
+Chelsea,15,w/o Sort,9,-68.47097362
+Chelsea,15,w/o Sort,10,-68.02351412
+Chelsea,15,w/o LocalRef,1,-68.12144294
+Chelsea,15,w/o LocalRef,2,-68.38056989
+Chelsea,15,w/o LocalRef,3,-66.7112242
+Chelsea,15,w/o LocalRef,4,-67.29604739
+Chelsea,15,w/o LocalRef,5,-67.21641954
+Chelsea,15,w/o LocalRef,6,-68.00433994
+Chelsea,15,w/o LocalRef,7,-68.31488821
+Chelsea,15,w/o LocalRef,8,-67.68664485
+Chelsea,15,w/o LocalRef,9,-68.11638203
+Chelsea,15,w/o LocalRef,10,-67.75515988
+Chelsea,15,E-MSSAO,1,-68.06291255
+Chelsea,15,E-MSSAO,2,-68.43688907
+Chelsea,15,E-MSSAO,3,-68.42809206
+Chelsea,15,E-MSSAO,4,-68.54910307
+Chelsea,15,E-MSSAO,5,-68.46003199
+Chelsea,15,E-MSSAO,6,-68.35845085
+Chelsea,15,E-MSSAO,7,-68.44946718
+Chelsea,15,E-MSSAO,8,-68.42945182
+Chelsea,15,E-MSSAO,9,-68.47806523
+Chelsea,15,E-MSSAO,10,-68.17184863
+Chelsea,20,MS-SAO,1,-79.9486931
+Chelsea,20,MS-SAO,2,-78.72136376
+Chelsea,20,MS-SAO,3,-78.00537357
+Chelsea,20,MS-SAO,4,-79.61845811
+Chelsea,20,MS-SAO,5,-78.49312517
+Chelsea,20,MS-SAO,6,-77.47041716
+Chelsea,20,MS-SAO,7,-78.88857383
+Chelsea,20,MS-SAO,8,-80.24127676
+Chelsea,20,MS-SAO,9,-79.00367881
+Chelsea,20,MS-SAO,10,-79.23651134
+Chelsea,20,w/o HistInit,1,-80.56283513
+Chelsea,20,w/o HistInit,2,-79.71708915
+Chelsea,20,w/o HistInit,3,-80.82889328
+Chelsea,20,w/o HistInit,4,-80.69802677
+Chelsea,20,w/o HistInit,5,-80.37466568
+Chelsea,20,w/o HistInit,6,-80.60066008
+Chelsea,20,w/o HistInit,7,-78.31003281
+Chelsea,20,w/o HistInit,8,-78.56616066
+Chelsea,20,w/o HistInit,9,-80.34436279
+Chelsea,20,w/o HistInit,10,-80.36243657
+Chelsea,20,w/o Valley,1,-80.53376942
+Chelsea,20,w/o Valley,2,-79.81587642
+Chelsea,20,w/o Valley,3,-78.30357688
+Chelsea,20,w/o Valley,4,-78.34723099
+Chelsea,20,w/o Valley,5,-78.67825755
+Chelsea,20,w/o Valley,6,-78.31003281
+Chelsea,20,w/o Valley,7,-76.2138131
+Chelsea,20,w/o Valley,8,-80.00659188
+Chelsea,20,w/o Valley,9,-76.23182438
+Chelsea,20,w/o Valley,10,-78.54415986
+Chelsea,20,w/o Sort,1,-80.56738476
+Chelsea,20,w/o Sort,2,-80.41347522
+Chelsea,20,w/o Sort,3,-78.12350456
+Chelsea,20,w/o Sort,4,-78.52194333
+Chelsea,20,w/o Sort,5,-80.80762062
+Chelsea,20,w/o Sort,6,-80.34404236
+Chelsea,20,w/o Sort,7,-79.74719093
+Chelsea,20,w/o Sort,8,-78.34623789
+Chelsea,20,w/o Sort,9,-80.63485343
+Chelsea,20,w/o Sort,10,-80.53502519
+Chelsea,20,w/o LocalRef,1,-78.15512853
+Chelsea,20,w/o LocalRef,2,-79.59271808
+Chelsea,20,w/o LocalRef,3,-79.61206957
+Chelsea,20,w/o LocalRef,4,-78.73576055
+Chelsea,20,w/o LocalRef,5,-78.97795981
+Chelsea,20,w/o LocalRef,6,-78.54104639
+Chelsea,20,w/o LocalRef,7,-80.24425935
+Chelsea,20,w/o LocalRef,8,-79.65591296
+Chelsea,20,w/o LocalRef,9,-78.33282281
+Chelsea,20,w/o LocalRef,10,-77.77751757
+Chelsea,20,E-MSSAO,1,-80.53376942
+Chelsea,20,E-MSSAO,2,-79.81587642
+Chelsea,20,E-MSSAO,3,-81.00099424
+Chelsea,20,E-MSSAO,4,-80.43586472
+Chelsea,20,E-MSSAO,5,-81.0078458
+Chelsea,20,E-MSSAO,6,-80.64665233
+Chelsea,20,E-MSSAO,7,-80.90592625
+Chelsea,20,E-MSSAO,8,-80.00766821
+Chelsea,20,E-MSSAO,9,-78.62315194
+Chelsea,20,E-MSSAO,10,-80.58671972
+Chelsea,25,MS-SAO,1,-87.66527764
+Chelsea,25,MS-SAO,2,-84.45100202
+Chelsea,25,MS-SAO,3,-88.36958484
+Chelsea,25,MS-SAO,4,-89.56762698
+Chelsea,25,MS-SAO,5,-84.13967464
+Chelsea,25,MS-SAO,6,-88.48243648
+Chelsea,25,MS-SAO,7,-87.83909121
+Chelsea,25,MS-SAO,8,-88.94145817
+Chelsea,25,MS-SAO,9,-89.40329314
+Chelsea,25,MS-SAO,10,-89.49166147
+Chelsea,25,w/o HistInit,1,-90.633148
+Chelsea,25,w/o HistInit,2,-89.0783965
+Chelsea,25,w/o HistInit,3,-89.06134908
+Chelsea,25,w/o HistInit,4,-90.74973131
+Chelsea,25,w/o HistInit,5,-89.84880273
+Chelsea,25,w/o HistInit,6,-90.12671499
+Chelsea,25,w/o HistInit,7,-89.08631788
+Chelsea,25,w/o HistInit,8,-88.8744974
+Chelsea,25,w/o HistInit,9,-89.00743279
+Chelsea,25,w/o HistInit,10,-90.74298162
+Chelsea,25,w/o Valley,1,-84.72920558
+Chelsea,25,w/o Valley,2,-88.7273128
+Chelsea,25,w/o Valley,3,-84.77724417
+Chelsea,25,w/o Valley,4,-85.27041339
+Chelsea,25,w/o Valley,5,-89.15663145
+Chelsea,25,w/o Valley,6,-90.2247367
+Chelsea,25,w/o Valley,7,-85.04738315
+Chelsea,25,w/o Valley,8,-84.80154026
+Chelsea,25,w/o Valley,9,-89.00779831
+Chelsea,25,w/o Valley,10,-86.67074959
+Chelsea,25,w/o Sort,1,-89.57645102
+Chelsea,25,w/o Sort,2,-88.80777042
+Chelsea,25,w/o Sort,3,-88.78681329
+Chelsea,25,w/o Sort,4,-91.04840584
+Chelsea,25,w/o Sort,5,-88.99551135
+Chelsea,25,w/o Sort,6,-87.20885179
+Chelsea,25,w/o Sort,7,-86.65431837
+Chelsea,25,w/o Sort,8,-86.47954713
+Chelsea,25,w/o Sort,9,-89.7616142
+Chelsea,25,w/o Sort,10,-88.76863411
+Chelsea,25,w/o LocalRef,1,-85.5698782
+Chelsea,25,w/o LocalRef,2,-88.99540174
+Chelsea,25,w/o LocalRef,3,-84.8925472
+Chelsea,25,w/o LocalRef,4,-88.44872243
+Chelsea,25,w/o LocalRef,5,-86.54178621
+Chelsea,25,w/o LocalRef,6,-90.5468178
+Chelsea,25,w/o LocalRef,7,-87.43626819
+Chelsea,25,w/o LocalRef,8,-88.54102366
+Chelsea,25,w/o LocalRef,9,-87.83664194
+Chelsea,25,w/o LocalRef,10,-86.08783697
+Chelsea,25,E-MSSAO,1,-91.11202322
+Chelsea,25,E-MSSAO,2,-90.66572478
+Chelsea,25,E-MSSAO,3,-88.62611094
+Chelsea,25,E-MSSAO,4,-91.0581478
+Chelsea,25,E-MSSAO,5,-89.67832733
+Chelsea,25,E-MSSAO,6,-90.2247367
+Chelsea,25,E-MSSAO,7,-90.83515641
+Chelsea,25,E-MSSAO,8,-88.27280902
+Chelsea,25,E-MSSAO,9,-91.15752323
+Chelsea,25,E-MSSAO,10,-90.42236769
+Coffee,5,MS-SAO,1,-36.28926948
+Coffee,5,MS-SAO,2,-36.28474197
+Coffee,5,MS-SAO,3,-36.28474197
+Coffee,5,MS-SAO,4,-36.28926948
+Coffee,5,MS-SAO,5,-36.28474197
+Coffee,5,MS-SAO,6,-36.28926948
+Coffee,5,MS-SAO,7,-36.28926948
+Coffee,5,MS-SAO,8,-36.28474197
+Coffee,5,MS-SAO,9,-36.28926948
+Coffee,5,MS-SAO,10,-36.28905622
+Coffee,5,w/o HistInit,1,-36.30689528
+Coffee,5,w/o HistInit,2,-36.30587935
+Coffee,5,w/o HistInit,3,-36.28926948
+Coffee,5,w/o HistInit,4,-36.28926948
+Coffee,5,w/o HistInit,5,-36.30689528
+Coffee,5,w/o HistInit,6,-36.28474197
+Coffee,5,w/o HistInit,7,-36.30689528
+Coffee,5,w/o HistInit,8,-36.28474197
+Coffee,5,w/o HistInit,9,-36.28926948
+Coffee,5,w/o HistInit,10,-36.30587935
+Coffee,5,w/o Valley,1,-36.30689528
+Coffee,5,w/o Valley,2,-36.30689528
+Coffee,5,w/o Valley,3,-36.28474197
+Coffee,5,w/o Valley,4,-36.28926948
+Coffee,5,w/o Valley,5,-36.30689528
+Coffee,5,w/o Valley,6,-36.28926948
+Coffee,5,w/o Valley,7,-36.28926948
+Coffee,5,w/o Valley,8,-36.28905622
+Coffee,5,w/o Valley,9,-36.28905622
+Coffee,5,w/o Valley,10,-36.30587935
+Coffee,5,w/o Sort,1,-36.30689528
+Coffee,5,w/o Sort,2,-36.30587935
+Coffee,5,w/o Sort,3,-36.28926948
+Coffee,5,w/o Sort,4,-36.28926948
+Coffee,5,w/o Sort,5,-36.28904156
+Coffee,5,w/o Sort,6,-36.28474197
+Coffee,5,w/o Sort,7,-36.28905622
+Coffee,5,w/o Sort,8,-36.28474197
+Coffee,5,w/o Sort,9,-36.28474197
+Coffee,5,w/o Sort,10,-36.28474197
+Coffee,5,w/o LocalRef,1,-36.30689528
+Coffee,5,w/o LocalRef,2,-36.30689528
+Coffee,5,w/o LocalRef,3,-36.28754267
+Coffee,5,w/o LocalRef,4,-36.30587935
+Coffee,5,w/o LocalRef,5,-36.30689528
+Coffee,5,w/o LocalRef,6,-36.28926948
+Coffee,5,w/o LocalRef,7,-36.28926948
+Coffee,5,w/o LocalRef,8,-36.30587935
+Coffee,5,w/o LocalRef,9,-36.30587935
+Coffee,5,w/o LocalRef,10,-36.30689528
+Coffee,5,E-MSSAO,1,-36.30689528
+Coffee,5,E-MSSAO,2,-36.30689528
+Coffee,5,E-MSSAO,3,-36.28474197
+Coffee,5,E-MSSAO,4,-36.28926948
+Coffee,5,E-MSSAO,5,-36.30587935
+Coffee,5,E-MSSAO,6,-36.28926948
+Coffee,5,E-MSSAO,7,-36.28926948
+Coffee,5,E-MSSAO,8,-36.28905622
+Coffee,5,E-MSSAO,9,-36.28474197
+Coffee,5,E-MSSAO,10,-36.30587935
+Coffee,10,MS-SAO,1,-58.11148438
+Coffee,10,MS-SAO,2,-58.0360723
+Coffee,10,MS-SAO,3,-57.8697771
+Coffee,10,MS-SAO,4,-58.12077684
+Coffee,10,MS-SAO,5,-57.93506793
+Coffee,10,MS-SAO,6,-58.04554819
+Coffee,10,MS-SAO,7,-58.15084712
+Coffee,10,MS-SAO,8,-58.05804148
+Coffee,10,MS-SAO,9,-58.14614595
+Coffee,10,MS-SAO,10,-58.12058492
+Coffee,10,w/o HistInit,1,-57.96997567
+Coffee,10,w/o HistInit,2,-58.15422046
+Coffee,10,w/o HistInit,3,-58.11002598
+Coffee,10,w/o HistInit,4,-58.1168189
+Coffee,10,w/o HistInit,5,-58.03689498
+Coffee,10,w/o HistInit,6,-58.11967491
+Coffee,10,w/o HistInit,7,-58.15613171
+Coffee,10,w/o HistInit,8,-58.11805657
+Coffee,10,w/o HistInit,9,-58.04550166
+Coffee,10,w/o HistInit,10,-58.15613171
+Coffee,10,w/o Valley,1,-58.11967491
+Coffee,10,w/o Valley,2,-58.11805657
+Coffee,10,w/o Valley,3,-58.11805657
+Coffee,10,w/o Valley,4,-58.15613171
+Coffee,10,w/o Valley,5,-57.96997567
+Coffee,10,w/o Valley,6,-58.15447252
+Coffee,10,w/o Valley,7,-58.11002598
+Coffee,10,w/o Valley,8,-58.15613171
+Coffee,10,w/o Valley,9,-58.11805657
+Coffee,10,w/o Valley,10,-58.15422046
+Coffee,10,w/o Sort,1,-58.11967491
+Coffee,10,w/o Sort,2,-58.11805657
+Coffee,10,w/o Sort,3,-58.15447252
+Coffee,10,w/o Sort,4,-58.11967491
+Coffee,10,w/o Sort,5,-58.15613171
+Coffee,10,w/o Sort,6,-58.15447252
+Coffee,10,w/o Sort,7,-57.96997567
+Coffee,10,w/o Sort,8,-58.15613171
+Coffee,10,w/o Sort,9,-58.1461883
+Coffee,10,w/o Sort,10,-57.9699264
+Coffee,10,w/o LocalRef,1,-58.14757042
+Coffee,10,w/o LocalRef,2,-58.10533145
+Coffee,10,w/o LocalRef,3,-58.1433331
+Coffee,10,w/o LocalRef,4,-58.11492502
+Coffee,10,w/o LocalRef,5,-57.96053828
+Coffee,10,w/o LocalRef,6,-58.15422046
+Coffee,10,w/o LocalRef,7,-58.10377334
+Coffee,10,w/o LocalRef,8,-58.14198025
+Coffee,10,w/o LocalRef,9,-58.09736314
+Coffee,10,w/o LocalRef,10,-58.15041422
+Coffee,10,E-MSSAO,1,-58.11967491
+Coffee,10,E-MSSAO,2,-58.11805657
+Coffee,10,E-MSSAO,3,-58.11805657
+Coffee,10,E-MSSAO,4,-58.15613171
+Coffee,10,E-MSSAO,5,-57.96997567
+Coffee,10,E-MSSAO,6,-58.15447252
+Coffee,10,E-MSSAO,7,-57.73992066
+Coffee,10,E-MSSAO,8,-58.15613171
+Coffee,10,E-MSSAO,9,-58.03478615
+Coffee,10,E-MSSAO,10,-58.15422046
+Coffee,15,MS-SAO,1,-75.57242115
+Coffee,15,MS-SAO,2,-75.69677825
+Coffee,15,MS-SAO,3,-75.6396685
+Coffee,15,MS-SAO,4,-75.53009602
+Coffee,15,MS-SAO,5,-75.1571523
+Coffee,15,MS-SAO,6,-75.77534447
+Coffee,15,MS-SAO,7,-75.78125513
+Coffee,15,MS-SAO,8,-74.74189363
+Coffee,15,MS-SAO,9,-74.9584319
+Coffee,15,MS-SAO,10,-74.82704172
+Coffee,15,w/o HistInit,1,-75.77666133
+Coffee,15,w/o HistInit,2,-75.81654552
+Coffee,15,w/o HistInit,3,-75.97431041
+Coffee,15,w/o HistInit,4,-75.81666607
+Coffee,15,w/o HistInit,5,-75.81207627
+Coffee,15,w/o HistInit,6,-75.79695951
+Coffee,15,w/o HistInit,7,-75.85671738
+Coffee,15,w/o HistInit,8,-75.87380882
+Coffee,15,w/o HistInit,9,-75.74332882
+Coffee,15,w/o HistInit,10,-75.83371295
+Coffee,15,w/o Valley,1,-75.49994422
+Coffee,15,w/o Valley,2,-75.59209444
+Coffee,15,w/o Valley,3,-75.38275099
+Coffee,15,w/o Valley,4,-75.74059184
+Coffee,15,w/o Valley,5,-75.85671738
+Coffee,15,w/o Valley,6,-75.74950286
+Coffee,15,w/o Valley,7,-75.74675062
+Coffee,15,w/o Valley,8,-75.25829741
+Coffee,15,w/o Valley,9,-75.96730053
+Coffee,15,w/o Valley,10,-75.77730175
+Coffee,15,w/o Sort,1,-75.50923968
+Coffee,15,w/o Sort,2,-75.42316991
+Coffee,15,w/o Sort,3,-75.95497203
+Coffee,15,w/o Sort,4,-75.58582594
+Coffee,15,w/o Sort,5,-75.32238934
+Coffee,15,w/o Sort,6,-75.76994043
+Coffee,15,w/o Sort,7,-75.6929009
+Coffee,15,w/o Sort,8,-75.76389078
+Coffee,15,w/o Sort,9,-75.95497203
+Coffee,15,w/o Sort,10,-75.38505353
+Coffee,15,w/o LocalRef,1,-75.81827954
+Coffee,15,w/o LocalRef,2,-75.74691743
+Coffee,15,w/o LocalRef,3,-75.87862741
+Coffee,15,w/o LocalRef,4,-75.75022771
+Coffee,15,w/o LocalRef,5,-75.98580764
+Coffee,15,w/o LocalRef,6,-75.94272463
+Coffee,15,w/o LocalRef,7,-75.89508503
+Coffee,15,w/o LocalRef,8,-75.79864021
+Coffee,15,w/o LocalRef,9,-75.76790434
+Coffee,15,w/o LocalRef,10,-75.80047678
+Coffee,15,E-MSSAO,1,-75.49994422
+Coffee,15,E-MSSAO,2,-75.59209444
+Coffee,15,E-MSSAO,3,-75.38275099
+Coffee,15,E-MSSAO,4,-75.74059184
+Coffee,15,E-MSSAO,5,-75.85671738
+Coffee,15,E-MSSAO,6,-75.7150535
+Coffee,15,E-MSSAO,7,-75.74591884
+Coffee,15,E-MSSAO,8,-75.83371295
+Coffee,15,E-MSSAO,9,-75.96989679
+Coffee,15,E-MSSAO,10,-75.72084985
+Coffee,20,MS-SAO,1,-90.12920015
+Coffee,20,MS-SAO,2,-90.53432792
+Coffee,20,MS-SAO,3,-90.42380662
+Coffee,20,MS-SAO,4,-89.56211211
+Coffee,20,MS-SAO,5,-90.1202196
+Coffee,20,MS-SAO,6,-89.95836809
+Coffee,20,MS-SAO,7,-89.57661991
+Coffee,20,MS-SAO,8,-88.81394043
+Coffee,20,MS-SAO,9,-89.29474589
+Coffee,20,MS-SAO,10,-89.50596785
+Coffee,20,w/o HistInit,1,-90.88894582
+Coffee,20,w/o HistInit,2,-91.20036291
+Coffee,20,w/o HistInit,3,-90.7469451
+Coffee,20,w/o HistInit,4,-90.7738856
+Coffee,20,w/o HistInit,5,-90.72212445
+Coffee,20,w/o HistInit,6,-90.44218126
+Coffee,20,w/o HistInit,7,-90.86879632
+Coffee,20,w/o HistInit,8,-91.22714348
+Coffee,20,w/o HistInit,9,-90.5686879
+Coffee,20,w/o HistInit,10,-91.12837458
+Coffee,20,w/o Valley,1,-90.68423146
+Coffee,20,w/o Valley,2,-91.22242436
+Coffee,20,w/o Valley,3,-91.23867962
+Coffee,20,w/o Valley,4,-90.05184732
+Coffee,20,w/o Valley,5,-90.80000398
+Coffee,20,w/o Valley,6,-91.18703619
+Coffee,20,w/o Valley,7,-90.53289694
+Coffee,20,w/o Valley,8,-91.23040812
+Coffee,20,w/o Valley,9,-91.20410088
+Coffee,20,w/o Valley,10,-91.24050138
+Coffee,20,w/o Sort,1,-90.68036163
+Coffee,20,w/o Sort,2,-90.63248535
+Coffee,20,w/o Sort,3,-90.86402171
+Coffee,20,w/o Sort,4,-90.05184732
+Coffee,20,w/o Sort,5,-90.78233498
+Coffee,20,w/o Sort,6,-91.18911767
+Coffee,20,w/o Sort,7,-90.37165702
+Coffee,20,w/o Sort,8,-90.78233498
+Coffee,20,w/o Sort,9,-90.05184732
+Coffee,20,w/o Sort,10,-91.16235955
+Coffee,20,w/o LocalRef,1,-91.094758
+Coffee,20,w/o LocalRef,2,-91.16502378
+Coffee,20,w/o LocalRef,3,-90.66132073
+Coffee,20,w/o LocalRef,4,-91.0968198
+Coffee,20,w/o LocalRef,5,-90.92104552
+Coffee,20,w/o LocalRef,6,-91.09212387
+Coffee,20,w/o LocalRef,7,-90.96040534
+Coffee,20,w/o LocalRef,8,-90.8033158
+Coffee,20,w/o LocalRef,9,-91.08068335
+Coffee,20,w/o LocalRef,10,-91.14496673
+Coffee,20,E-MSSAO,1,-90.71177425
+Coffee,20,E-MSSAO,2,-91.21704578
+Coffee,20,E-MSSAO,3,-90.68261845
+Coffee,20,E-MSSAO,4,-90.05184732
+Coffee,20,E-MSSAO,5,-90.78233498
+Coffee,20,E-MSSAO,6,-91.19694586
+Coffee,20,E-MSSAO,7,-90.53289694
+Coffee,20,E-MSSAO,8,-90.7603311
+Coffee,20,E-MSSAO,9,-91.20410088
+Coffee,20,E-MSSAO,10,-91.24410078
+Coffee,25,MS-SAO,1,-103.33769132
+Coffee,25,MS-SAO,2,-100.83245055
+Coffee,25,MS-SAO,3,-102.87201711
+Coffee,25,MS-SAO,4,-101.36971007
+Coffee,25,MS-SAO,5,-103.21478576
+Coffee,25,MS-SAO,6,-102.5083685
+Coffee,25,MS-SAO,7,-102.45662462
+Coffee,25,MS-SAO,8,-99.40169029
+Coffee,25,MS-SAO,9,-102.34738365
+Coffee,25,MS-SAO,10,-100.43693929
+Coffee,25,w/o HistInit,1,-104.33566405
+Coffee,25,w/o HistInit,2,-104.28046267
+Coffee,25,w/o HistInit,3,-104.46875194
+Coffee,25,w/o HistInit,4,-104.30232616
+Coffee,25,w/o HistInit,5,-104.32751611
+Coffee,25,w/o HistInit,6,-104.28010357
+Coffee,25,w/o HistInit,7,-103.74390128
+Coffee,25,w/o HistInit,8,-104.20248698
+Coffee,25,w/o HistInit,9,-103.69195217
+Coffee,25,w/o HistInit,10,-103.1445144
+Coffee,25,w/o Valley,1,-104.29385022
+Coffee,25,w/o Valley,2,-103.57978726
+Coffee,25,w/o Valley,3,-104.11766549
+Coffee,25,w/o Valley,4,-103.49148736
+Coffee,25,w/o Valley,5,-103.76973962
+Coffee,25,w/o Valley,6,-103.50699159
+Coffee,25,w/o Valley,7,-104.40706156
+Coffee,25,w/o Valley,8,-103.56091656
+Coffee,25,w/o Valley,9,-104.20215803
+Coffee,25,w/o Valley,10,-104.05442461
+Coffee,25,w/o Sort,1,-103.97435712
+Coffee,25,w/o Sort,2,-104.0043604
+Coffee,25,w/o Sort,3,-101.77518647
+Coffee,25,w/o Sort,4,-104.38625629
+Coffee,25,w/o Sort,5,-103.4274468
+Coffee,25,w/o Sort,6,-102.91447771
+Coffee,25,w/o Sort,7,-103.73053692
+Coffee,25,w/o Sort,8,-103.45695474
+Coffee,25,w/o Sort,9,-104.14560594
+Coffee,25,w/o Sort,10,-104.28697423
+Coffee,25,w/o LocalRef,1,-104.24945303
+Coffee,25,w/o LocalRef,2,-104.28389479
+Coffee,25,w/o LocalRef,3,-104.25246783
+Coffee,25,w/o LocalRef,4,-103.89289514
+Coffee,25,w/o LocalRef,5,-104.0012345
+Coffee,25,w/o LocalRef,6,-104.19229309
+Coffee,25,w/o LocalRef,7,-103.57756981
+Coffee,25,w/o LocalRef,8,-103.81595563
+Coffee,25,w/o LocalRef,9,-103.86651471
+Coffee,25,w/o LocalRef,10,-103.16199635
+Coffee,25,E-MSSAO,1,-104.03589379
+Coffee,25,E-MSSAO,2,-104.08029289
+Coffee,25,E-MSSAO,3,-104.11766549
+Coffee,25,E-MSSAO,4,-103.48620146
+Coffee,25,E-MSSAO,5,-104.09891926
+Coffee,25,E-MSSAO,6,-103.66043548
+Coffee,25,E-MSSAO,7,-104.39503804
+Coffee,25,E-MSSAO,8,-103.57504876
+Coffee,25,E-MSSAO,9,-104.14560594
+Coffee,25,E-MSSAO,10,-104.05442461
+Coins,5,MS-SAO,1,-38.12346322
+Coins,5,MS-SAO,2,-38.11987621
+Coins,5,MS-SAO,3,-38.12118588
+Coins,5,MS-SAO,4,-38.12346322
+Coins,5,MS-SAO,5,-38.12194428
+Coins,5,MS-SAO,6,-38.12346322
+Coins,5,MS-SAO,7,-38.12118588
+Coins,5,MS-SAO,8,-38.12118588
+Coins,5,MS-SAO,9,-38.12194428
+Coins,5,MS-SAO,10,-38.12346322
+Coins,5,w/o HistInit,1,-38.12346322
+Coins,5,w/o HistInit,2,-38.12129219
+Coins,5,w/o HistInit,3,-38.12129219
+Coins,5,w/o HistInit,4,-38.12129219
+Coins,5,w/o HistInit,5,-38.12346322
+Coins,5,w/o HistInit,6,-38.12118588
+Coins,5,w/o HistInit,7,-38.12346322
+Coins,5,w/o HistInit,8,-38.12118588
+Coins,5,w/o HistInit,9,-38.12346322
+Coins,5,w/o HistInit,10,-38.12346322
+Coins,5,w/o Valley,1,-38.12129219
+Coins,5,w/o Valley,2,-38.12346322
+Coins,5,w/o Valley,3,-38.12118588
+Coins,5,w/o Valley,4,-38.12118588
+Coins,5,w/o Valley,5,-38.12346322
+Coins,5,w/o Valley,6,-38.12346322
+Coins,5,w/o Valley,7,-38.12346322
+Coins,5,w/o Valley,8,-38.12346322
+Coins,5,w/o Valley,9,-38.12346322
+Coins,5,w/o Valley,10,-38.12194428
+Coins,5,w/o Sort,1,-38.12118588
+Coins,5,w/o Sort,2,-38.12129219
+Coins,5,w/o Sort,3,-38.12129219
+Coins,5,w/o Sort,4,-38.12118588
+Coins,5,w/o Sort,5,-38.12118588
+Coins,5,w/o Sort,6,-38.12346322
+Coins,5,w/o Sort,7,-38.12118588
+Coins,5,w/o Sort,8,-38.12346322
+Coins,5,w/o Sort,9,-38.12118588
+Coins,5,w/o Sort,10,-38.12346322
+Coins,5,w/o LocalRef,1,-38.12194428
+Coins,5,w/o LocalRef,2,-38.12118588
+Coins,5,w/o LocalRef,3,-38.12118588
+Coins,5,w/o LocalRef,4,-38.12346322
+Coins,5,w/o LocalRef,5,-38.12346322
+Coins,5,w/o LocalRef,6,-38.12194428
+Coins,5,w/o LocalRef,7,-38.12129219
+Coins,5,w/o LocalRef,8,-38.12194428
+Coins,5,w/o LocalRef,9,-38.12346322
+Coins,5,w/o LocalRef,10,-38.12346322
+Coins,5,E-MSSAO,1,-38.12129219
+Coins,5,E-MSSAO,2,-38.12346322
+Coins,5,E-MSSAO,3,-38.12118588
+Coins,5,E-MSSAO,4,-38.12346322
+Coins,5,E-MSSAO,5,-38.12346322
+Coins,5,E-MSSAO,6,-38.12346322
+Coins,5,E-MSSAO,7,-38.12346322
+Coins,5,E-MSSAO,8,-38.12346322
+Coins,5,E-MSSAO,9,-38.12346322
+Coins,5,E-MSSAO,10,-38.12129219
+Coins,10,MS-SAO,1,-59.34407254
+Coins,10,MS-SAO,2,-59.33898681
+Coins,10,MS-SAO,3,-59.49328645
+Coins,10,MS-SAO,4,-59.37627794
+Coins,10,MS-SAO,5,-59.32724927
+Coins,10,MS-SAO,6,-59.45166271
+Coins,10,MS-SAO,7,-59.17165652
+Coins,10,MS-SAO,8,-59.48728342
+Coins,10,MS-SAO,9,-59.48182607
+Coins,10,MS-SAO,10,-59.33060113
+Coins,10,w/o HistInit,1,-59.49057513
+Coins,10,w/o HistInit,2,-59.40459361
+Coins,10,w/o HistInit,3,-59.42622593
+Coins,10,w/o HistInit,4,-59.47680173
+Coins,10,w/o HistInit,5,-59.48992842
+Coins,10,w/o HistInit,6,-59.42622593
+Coins,10,w/o HistInit,7,-59.49484679
+Coins,10,w/o HistInit,8,-59.49484679
+Coins,10,w/o HistInit,9,-59.42565296
+Coins,10,w/o HistInit,10,-59.40169105
+Coins,10,w/o Valley,1,-59.49484679
+Coins,10,w/o Valley,2,-59.42622593
+Coins,10,w/o Valley,3,-59.46533525
+Coins,10,w/o Valley,4,-59.29440099
+Coins,10,w/o Valley,5,-59.49484679
+Coins,10,w/o Valley,6,-59.49484679
+Coins,10,w/o Valley,7,-59.48992842
+Coins,10,w/o Valley,8,-59.42251159
+Coins,10,w/o Valley,9,-59.48992842
+Coins,10,w/o Valley,10,-59.49328645
+Coins,10,w/o Sort,1,-59.3478485
+Coins,10,w/o Sort,2,-59.29440099
+Coins,10,w/o Sort,3,-59.4093526
+Coins,10,w/o Sort,4,-59.40570292
+Coins,10,w/o Sort,5,-59.42622593
+Coins,10,w/o Sort,6,-59.42332646
+Coins,10,w/o Sort,7,-59.41264577
+Coins,10,w/o Sort,8,-59.46360482
+Coins,10,w/o Sort,9,-59.49484679
+Coins,10,w/o Sort,10,-59.41304207
+Coins,10,w/o LocalRef,1,-59.41264577
+Coins,10,w/o LocalRef,2,-59.48585544
+Coins,10,w/o LocalRef,3,-59.48530712
+Coins,10,w/o LocalRef,4,-59.49328645
+Coins,10,w/o LocalRef,5,-59.48495708
+Coins,10,w/o LocalRef,6,-59.48019286
+Coins,10,w/o LocalRef,7,-59.48294203
+Coins,10,w/o LocalRef,8,-59.48832838
+Coins,10,w/o LocalRef,9,-59.40836717
+Coins,10,w/o LocalRef,10,-59.45216832
+Coins,10,E-MSSAO,1,-59.49484679
+Coins,10,E-MSSAO,2,-59.42622593
+Coins,10,E-MSSAO,3,-59.46533525
+Coins,10,E-MSSAO,4,-59.29126553
+Coins,10,E-MSSAO,5,-59.49484679
+Coins,10,E-MSSAO,6,-59.49484679
+Coins,10,E-MSSAO,7,-59.48495058
+Coins,10,E-MSSAO,8,-59.42251159
+Coins,10,E-MSSAO,9,-59.48992842
+Coins,10,E-MSSAO,10,-59.49328645
+Coins,15,MS-SAO,1,-76.37465349
+Coins,15,MS-SAO,2,-75.67323219
+Coins,15,MS-SAO,3,-76.15927206
+Coins,15,MS-SAO,4,-76.17014249
+Coins,15,MS-SAO,5,-76.68432684
+Coins,15,MS-SAO,6,-76.54235597
+Coins,15,MS-SAO,7,-75.99514906
+Coins,15,MS-SAO,8,-76.03446901
+Coins,15,MS-SAO,9,-76.39987284
+Coins,15,MS-SAO,10,-76.30988297
+Coins,15,w/o HistInit,1,-77.07347334
+Coins,15,w/o HistInit,2,-77.17796504
+Coins,15,w/o HistInit,3,-76.93161905
+Coins,15,w/o HistInit,4,-76.59507884
+Coins,15,w/o HistInit,5,-76.71528889
+Coins,15,w/o HistInit,6,-76.59507884
+Coins,15,w/o HistInit,7,-76.62771398
+Coins,15,w/o HistInit,8,-77.12234667
+Coins,15,w/o HistInit,9,-76.58644132
+Coins,15,w/o HistInit,10,-77.07347334
+Coins,15,w/o Valley,1,-76.71138362
+Coins,15,w/o Valley,2,-77.20647116
+Coins,15,w/o Valley,3,-77.14489899
+Coins,15,w/o Valley,4,-77.19293619
+Coins,15,w/o Valley,5,-77.12399054
+Coins,15,w/o Valley,6,-77.05175891
+Coins,15,w/o Valley,7,-77.22061473
+Coins,15,w/o Valley,8,-77.12889954
+Coins,15,w/o Valley,9,-76.71545246
+Coins,15,w/o Valley,10,-77.07347334
+Coins,15,w/o Sort,1,-76.66199417
+Coins,15,w/o Sort,2,-76.59361611
+Coins,15,w/o Sort,3,-76.61739731
+Coins,15,w/o Sort,4,-77.12091298
+Coins,15,w/o Sort,5,-77.01203493
+Coins,15,w/o Sort,6,-76.96318236
+Coins,15,w/o Sort,7,-77.22193499
+Coins,15,w/o Sort,8,-76.94196273
+Coins,15,w/o Sort,9,-75.94234132
+Coins,15,w/o Sort,10,-77.07477815
+Coins,15,w/o LocalRef,1,-77.00154299
+Coins,15,w/o LocalRef,2,-77.00324724
+Coins,15,w/o LocalRef,3,-77.08721484
+Coins,15,w/o LocalRef,4,-76.8842229
+Coins,15,w/o LocalRef,5,-76.80521116
+Coins,15,w/o LocalRef,6,-76.89667214
+Coins,15,w/o LocalRef,7,-77.18827028
+Coins,15,w/o LocalRef,8,-76.86628407
+Coins,15,w/o LocalRef,9,-77.10262296
+Coins,15,w/o LocalRef,10,-77.10602821
+Coins,15,E-MSSAO,1,-77.19280555
+Coins,15,E-MSSAO,2,-77.20996772
+Coins,15,E-MSSAO,3,-77.18214578
+Coins,15,E-MSSAO,4,-77.19681474
+Coins,15,E-MSSAO,5,-77.04885447
+Coins,15,E-MSSAO,6,-77.06157808
+Coins,15,E-MSSAO,7,-77.22061473
+Coins,15,E-MSSAO,8,-76.8296811
+Coins,15,E-MSSAO,9,-76.71545246
+Coins,15,E-MSSAO,10,-77.07347334
+Coins,20,MS-SAO,1,-87.12954864
+Coins,20,MS-SAO,2,-89.16403699
+Coins,20,MS-SAO,3,-87.84835848
+Coins,20,MS-SAO,4,-87.80124962
+Coins,20,MS-SAO,5,-90.39760806
+Coins,20,MS-SAO,6,-89.43282616
+Coins,20,MS-SAO,7,-89.91986992
+Coins,20,MS-SAO,8,-90.79255053
+Coins,20,MS-SAO,9,-90.3632696
+Coins,20,MS-SAO,10,-87.55738024
+Coins,20,w/o HistInit,1,-91.46415509
+Coins,20,w/o HistInit,2,-91.66418277
+Coins,20,w/o HistInit,3,-91.71154361
+Coins,20,w/o HistInit,4,-91.7050245
+Coins,20,w/o HistInit,5,-91.63818849
+Coins,20,w/o HistInit,6,-91.48306254
+Coins,20,w/o HistInit,7,-90.81402476
+Coins,20,w/o HistInit,8,-91.66021662
+Coins,20,w/o HistInit,9,-91.43989466
+Coins,20,w/o HistInit,10,-90.70222803
+Coins,20,w/o Valley,1,-91.5137033
+Coins,20,w/o Valley,2,-91.51991487
+Coins,20,w/o Valley,3,-91.68022713
+Coins,20,w/o Valley,4,-91.68157063
+Coins,20,w/o Valley,5,-91.57195021
+Coins,20,w/o Valley,6,-88.95519315
+Coins,20,w/o Valley,7,-91.5979188
+Coins,20,w/o Valley,8,-91.58166326
+Coins,20,w/o Valley,9,-91.50958329
+Coins,20,w/o Valley,10,-91.44016404
+Coins,20,w/o Sort,1,-91.64875358
+Coins,20,w/o Sort,2,-90.54531842
+Coins,20,w/o Sort,3,-91.72272277
+Coins,20,w/o Sort,4,-91.67557105
+Coins,20,w/o Sort,5,-91.3326838
+Coins,20,w/o Sort,6,-90.82374316
+Coins,20,w/o Sort,7,-91.39509293
+Coins,20,w/o Sort,8,-90.56501795
+Coins,20,w/o Sort,9,-91.54501952
+Coins,20,w/o Sort,10,-91.72139756
+Coins,20,w/o LocalRef,1,-91.13122016
+Coins,20,w/o LocalRef,2,-91.12680388
+Coins,20,w/o LocalRef,3,-91.27711474
+Coins,20,w/o LocalRef,4,-91.31408971
+Coins,20,w/o LocalRef,5,-91.66039493
+Coins,20,w/o LocalRef,6,-91.43684825
+Coins,20,w/o LocalRef,7,-91.40477545
+Coins,20,w/o LocalRef,8,-91.35536285
+Coins,20,w/o LocalRef,9,-91.5654791
+Coins,20,w/o LocalRef,10,-91.48247668
+Coins,20,E-MSSAO,1,-91.5137033
+Coins,20,E-MSSAO,2,-91.52474778
+Coins,20,E-MSSAO,3,-91.68022713
+Coins,20,E-MSSAO,4,-91.67557105
+Coins,20,E-MSSAO,5,-91.63770476
+Coins,20,E-MSSAO,6,-91.64801665
+Coins,20,E-MSSAO,7,-91.62681237
+Coins,20,E-MSSAO,8,-91.48508414
+Coins,20,E-MSSAO,9,-91.57366168
+Coins,20,E-MSSAO,10,-91.63059941
+Coins,25,MS-SAO,1,-102.81813584
+Coins,25,MS-SAO,2,-102.52679244
+Coins,25,MS-SAO,3,-101.66280557
+Coins,25,MS-SAO,4,-100.7255735
+Coins,25,MS-SAO,5,-101.46261947
+Coins,25,MS-SAO,6,-100.53885317
+Coins,25,MS-SAO,7,-99.77156107
+Coins,25,MS-SAO,8,-101.08025653
+Coins,25,MS-SAO,9,-102.74124238
+Coins,25,MS-SAO,10,-99.23749397
+Coins,25,w/o HistInit,1,-103.68669221
+Coins,25,w/o HistInit,2,-103.77426123
+Coins,25,w/o HistInit,3,-103.47335242
+Coins,25,w/o HistInit,4,-103.38415209
+Coins,25,w/o HistInit,5,-103.49326917
+Coins,25,w/o HistInit,6,-103.83532985
+Coins,25,w/o HistInit,7,-100.83350629
+Coins,25,w/o HistInit,8,-103.37693034
+Coins,25,w/o HistInit,9,-103.72979429
+Coins,25,w/o HistInit,10,-103.80165192
+Coins,25,w/o Valley,1,-103.52805776
+Coins,25,w/o Valley,2,-103.75527048
+Coins,25,w/o Valley,3,-103.86109125
+Coins,25,w/o Valley,4,-103.84897779
+Coins,25,w/o Valley,5,-103.32976001
+Coins,25,w/o Valley,6,-103.71484667
+Coins,25,w/o Valley,7,-103.80858328
+Coins,25,w/o Valley,8,-103.76114988
+Coins,25,w/o Valley,9,-103.69035926
+Coins,25,w/o Valley,10,-101.6141849
+Coins,25,w/o Sort,1,-103.54124593
+Coins,25,w/o Sort,2,-101.51873399
+Coins,25,w/o Sort,3,-103.38938458
+Coins,25,w/o Sort,4,-103.69415032
+Coins,25,w/o Sort,5,-101.46244619
+Coins,25,w/o Sort,6,-102.1193581
+Coins,25,w/o Sort,7,-103.56718734
+Coins,25,w/o Sort,8,-103.17497638
+Coins,25,w/o Sort,9,-103.15128951
+Coins,25,w/o Sort,10,-103.98351898
+Coins,25,w/o LocalRef,1,-103.25123908
+Coins,25,w/o LocalRef,2,-103.3621526
+Coins,25,w/o LocalRef,3,-103.23924368
+Coins,25,w/o LocalRef,4,-103.46989506
+Coins,25,w/o LocalRef,5,-102.89278133
+Coins,25,w/o LocalRef,6,-103.35938494
+Coins,25,w/o LocalRef,7,-102.41165642
+Coins,25,w/o LocalRef,8,-103.02492585
+Coins,25,w/o LocalRef,9,-101.45356623
+Coins,25,w/o LocalRef,10,-102.82564632
+Coins,25,E-MSSAO,1,-103.55857574
+Coins,25,E-MSSAO,2,-103.61260835
+Coins,25,E-MSSAO,3,-103.83590624
+Coins,25,E-MSSAO,4,-103.87073893
+Coins,25,E-MSSAO,5,-103.32976001
+Coins,25,E-MSSAO,6,-103.84207161
+Coins,25,E-MSSAO,7,-103.89915232
+Coins,25,E-MSSAO,8,-103.77461899
+Coins,25,E-MSSAO,9,-103.42484915
+Coins,25,E-MSSAO,10,-103.79606257
+HubbleDF,5,MS-SAO,1,-39.62467287
+HubbleDF,5,MS-SAO,2,-39.62293516
+HubbleDF,5,MS-SAO,3,-39.62309628
+HubbleDF,5,MS-SAO,4,-39.62467287
+HubbleDF,5,MS-SAO,5,-39.62467287
+HubbleDF,5,MS-SAO,6,-39.62293516
+HubbleDF,5,MS-SAO,7,-39.62309628
+HubbleDF,5,MS-SAO,8,-39.62309628
+HubbleDF,5,MS-SAO,9,-39.62467287
+HubbleDF,5,MS-SAO,10,-39.62467287
+HubbleDF,5,w/o HistInit,1,-39.62309628
+HubbleDF,5,w/o HistInit,2,-39.62309628
+HubbleDF,5,w/o HistInit,3,-39.62309628
+HubbleDF,5,w/o HistInit,4,-39.62309628
+HubbleDF,5,w/o HistInit,5,-39.62467287
+HubbleDF,5,w/o HistInit,6,-39.62467287
+HubbleDF,5,w/o HistInit,7,-39.62309628
+HubbleDF,5,w/o HistInit,8,-39.62467287
+HubbleDF,5,w/o HistInit,9,-39.62309628
+HubbleDF,5,w/o HistInit,10,-39.62467287
+HubbleDF,5,w/o Valley,1,-39.62467287
+HubbleDF,5,w/o Valley,2,-39.62467287
+HubbleDF,5,w/o Valley,3,-39.62293516
+HubbleDF,5,w/o Valley,4,-39.62467287
+HubbleDF,5,w/o Valley,5,-39.62467287
+HubbleDF,5,w/o Valley,6,-39.62309628
+HubbleDF,5,w/o Valley,7,-39.62467287
+HubbleDF,5,w/o Valley,8,-39.62467287
+HubbleDF,5,w/o Valley,9,-39.62467287
+HubbleDF,5,w/o Valley,10,-39.62467287
+HubbleDF,5,w/o Sort,1,-39.62293516
+HubbleDF,5,w/o Sort,2,-39.62467287
+HubbleDF,5,w/o Sort,3,-39.62467287
+HubbleDF,5,w/o Sort,4,-39.62467287
+HubbleDF,5,w/o Sort,5,-39.62467287
+HubbleDF,5,w/o Sort,6,-39.62309628
+HubbleDF,5,w/o Sort,7,-39.62467287
+HubbleDF,5,w/o Sort,8,-39.62467287
+HubbleDF,5,w/o Sort,9,-39.62467287
+HubbleDF,5,w/o Sort,10,-39.62467287
+HubbleDF,5,w/o LocalRef,1,-39.62467287
+HubbleDF,5,w/o LocalRef,2,-39.62309628
+HubbleDF,5,w/o LocalRef,3,-39.62467287
+HubbleDF,5,w/o LocalRef,4,-39.62467287
+HubbleDF,5,w/o LocalRef,5,-39.62438407
+HubbleDF,5,w/o LocalRef,6,-39.62293516
+HubbleDF,5,w/o LocalRef,7,-39.62467287
+HubbleDF,5,w/o LocalRef,8,-39.62467287
+HubbleDF,5,w/o LocalRef,9,-39.62467287
+HubbleDF,5,w/o LocalRef,10,-39.62467287
+HubbleDF,5,E-MSSAO,1,-39.62467287
+HubbleDF,5,E-MSSAO,2,-39.62467287
+HubbleDF,5,E-MSSAO,3,-39.62467287
+HubbleDF,5,E-MSSAO,4,-39.62467287
+HubbleDF,5,E-MSSAO,5,-39.62309628
+HubbleDF,5,E-MSSAO,6,-39.62309628
+HubbleDF,5,E-MSSAO,7,-39.62467287
+HubbleDF,5,E-MSSAO,8,-39.62467287
+HubbleDF,5,E-MSSAO,9,-39.62309628
+HubbleDF,5,E-MSSAO,10,-39.62467287
+HubbleDF,10,MS-SAO,1,-63.30287989
+HubbleDF,10,MS-SAO,2,-63.29335003
+HubbleDF,10,MS-SAO,3,-62.87654761
+HubbleDF,10,MS-SAO,4,-63.07173278
+HubbleDF,10,MS-SAO,5,-63.36275804
+HubbleDF,10,MS-SAO,6,-63.37266437
+HubbleDF,10,MS-SAO,7,-63.4249807
+HubbleDF,10,MS-SAO,8,-63.38556415
+HubbleDF,10,MS-SAO,9,-63.35520424
+HubbleDF,10,MS-SAO,10,-63.45504455
+HubbleDF,10,w/o HistInit,1,-63.44985085
+HubbleDF,10,w/o HistInit,2,-63.46142599
+HubbleDF,10,w/o HistInit,3,-63.44913473
+HubbleDF,10,w/o HistInit,4,-63.46142599
+HubbleDF,10,w/o HistInit,5,-63.46126741
+HubbleDF,10,w/o HistInit,6,-63.44913473
+HubbleDF,10,w/o HistInit,7,-63.44496771
+HubbleDF,10,w/o HistInit,8,-63.4651364
+HubbleDF,10,w/o HistInit,9,-63.3483375
+HubbleDF,10,w/o HistInit,10,-63.46396513
+HubbleDF,10,w/o Valley,1,-63.44811342
+HubbleDF,10,w/o Valley,2,-63.44913473
+HubbleDF,10,w/o Valley,3,-63.42271862
+HubbleDF,10,w/o Valley,4,-63.44496771
+HubbleDF,10,w/o Valley,5,-63.350741
+HubbleDF,10,w/o Valley,6,-63.45775139
+HubbleDF,10,w/o Valley,7,-63.43630541
+HubbleDF,10,w/o Valley,8,-63.4651364
+HubbleDF,10,w/o Valley,9,-63.450306
+HubbleDF,10,w/o Valley,10,-63.37417756
+HubbleDF,10,w/o Sort,1,-63.40255918
+HubbleDF,10,w/o Sort,2,-63.40255918
+HubbleDF,10,w/o Sort,3,-63.40255918
+HubbleDF,10,w/o Sort,4,-63.40255918
+HubbleDF,10,w/o Sort,5,-63.40400923
+HubbleDF,10,w/o Sort,6,-63.45658013
+HubbleDF,10,w/o Sort,7,-63.40255918
+HubbleDF,10,w/o Sort,8,-63.44496771
+HubbleDF,10,w/o Sort,9,-63.44985085
+HubbleDF,10,w/o Sort,10,-63.4651364
+HubbleDF,10,w/o LocalRef,1,-63.45729625
+HubbleDF,10,w/o LocalRef,2,-63.46020515
+HubbleDF,10,w/o LocalRef,3,-63.44851577
+HubbleDF,10,w/o LocalRef,4,-63.43806728
+HubbleDF,10,w/o LocalRef,5,-63.44042395
+HubbleDF,10,w/o LocalRef,6,-63.46396513
+HubbleDF,10,w/o LocalRef,7,-63.46142599
+HubbleDF,10,w/o LocalRef,8,-63.46009875
+HubbleDF,10,w/o LocalRef,9,-63.45775139
+HubbleDF,10,w/o LocalRef,10,-63.45845839
+HubbleDF,10,E-MSSAO,1,-63.44913473
+HubbleDF,10,E-MSSAO,2,-63.42359853
+HubbleDF,10,E-MSSAO,3,-63.44913473
+HubbleDF,10,E-MSSAO,4,-63.42285701
+HubbleDF,10,E-MSSAO,5,-63.3483375
+HubbleDF,10,E-MSSAO,6,-63.44496771
+HubbleDF,10,E-MSSAO,7,-63.44496771
+HubbleDF,10,E-MSSAO,8,-63.46396513
+HubbleDF,10,E-MSSAO,9,-63.45729625
+HubbleDF,10,E-MSSAO,10,-63.37417756
+HubbleDF,15,MS-SAO,1,-82.38995414
+HubbleDF,15,MS-SAO,2,-81.98921408
+HubbleDF,15,MS-SAO,3,-82.21890518
+HubbleDF,15,MS-SAO,4,-82.29033436
+HubbleDF,15,MS-SAO,5,-81.19333728
+HubbleDF,15,MS-SAO,6,-82.17617244
+HubbleDF,15,MS-SAO,7,-81.60489641
+HubbleDF,15,MS-SAO,8,-81.90089367
+HubbleDF,15,MS-SAO,9,-82.13863012
+HubbleDF,15,MS-SAO,10,-81.62531436
+HubbleDF,15,w/o HistInit,1,-82.46498421
+HubbleDF,15,w/o HistInit,2,-82.43993503
+HubbleDF,15,w/o HistInit,3,-82.43133595
+HubbleDF,15,w/o HistInit,4,-82.42322542
+HubbleDF,15,w/o HistInit,5,-82.33712866
+HubbleDF,15,w/o HistInit,6,-82.45942603
+HubbleDF,15,w/o HistInit,7,-82.33851703
+HubbleDF,15,w/o HistInit,8,-82.45989854
+HubbleDF,15,w/o HistInit,9,-82.40977017
+HubbleDF,15,w/o HistInit,10,-82.45867145
+HubbleDF,15,w/o Valley,1,-82.33851703
+HubbleDF,15,w/o Valley,2,-82.49757254
+HubbleDF,15,w/o Valley,3,-82.49175133
+HubbleDF,15,w/o Valley,4,-82.37673013
+HubbleDF,15,w/o Valley,5,-82.24630307
+HubbleDF,15,w/o Valley,6,-82.09182026
+HubbleDF,15,w/o Valley,7,-82.45325788
+HubbleDF,15,w/o Valley,8,-82.32304243
+HubbleDF,15,w/o Valley,9,-82.46458764
+HubbleDF,15,w/o Valley,10,-82.37443367
+HubbleDF,15,w/o Sort,1,-81.93278545
+HubbleDF,15,w/o Sort,2,-82.33083111
+HubbleDF,15,w/o Sort,3,-82.25646384
+HubbleDF,15,w/o Sort,4,-82.44815534
+HubbleDF,15,w/o Sort,5,-82.05452968
+HubbleDF,15,w/o Sort,6,-82.05452968
+HubbleDF,15,w/o Sort,7,-82.15651861
+HubbleDF,15,w/o Sort,8,-82.25045312
+HubbleDF,15,w/o Sort,9,-82.43953351
+HubbleDF,15,w/o Sort,10,-82.43362905
+HubbleDF,15,w/o LocalRef,1,-82.44078806
+HubbleDF,15,w/o LocalRef,2,-82.41522781
+HubbleDF,15,w/o LocalRef,3,-82.40312556
+HubbleDF,15,w/o LocalRef,4,-82.41259778
+HubbleDF,15,w/o LocalRef,5,-82.31836289
+HubbleDF,15,w/o LocalRef,6,-82.34363605
+HubbleDF,15,w/o LocalRef,7,-82.31016576
+HubbleDF,15,w/o LocalRef,8,-82.40506755
+HubbleDF,15,w/o LocalRef,9,-82.45530988
+HubbleDF,15,w/o LocalRef,10,-82.23278038
+HubbleDF,15,E-MSSAO,1,-82.33851703
+HubbleDF,15,E-MSSAO,2,-82.49757254
+HubbleDF,15,E-MSSAO,3,-82.37673013
+HubbleDF,15,E-MSSAO,4,-82.50488055
+HubbleDF,15,E-MSSAO,5,-82.24630307
+HubbleDF,15,E-MSSAO,6,-82.25001899
+HubbleDF,15,E-MSSAO,7,-82.4364969
+HubbleDF,15,E-MSSAO,8,-82.33411206
+HubbleDF,15,E-MSSAO,9,-82.4488517
+HubbleDF,15,E-MSSAO,10,-82.37099179
+HubbleDF,20,MS-SAO,1,-96.4725705
+HubbleDF,20,MS-SAO,2,-97.29729536
+HubbleDF,20,MS-SAO,3,-96.46606498
+HubbleDF,20,MS-SAO,4,-96.65668925
+HubbleDF,20,MS-SAO,5,-97.86763121
+HubbleDF,20,MS-SAO,6,-97.21637732
+HubbleDF,20,MS-SAO,7,-97.04773101
+HubbleDF,20,MS-SAO,8,-94.16583104
+HubbleDF,20,MS-SAO,9,-97.60426391
+HubbleDF,20,MS-SAO,10,-96.57853711
+HubbleDF,20,w/o HistInit,1,-98.35580464
+HubbleDF,20,w/o HistInit,2,-98.27649856
+HubbleDF,20,w/o HistInit,3,-98.10450116
+HubbleDF,20,w/o HistInit,4,-98.22229308
+HubbleDF,20,w/o HistInit,5,-98.27747753
+HubbleDF,20,w/o HistInit,6,-98.10450116
+HubbleDF,20,w/o HistInit,7,-98.2352386
+HubbleDF,20,w/o HistInit,8,-98.14256714
+HubbleDF,20,w/o HistInit,9,-98.12372003
+HubbleDF,20,w/o HistInit,10,-98.01059165
+HubbleDF,20,w/o Valley,1,-98.14206588
+HubbleDF,20,w/o Valley,2,-98.01837331
+HubbleDF,20,w/o Valley,3,-98.18027066
+HubbleDF,20,w/o Valley,4,-98.20934121
+HubbleDF,20,w/o Valley,5,-98.33269534
+HubbleDF,20,w/o Valley,6,-97.97261212
+HubbleDF,20,w/o Valley,7,-98.16902562
+HubbleDF,20,w/o Valley,8,-98.09630724
+HubbleDF,20,w/o Valley,9,-98.07969984
+HubbleDF,20,w/o Valley,10,-98.12690434
+HubbleDF,20,w/o Sort,1,-98.10113076
+HubbleDF,20,w/o Sort,2,-97.8731069
+HubbleDF,20,w/o Sort,3,-98.25849522
+HubbleDF,20,w/o Sort,4,-95.50498856
+HubbleDF,20,w/o Sort,5,-98.34149683
+HubbleDF,20,w/o Sort,6,-98.10995968
+HubbleDF,20,w/o Sort,7,-97.74582353
+HubbleDF,20,w/o Sort,8,-97.5991258
+HubbleDF,20,w/o Sort,9,-98.07969984
+HubbleDF,20,w/o Sort,10,-98.01046872
+HubbleDF,20,w/o LocalRef,1,-98.1475651
+HubbleDF,20,w/o LocalRef,2,-98.24824976
+HubbleDF,20,w/o LocalRef,3,-98.33787942
+HubbleDF,20,w/o LocalRef,4,-98.24557964
+HubbleDF,20,w/o LocalRef,5,-98.12774436
+HubbleDF,20,w/o LocalRef,6,-98.07475179
+HubbleDF,20,w/o LocalRef,7,-98.09028713
+HubbleDF,20,w/o LocalRef,8,-98.0316895
+HubbleDF,20,w/o LocalRef,9,-98.27202592
+HubbleDF,20,w/o LocalRef,10,-97.98377301
+HubbleDF,20,E-MSSAO,1,-98.07632944
+HubbleDF,20,E-MSSAO,2,-98.18894813
+HubbleDF,20,E-MSSAO,3,-98.18027066
+HubbleDF,20,E-MSSAO,4,-98.24459425
+HubbleDF,20,E-MSSAO,5,-98.34373705
+HubbleDF,20,E-MSSAO,6,-97.67436737
+HubbleDF,20,E-MSSAO,7,-98.20847075
+HubbleDF,20,E-MSSAO,8,-97.98996171
+HubbleDF,20,E-MSSAO,9,-98.14479445
+HubbleDF,20,E-MSSAO,10,-98.17941788
+HubbleDF,25,MS-SAO,1,-109.97241986
+HubbleDF,25,MS-SAO,2,-111.08886452
+HubbleDF,25,MS-SAO,3,-110.29461948
+HubbleDF,25,MS-SAO,4,-105.30469218
+HubbleDF,25,MS-SAO,5,-108.52603923
+HubbleDF,25,MS-SAO,6,-106.9464495
+HubbleDF,25,MS-SAO,7,-110.27634614
+HubbleDF,25,MS-SAO,8,-105.92201895
+HubbleDF,25,MS-SAO,9,-109.87276243
+HubbleDF,25,MS-SAO,10,-108.42227734
+HubbleDF,25,w/o HistInit,1,-111.4924354
+HubbleDF,25,w/o HistInit,2,-111.36890401
+HubbleDF,25,w/o HistInit,3,-111.26855298
+HubbleDF,25,w/o HistInit,4,-111.52343706
+HubbleDF,25,w/o HistInit,5,-111.52644406
+HubbleDF,25,w/o HistInit,6,-111.24468266
+HubbleDF,25,w/o HistInit,7,-111.45392981
+HubbleDF,25,w/o HistInit,8,-110.87847165
+HubbleDF,25,w/o HistInit,9,-111.68754363
+HubbleDF,25,w/o HistInit,10,-111.51534087
+HubbleDF,25,w/o Valley,1,-111.55452576
+HubbleDF,25,w/o Valley,2,-111.15140094
+HubbleDF,25,w/o Valley,3,-111.23996068
+HubbleDF,25,w/o Valley,4,-111.43823407
+HubbleDF,25,w/o Valley,5,-111.49962217
+HubbleDF,25,w/o Valley,6,-111.53242185
+HubbleDF,25,w/o Valley,7,-111.45352884
+HubbleDF,25,w/o Valley,8,-111.55635253
+HubbleDF,25,w/o Valley,9,-111.41681596
+HubbleDF,25,w/o Valley,10,-111.23654211
+HubbleDF,25,w/o Sort,1,-111.43627992
+HubbleDF,25,w/o Sort,2,-111.00395649
+HubbleDF,25,w/o Sort,3,-110.36136056
+HubbleDF,25,w/o Sort,4,-110.89096275
+HubbleDF,25,w/o Sort,5,-111.0929736
+HubbleDF,25,w/o Sort,6,-111.08321187
+HubbleDF,25,w/o Sort,7,-110.72593226
+HubbleDF,25,w/o Sort,8,-111.36329532
+HubbleDF,25,w/o Sort,9,-111.19387822
+HubbleDF,25,w/o Sort,10,-110.9288345
+HubbleDF,25,w/o LocalRef,1,-110.99270928
+HubbleDF,25,w/o LocalRef,2,-110.87888263
+HubbleDF,25,w/o LocalRef,3,-110.89768529
+HubbleDF,25,w/o LocalRef,4,-111.2595334
+HubbleDF,25,w/o LocalRef,5,-111.28552677
+HubbleDF,25,w/o LocalRef,6,-111.16028221
+HubbleDF,25,w/o LocalRef,7,-111.15911638
+HubbleDF,25,w/o LocalRef,8,-111.34834143
+HubbleDF,25,w/o LocalRef,9,-111.43722577
+HubbleDF,25,w/o LocalRef,10,-111.23614769
+HubbleDF,25,E-MSSAO,1,-111.55452576
+HubbleDF,25,E-MSSAO,2,-111.16569411
+HubbleDF,25,E-MSSAO,3,-111.24729842
+HubbleDF,25,E-MSSAO,4,-111.43823407
+HubbleDF,25,E-MSSAO,5,-111.60546413
+HubbleDF,25,E-MSSAO,6,-111.53242185
+HubbleDF,25,E-MSSAO,7,-111.45352884
+HubbleDF,25,E-MSSAO,8,-111.64509711
+HubbleDF,25,E-MSSAO,9,-111.41681596
+HubbleDF,25,E-MSSAO,10,-111.36463906
+Moon,5,MS-SAO,1,-34.35131668
+Moon,5,MS-SAO,2,-34.36097186
+Moon,5,MS-SAO,3,-34.36261614
+Moon,5,MS-SAO,4,-34.36097186
+Moon,5,MS-SAO,5,-34.34639485
+Moon,5,MS-SAO,6,-34.36261614
+Moon,5,MS-SAO,7,-34.34639485
+Moon,5,MS-SAO,8,-34.36261614
+Moon,5,MS-SAO,9,-34.36097186
+Moon,5,MS-SAO,10,-34.35166089
+Moon,5,w/o HistInit,1,-34.36261614
+Moon,5,w/o HistInit,2,-34.36261614
+Moon,5,w/o HistInit,3,-34.36097186
+Moon,5,w/o HistInit,4,-34.36261614
+Moon,5,w/o HistInit,5,-34.36261614
+Moon,5,w/o HistInit,6,-34.36097186
+Moon,5,w/o HistInit,7,-34.36261614
+Moon,5,w/o HistInit,8,-34.36261614
+Moon,5,w/o HistInit,9,-34.36097186
+Moon,5,w/o HistInit,10,-34.36261614
+Moon,5,w/o Valley,1,-34.36261614
+Moon,5,w/o Valley,2,-34.36097186
+Moon,5,w/o Valley,3,-34.36097186
+Moon,5,w/o Valley,4,-34.36097186
+Moon,5,w/o Valley,5,-34.36261614
+Moon,5,w/o Valley,6,-34.36261614
+Moon,5,w/o Valley,7,-34.36261614
+Moon,5,w/o Valley,8,-34.36261614
+Moon,5,w/o Valley,9,-34.36097186
+Moon,5,w/o Valley,10,-34.36261614
+Moon,5,w/o Sort,1,-34.35708179
+Moon,5,w/o Sort,2,-34.36261614
+Moon,5,w/o Sort,3,-34.36261614
+Moon,5,w/o Sort,4,-34.36261614
+Moon,5,w/o Sort,5,-34.36261614
+Moon,5,w/o Sort,6,-34.36261614
+Moon,5,w/o Sort,7,-34.36261614
+Moon,5,w/o Sort,8,-34.36261614
+Moon,5,w/o Sort,9,-34.36261614
+Moon,5,w/o Sort,10,-34.36261614
+Moon,5,w/o LocalRef,1,-34.36261614
+Moon,5,w/o LocalRef,2,-34.36261614
+Moon,5,w/o LocalRef,3,-34.36097186
+Moon,5,w/o LocalRef,4,-34.35708179
+Moon,5,w/o LocalRef,5,-34.36261614
+Moon,5,w/o LocalRef,6,-34.36261614
+Moon,5,w/o LocalRef,7,-34.36261614
+Moon,5,w/o LocalRef,8,-34.36261614
+Moon,5,w/o LocalRef,9,-34.36097186
+Moon,5,w/o LocalRef,10,-34.35349848
+Moon,5,E-MSSAO,1,-34.36261614
+Moon,5,E-MSSAO,2,-34.36261614
+Moon,5,E-MSSAO,3,-34.36261614
+Moon,5,E-MSSAO,4,-34.35708179
+Moon,5,E-MSSAO,5,-34.36097186
+Moon,5,E-MSSAO,6,-34.36097186
+Moon,5,E-MSSAO,7,-34.36261614
+Moon,5,E-MSSAO,8,-34.36261614
+Moon,5,E-MSSAO,9,-34.36261614
+Moon,5,E-MSSAO,10,-34.36261614
+Moon,10,MS-SAO,1,-55.04893265
+Moon,10,MS-SAO,2,-54.74683055
+Moon,10,MS-SAO,3,-54.89974392
+Moon,10,MS-SAO,4,-54.92546711
+Moon,10,MS-SAO,5,-55.00666221
+Moon,10,MS-SAO,6,-55.05366237
+Moon,10,MS-SAO,7,-55.13777042
+Moon,10,MS-SAO,8,-54.7288081
+Moon,10,MS-SAO,9,-54.9933194
+Moon,10,MS-SAO,10,-54.9398605
+Moon,10,w/o HistInit,1,-55.0245508
+Moon,10,w/o HistInit,2,-54.55910258
+Moon,10,w/o HistInit,3,-55.01200998
+Moon,10,w/o HistInit,4,-55.00659901
+Moon,10,w/o HistInit,5,-54.57228642
+Moon,10,w/o HistInit,6,-54.99791473
+Moon,10,w/o HistInit,7,-55.19689313
+Moon,10,w/o HistInit,8,-55.19689313
+Moon,10,w/o HistInit,9,-54.56983641
+Moon,10,w/o HistInit,10,-54.57046287
+Moon,10,w/o Valley,1,-54.94472434
+Moon,10,w/o Valley,2,-54.98649031
+Moon,10,w/o Valley,3,-54.95679303
+Moon,10,w/o Valley,4,-54.22797984
+Moon,10,w/o Valley,5,-55.01526206
+Moon,10,w/o Valley,6,-54.98535038
+Moon,10,w/o Valley,7,-54.92849341
+Moon,10,w/o Valley,8,-55.18993561
+Moon,10,w/o Valley,9,-55.1730126
+Moon,10,w/o Valley,10,-54.94472434
+Moon,10,w/o Sort,1,-54.94472434
+Moon,10,w/o Sort,2,-54.98649031
+Moon,10,w/o Sort,3,-54.59526064
+Moon,10,w/o Sort,4,-54.92849341
+Moon,10,w/o Sort,5,-55.01526206
+Moon,10,w/o Sort,6,-54.41731457
+Moon,10,w/o Sort,7,-54.92849341
+Moon,10,w/o Sort,8,-55.02825158
+Moon,10,w/o Sort,9,-54.99582751
+Moon,10,w/o Sort,10,-54.28447151
+Moon,10,w/o LocalRef,1,-55.17848735
+Moon,10,w/o LocalRef,2,-55.00487225
+Moon,10,w/o LocalRef,3,-54.92419295
+Moon,10,w/o LocalRef,4,-55.1728723
+Moon,10,w/o LocalRef,5,-55.06613931
+Moon,10,w/o LocalRef,6,-54.91053864
+Moon,10,w/o LocalRef,7,-55.18736103
+Moon,10,w/o LocalRef,8,-55.18347197
+Moon,10,w/o LocalRef,9,-54.99402261
+Moon,10,w/o LocalRef,10,-55.17219077
+Moon,10,E-MSSAO,1,-54.94472434
+Moon,10,E-MSSAO,2,-54.98649031
+Moon,10,E-MSSAO,3,-54.95492062
+Moon,10,E-MSSAO,4,-54.42960776
+Moon,10,E-MSSAO,5,-55.01526206
+Moon,10,E-MSSAO,6,-54.99463912
+Moon,10,E-MSSAO,7,-54.92849341
+Moon,10,E-MSSAO,8,-55.18993561
+Moon,10,E-MSSAO,9,-55.1730126
+Moon,10,E-MSSAO,10,-55.00530973
+Moon,15,MS-SAO,1,-71.40616553
+Moon,15,MS-SAO,2,-70.77880243
+Moon,15,MS-SAO,3,-70.4111743
+Moon,15,MS-SAO,4,-70.8457703
+Moon,15,MS-SAO,5,-70.21185369
+Moon,15,MS-SAO,6,-70.63486284
+Moon,15,MS-SAO,7,-70.44590421
+Moon,15,MS-SAO,8,-70.86193101
+Moon,15,MS-SAO,9,-70.74356708
+Moon,15,MS-SAO,10,-70.82553936
+Moon,15,w/o HistInit,1,-71.77566963
+Moon,15,w/o HistInit,2,-71.55970006
+Moon,15,w/o HistInit,3,-71.67449312
+Moon,15,w/o HistInit,4,-71.4672376
+Moon,15,w/o HistInit,5,-71.27818568
+Moon,15,w/o HistInit,6,-71.48960143
+Moon,15,w/o HistInit,7,-71.55087048
+Moon,15,w/o HistInit,8,-71.48699431
+Moon,15,w/o HistInit,9,-71.48570493
+Moon,15,w/o HistInit,10,-71.58468574
+Moon,15,w/o Valley,1,-71.47765221
+Moon,15,w/o Valley,2,-71.37898733
+Moon,15,w/o Valley,3,-70.98050625
+Moon,15,w/o Valley,4,-70.67264693
+Moon,15,w/o Valley,5,-70.96432149
+Moon,15,w/o Valley,6,-70.85004041
+Moon,15,w/o Valley,7,-71.4252226
+Moon,15,w/o Valley,8,-71.31519869
+Moon,15,w/o Valley,9,-71.51951983
+Moon,15,w/o Valley,10,-71.64370845
+Moon,15,w/o Sort,1,-69.98988704
+Moon,15,w/o Sort,2,-71.48781144
+Moon,15,w/o Sort,3,-71.02607113
+Moon,15,w/o Sort,4,-70.67264693
+Moon,15,w/o Sort,5,-70.96432149
+Moon,15,w/o Sort,6,-70.85310914
+Moon,15,w/o Sort,7,-71.69085115
+Moon,15,w/o Sort,8,-71.53320382
+Moon,15,w/o Sort,9,-71.52022784
+Moon,15,w/o Sort,10,-71.51839163
+Moon,15,w/o LocalRef,1,-71.43752669
+Moon,15,w/o LocalRef,2,-71.67831191
+Moon,15,w/o LocalRef,3,-71.4371365
+Moon,15,w/o LocalRef,4,-71.33631058
+Moon,15,w/o LocalRef,5,-71.50450118
+Moon,15,w/o LocalRef,6,-71.51358951
+Moon,15,w/o LocalRef,7,-71.47385852
+Moon,15,w/o LocalRef,8,-71.36705677
+Moon,15,w/o LocalRef,9,-70.68004958
+Moon,15,w/o LocalRef,10,-71.24868073
+Moon,15,E-MSSAO,1,-71.4705728
+Moon,15,E-MSSAO,2,-71.42411242
+Moon,15,E-MSSAO,3,-70.96362518
+Moon,15,E-MSSAO,4,-70.73007059
+Moon,15,E-MSSAO,5,-71.51951983
+Moon,15,E-MSSAO,6,-70.85004041
+Moon,15,E-MSSAO,7,-71.68896893
+Moon,15,E-MSSAO,8,-71.53320382
+Moon,15,E-MSSAO,9,-71.67717407
+Moon,15,E-MSSAO,10,-71.61324068
+Moon,20,MS-SAO,1,-82.1919692
+Moon,20,MS-SAO,2,-84.16957681
+Moon,20,MS-SAO,3,-83.23114035
+Moon,20,MS-SAO,4,-82.03273713
+Moon,20,MS-SAO,5,-84.36991021
+Moon,20,MS-SAO,6,-82.78338199
+Moon,20,MS-SAO,7,-83.42729304
+Moon,20,MS-SAO,8,-83.40924292
+Moon,20,MS-SAO,9,-83.98694083
+Moon,20,MS-SAO,10,-83.29392987
+Moon,20,w/o HistInit,1,-84.99398907
+Moon,20,w/o HistInit,2,-85.12253167
+Moon,20,w/o HistInit,3,-85.03690055
+Moon,20,w/o HistInit,4,-84.83625071
+Moon,20,w/o HistInit,5,-84.97791024
+Moon,20,w/o HistInit,6,-84.79046636
+Moon,20,w/o HistInit,7,-85.04706126
+Moon,20,w/o HistInit,8,-84.84100319
+Moon,20,w/o HistInit,9,-84.76146175
+Moon,20,w/o HistInit,10,-84.72867044
+Moon,20,w/o Valley,1,-84.69225345
+Moon,20,w/o Valley,2,-84.89925553
+Moon,20,w/o Valley,3,-84.54174293
+Moon,20,w/o Valley,4,-84.04943683
+Moon,20,w/o Valley,5,-84.63994149
+Moon,20,w/o Valley,6,-83.69423456
+Moon,20,w/o Valley,7,-84.92120993
+Moon,20,w/o Valley,8,-84.91253701
+Moon,20,w/o Valley,9,-85.06955427
+Moon,20,w/o Valley,10,-84.56478211
+Moon,20,w/o Sort,1,-83.71315559
+Moon,20,w/o Sort,2,-84.74643976
+Moon,20,w/o Sort,3,-85.04790772
+Moon,20,w/o Sort,4,-84.88738298
+Moon,20,w/o Sort,5,-84.58772655
+Moon,20,w/o Sort,6,-84.9626836
+Moon,20,w/o Sort,7,-84.74683881
+Moon,20,w/o Sort,8,-84.10971135
+Moon,20,w/o Sort,9,-84.50920013
+Moon,20,w/o Sort,10,-84.35589852
+Moon,20,w/o LocalRef,1,-84.89385907
+Moon,20,w/o LocalRef,2,-84.91781941
+Moon,20,w/o LocalRef,3,-84.77808635
+Moon,20,w/o LocalRef,4,-84.81693162
+Moon,20,w/o LocalRef,5,-84.08070395
+Moon,20,w/o LocalRef,6,-84.30106946
+Moon,20,w/o LocalRef,7,-84.36266879
+Moon,20,w/o LocalRef,8,-84.32378539
+Moon,20,w/o LocalRef,9,-84.9172539
+Moon,20,w/o LocalRef,10,-84.71817218
+Moon,20,E-MSSAO,1,-83.71315559
+Moon,20,E-MSSAO,2,-84.89925553
+Moon,20,E-MSSAO,3,-84.54174293
+Moon,20,E-MSSAO,4,-84.68311914
+Moon,20,E-MSSAO,5,-85.16175876
+Moon,20,E-MSSAO,6,-84.03469536
+Moon,20,E-MSSAO,7,-84.8065094
+Moon,20,E-MSSAO,8,-84.91253701
+Moon,20,E-MSSAO,9,-85.06955427
+Moon,20,E-MSSAO,10,-84.61502043
+Moon,25,MS-SAO,1,-91.81668601
+Moon,25,MS-SAO,2,-92.50178661
+Moon,25,MS-SAO,3,-94.07815126
+Moon,25,MS-SAO,4,-94.64586687
+Moon,25,MS-SAO,5,-95.01910657
+Moon,25,MS-SAO,6,-92.90651226
+Moon,25,MS-SAO,7,-92.6394404
+Moon,25,MS-SAO,8,-93.9546913
+Moon,25,MS-SAO,9,-94.56644013
+Moon,25,MS-SAO,10,-93.25404067
+Moon,25,w/o HistInit,1,-95.72677963
+Moon,25,w/o HistInit,2,-95.07288008
+Moon,25,w/o HistInit,3,-95.31634486
+Moon,25,w/o HistInit,4,-95.98140914
+Moon,25,w/o HistInit,5,-95.97266459
+Moon,25,w/o HistInit,6,-95.89433138
+Moon,25,w/o HistInit,7,-95.62445987
+Moon,25,w/o HistInit,8,-95.19990933
+Moon,25,w/o HistInit,9,-94.43614901
+Moon,25,w/o HistInit,10,-95.81128961
+Moon,25,w/o Valley,1,-95.1016046
+Moon,25,w/o Valley,2,-95.78119863
+Moon,25,w/o Valley,3,-95.8323822
+Moon,25,w/o Valley,4,-93.93743388
+Moon,25,w/o Valley,5,-95.70752877
+Moon,25,w/o Valley,6,-94.98446947
+Moon,25,w/o Valley,7,-95.97553631
+Moon,25,w/o Valley,8,-95.59182443
+Moon,25,w/o Valley,9,-95.82615525
+Moon,25,w/o Valley,10,-95.68972588
+Moon,25,w/o Sort,1,-95.1343919
+Moon,25,w/o Sort,2,-95.3085988
+Moon,25,w/o Sort,3,-94.68733806
+Moon,25,w/o Sort,4,-96.29093365
+Moon,25,w/o Sort,5,-95.05281449
+Moon,25,w/o Sort,6,-93.32975903
+Moon,25,w/o Sort,7,-95.45634596
+Moon,25,w/o Sort,8,-95.54721748
+Moon,25,w/o Sort,9,-94.46128955
+Moon,25,w/o Sort,10,-96.0070077
+Moon,25,w/o LocalRef,1,-95.23304689
+Moon,25,w/o LocalRef,2,-95.73794732
+Moon,25,w/o LocalRef,3,-95.60577201
+Moon,25,w/o LocalRef,4,-94.56500276
+Moon,25,w/o LocalRef,5,-95.79061657
+Moon,25,w/o LocalRef,6,-95.55786374
+Moon,25,w/o LocalRef,7,-95.83963129
+Moon,25,w/o LocalRef,8,-95.76879638
+Moon,25,w/o LocalRef,9,-95.45171053
+Moon,25,w/o LocalRef,10,-95.85158202
+Moon,25,E-MSSAO,1,-95.25800788
+Moon,25,E-MSSAO,2,-95.78119863
+Moon,25,E-MSSAO,3,-96.46160648
+Moon,25,E-MSSAO,4,-94.1887567
+Moon,25,E-MSSAO,5,-95.70752877
+Moon,25,E-MSSAO,6,-94.95167373
+Moon,25,E-MSSAO,7,-95.96674971
+Moon,25,E-MSSAO,8,-95.63463195
+Moon,25,E-MSSAO,9,-95.82615525
+Moon,25,E-MSSAO,10,-95.68972588
+BrainMRI,5,MS-SAO,1,-30.92461709
+BrainMRI,5,MS-SAO,2,-30.90087248
+BrainMRI,5,MS-SAO,3,-30.92351549
+BrainMRI,5,MS-SAO,4,-30.91554122
+BrainMRI,5,MS-SAO,5,-30.90897888
+BrainMRI,5,MS-SAO,6,-30.90069951
+BrainMRI,5,MS-SAO,7,-30.90897888
+BrainMRI,5,MS-SAO,8,-30.91425158
+BrainMRI,5,MS-SAO,9,-30.90261949
+BrainMRI,5,MS-SAO,10,-30.92351549
+BrainMRI,5,w/o HistInit,1,-30.92351549
+BrainMRI,5,w/o HistInit,2,-30.92351549
+BrainMRI,5,w/o HistInit,3,-30.92351549
+BrainMRI,5,w/o HistInit,4,-30.92351549
+BrainMRI,5,w/o HistInit,5,-30.92351549
+BrainMRI,5,w/o HistInit,6,-30.92351549
+BrainMRI,5,w/o HistInit,7,-30.91554122
+BrainMRI,5,w/o HistInit,8,-30.92461709
+BrainMRI,5,w/o HistInit,9,-30.92351549
+BrainMRI,5,w/o HistInit,10,-30.90087248
+BrainMRI,5,w/o Valley,1,-30.92461709
+BrainMRI,5,w/o Valley,2,-30.90087248
+BrainMRI,5,w/o Valley,3,-30.92351549
+BrainMRI,5,w/o Valley,4,-30.92461709
+BrainMRI,5,w/o Valley,5,-30.91554122
+BrainMRI,5,w/o Valley,6,-30.92351549
+BrainMRI,5,w/o Valley,7,-30.92351549
+BrainMRI,5,w/o Valley,8,-30.92461709
+BrainMRI,5,w/o Valley,9,-30.91554122
+BrainMRI,5,w/o Valley,10,-30.92351549
+BrainMRI,5,w/o Sort,1,-30.91554122
+BrainMRI,5,w/o Sort,2,-30.92351549
+BrainMRI,5,w/o Sort,3,-30.92351549
+BrainMRI,5,w/o Sort,4,-30.92351549
+BrainMRI,5,w/o Sort,5,-30.92351549
+BrainMRI,5,w/o Sort,6,-30.91554122
+BrainMRI,5,w/o Sort,7,-30.91554122
+BrainMRI,5,w/o Sort,8,-30.90087248
+BrainMRI,5,w/o Sort,9,-30.92351549
+BrainMRI,5,w/o Sort,10,-30.92351549
+BrainMRI,5,w/o LocalRef,1,-30.92351549
+BrainMRI,5,w/o LocalRef,2,-30.91554122
+BrainMRI,5,w/o LocalRef,3,-30.90897888
+BrainMRI,5,w/o LocalRef,4,-30.92204269
+BrainMRI,5,w/o LocalRef,5,-30.92351549
+BrainMRI,5,w/o LocalRef,6,-30.92351549
+BrainMRI,5,w/o LocalRef,7,-30.92351549
+BrainMRI,5,w/o LocalRef,8,-30.92461709
+BrainMRI,5,w/o LocalRef,9,-30.92351549
+BrainMRI,5,w/o LocalRef,10,-30.91469816
+BrainMRI,5,E-MSSAO,1,-30.92461709
+BrainMRI,5,E-MSSAO,2,-30.90087248
+BrainMRI,5,E-MSSAO,3,-30.92351549
+BrainMRI,5,E-MSSAO,4,-30.92461709
+BrainMRI,5,E-MSSAO,5,-30.92351549
+BrainMRI,5,E-MSSAO,6,-30.92351549
+BrainMRI,5,E-MSSAO,7,-30.92351549
+BrainMRI,5,E-MSSAO,8,-30.92461709
+BrainMRI,5,E-MSSAO,9,-30.91554122
+BrainMRI,5,E-MSSAO,10,-30.92351549
+BrainMRI,10,MS-SAO,1,-48.15102625
+BrainMRI,10,MS-SAO,2,-48.12284089
+BrainMRI,10,MS-SAO,3,-48.39809845
+BrainMRI,10,MS-SAO,4,-48.07095448
+BrainMRI,10,MS-SAO,5,-48.25685667
+BrainMRI,10,MS-SAO,6,-48.32838189
+BrainMRI,10,MS-SAO,7,-48.13338328
+BrainMRI,10,MS-SAO,8,-48.18978042
+BrainMRI,10,MS-SAO,9,-48.01914453
+BrainMRI,10,MS-SAO,10,-48.38095657
+BrainMRI,10,w/o HistInit,1,-48.05587386
+BrainMRI,10,w/o HistInit,2,-47.96691928
+BrainMRI,10,w/o HistInit,3,-48.06971195
+BrainMRI,10,w/o HistInit,4,-48.16795102
+BrainMRI,10,w/o HistInit,5,-48.49686123
+BrainMRI,10,w/o HistInit,6,-48.09391165
+BrainMRI,10,w/o HistInit,7,-48.37104745
+BrainMRI,10,w/o HistInit,8,-48.46286482
+BrainMRI,10,w/o HistInit,9,-48.08228716
+BrainMRI,10,w/o HistInit,10,-48.43059812
+BrainMRI,10,w/o Valley,1,-48.35883508
+BrainMRI,10,w/o Valley,2,-47.97259119
+BrainMRI,10,w/o Valley,3,-48.05020195
+BrainMRI,10,w/o Valley,4,-48.27678851
+BrainMRI,10,w/o Valley,5,-48.17464839
+BrainMRI,10,w/o Valley,6,-48.43424833
+BrainMRI,10,w/o Valley,7,-48.32545793
+BrainMRI,10,w/o Valley,8,-48.11429667
+BrainMRI,10,w/o Valley,9,-48.50676144
+BrainMRI,10,w/o Valley,10,-48.08133644
+BrainMRI,10,w/o Sort,1,-48.30576913
+BrainMRI,10,w/o Sort,2,-48.37104745
+BrainMRI,10,w/o Sort,3,-47.86565488
+BrainMRI,10,w/o Sort,4,-48.12461548
+BrainMRI,10,w/o Sort,5,-48.04320330
+BrainMRI,10,w/o Sort,6,-48.11429667
+BrainMRI,10,w/o Sort,7,-48.05587386
+BrainMRI,10,w/o Sort,8,-48.27154526
+BrainMRI,10,w/o Sort,9,-47.97259119
+BrainMRI,10,w/o Sort,10,-48.06971195
+BrainMRI,10,w/o LocalRef,1,-48.32776578
+BrainMRI,10,w/o LocalRef,2,-48.05587386
+BrainMRI,10,w/o LocalRef,3,-48.11441191
+BrainMRI,10,w/o LocalRef,4,-48.38446471
+BrainMRI,10,w/o LocalRef,5,-48.11691251
+BrainMRI,10,w/o LocalRef,6,-48.39297368
+BrainMRI,10,w/o LocalRef,7,-48.35979700
+BrainMRI,10,w/o LocalRef,8,-48.10524693
+BrainMRI,10,w/o LocalRef,9,-48.48661134
+BrainMRI,10,w/o LocalRef,10,-48.04959749
+BrainMRI,10,E-MSSAO,1,-48.39809845
+BrainMRI,10,E-MSSAO,2,-48.05587386
+BrainMRI,10,E-MSSAO,3,-47.96691928
+BrainMRI,10,E-MSSAO,4,-48.35979700
+BrainMRI,10,E-MSSAO,5,-48.35519123
+BrainMRI,10,E-MSSAO,6,-48.43424833
+BrainMRI,10,E-MSSAO,7,-48.32545793
+BrainMRI,10,E-MSSAO,8,-48.39133475
+BrainMRI,10,E-MSSAO,9,-48.50676144
+BrainMRI,10,E-MSSAO,10,-48.06971195
+BrainMRI,15,MS-SAO,1,-59.92417878
+BrainMRI,15,MS-SAO,2,-60.08568146
+BrainMRI,15,MS-SAO,3,-62.96520453
+BrainMRI,15,MS-SAO,4,-62.76674395
+BrainMRI,15,MS-SAO,5,-61.90649425
+BrainMRI,15,MS-SAO,6,-62.36643759
+BrainMRI,15,MS-SAO,7,-63.24026634
+BrainMRI,15,MS-SAO,8,-62.64760995
+BrainMRI,15,MS-SAO,9,-62.71079530
+BrainMRI,15,MS-SAO,10,-62.32685688
+BrainMRI,15,w/o HistInit,1,-63.12278681
+BrainMRI,15,w/o HistInit,2,-63.28269407
+BrainMRI,15,w/o HistInit,3,-59.86896570
+BrainMRI,15,w/o HistInit,4,-63.27686922
+BrainMRI,15,w/o HistInit,5,-62.18478323
+BrainMRI,15,w/o HistInit,6,-63.35342721
+BrainMRI,15,w/o HistInit,7,-63.19191456
+BrainMRI,15,w/o HistInit,8,-63.61632520
+BrainMRI,15,w/o HistInit,9,-63.33260359
+BrainMRI,15,w/o HistInit,10,-63.26059580
+BrainMRI,15,w/o Valley,1,-63.24881372
+BrainMRI,15,w/o Valley,2,-62.95874368
+BrainMRI,15,w/o Valley,3,-59.10621082
+BrainMRI,15,w/o Valley,4,-62.65805884
+BrainMRI,15,w/o Valley,5,-63.26642064
+BrainMRI,15,w/o Valley,6,-62.62029891
+BrainMRI,15,w/o Valley,7,-60.71382751
+BrainMRI,15,w/o Valley,8,-60.40349943
+BrainMRI,15,w/o Valley,9,-60.15045955
+BrainMRI,15,w/o Valley,10,-63.34138880
+BrainMRI,15,w/o Sort,1,-63.26643045
+BrainMRI,15,w/o Sort,2,-62.71731684
+BrainMRI,15,w/o Sort,3,-60.21266083
+BrainMRI,15,w/o Sort,4,-63.20790121
+BrainMRI,15,w/o Sort,5,-63.59863874
+BrainMRI,15,w/o Sort,6,-63.28363054
+BrainMRI,15,w/o Sort,7,-63.44475365
+BrainMRI,15,w/o Sort,8,-63.10902270
+BrainMRI,15,w/o Sort,9,-63.16626343
+BrainMRI,15,w/o Sort,10,-63.41857963
+BrainMRI,15,w/o LocalRef,1,-62.83051791
+BrainMRI,15,w/o LocalRef,2,-62.95269941
+BrainMRI,15,w/o LocalRef,3,-63.23204395
+BrainMRI,15,w/o LocalRef,4,-62.72761424
+BrainMRI,15,w/o LocalRef,5,-62.86599027
+BrainMRI,15,w/o LocalRef,6,-62.94126202
+BrainMRI,15,w/o LocalRef,7,-62.92170817
+BrainMRI,15,w/o LocalRef,8,-63.31311863
+BrainMRI,15,w/o LocalRef,9,-62.92693603
+BrainMRI,15,w/o LocalRef,10,-63.10477412
+BrainMRI,15,E-MSSAO,1,-63.24881372
+BrainMRI,15,E-MSSAO,2,-63.08026582
+BrainMRI,15,E-MSSAO,3,-63.33571690
+BrainMRI,15,E-MSSAO,4,-62.66009622
+BrainMRI,15,E-MSSAO,5,-63.07740003
+BrainMRI,15,E-MSSAO,6,-63.33571690
+BrainMRI,15,E-MSSAO,7,-63.43272419
+BrainMRI,15,E-MSSAO,8,-63.37696420
+BrainMRI,15,E-MSSAO,9,-60.15045955
+BrainMRI,15,E-MSSAO,10,-63.25498635
+BrainMRI,20,MS-SAO,1,-70.84059253
+BrainMRI,20,MS-SAO,2,-72.49330367
+BrainMRI,20,MS-SAO,3,-72.92748777
+BrainMRI,20,MS-SAO,4,-73.78130182
+BrainMRI,20,MS-SAO,5,-74.31176561
+BrainMRI,20,MS-SAO,6,-73.11443231
+BrainMRI,20,MS-SAO,7,-71.33601173
+BrainMRI,20,MS-SAO,8,-71.30508326
+BrainMRI,20,MS-SAO,9,-71.92466554
+BrainMRI,20,MS-SAO,10,-73.97750886
+BrainMRI,20,w/o HistInit,1,-74.29757848
+BrainMRI,20,w/o HistInit,2,-73.77378992
+BrainMRI,20,w/o HistInit,3,-73.83022154
+BrainMRI,20,w/o HistInit,4,-73.13665160
+BrainMRI,20,w/o HistInit,5,-73.81665902
+BrainMRI,20,w/o HistInit,6,-74.40380327
+BrainMRI,20,w/o HistInit,7,-73.80418177
+BrainMRI,20,w/o HistInit,8,-74.69417128
+BrainMRI,20,w/o HistInit,9,-74.26358707
+BrainMRI,20,w/o HistInit,10,-75.19141927
+BrainMRI,20,w/o Valley,1,-71.15543663
+BrainMRI,20,w/o Valley,2,-72.84584430
+BrainMRI,20,w/o Valley,3,-72.83661784
+BrainMRI,20,w/o Valley,4,-71.19014802
+BrainMRI,20,w/o Valley,5,-69.74565677
+BrainMRI,20,w/o Valley,6,-73.24261568
+BrainMRI,20,w/o Valley,7,-71.43080641
+BrainMRI,20,w/o Valley,8,-70.42818456
+BrainMRI,20,w/o Valley,9,-74.81117098
+BrainMRI,20,w/o Valley,10,-72.29822316
+BrainMRI,20,w/o Sort,1,-72.28521085
+BrainMRI,20,w/o Sort,2,-73.87260952
+BrainMRI,20,w/o Sort,3,-72.38468011
+BrainMRI,20,w/o Sort,4,-73.61624750
+BrainMRI,20,w/o Sort,5,-74.63792468
+BrainMRI,20,w/o Sort,6,-74.92083012
+BrainMRI,20,w/o Sort,7,-73.80525716
+BrainMRI,20,w/o Sort,8,-75.43181152
+BrainMRI,20,w/o Sort,9,-74.53174067
+BrainMRI,20,w/o Sort,10,-74.61477742
+BrainMRI,20,w/o LocalRef,1,-74.15210223
+BrainMRI,20,w/o LocalRef,2,-72.63806207
+BrainMRI,20,w/o LocalRef,3,-73.88058159
+BrainMRI,20,w/o LocalRef,4,-74.48785447
+BrainMRI,20,w/o LocalRef,5,-71.57681598
+BrainMRI,20,w/o LocalRef,6,-72.33525338
+BrainMRI,20,w/o LocalRef,7,-72.62663174
+BrainMRI,20,w/o LocalRef,8,-72.53071928
+BrainMRI,20,w/o LocalRef,9,-73.80609548
+BrainMRI,20,w/o LocalRef,10,-73.03705718
+BrainMRI,20,E-MSSAO,1,-74.09935485
+BrainMRI,20,E-MSSAO,2,-73.78697071
+BrainMRI,20,E-MSSAO,3,-74.09514422
+BrainMRI,20,E-MSSAO,4,-75.28463900
+BrainMRI,20,E-MSSAO,5,-73.88309394
+BrainMRI,20,E-MSSAO,6,-73.24261568
+BrainMRI,20,E-MSSAO,7,-73.56303263
+BrainMRI,20,E-MSSAO,8,-75.13709419
+BrainMRI,20,E-MSSAO,9,-74.92877644
+BrainMRI,20,E-MSSAO,10,-74.40353667
+BrainMRI,25,MS-SAO,1,-82.33968028
+BrainMRI,25,MS-SAO,2,-78.00830439
+BrainMRI,25,MS-SAO,3,-77.03799028
+BrainMRI,25,MS-SAO,4,-77.70241581
+BrainMRI,25,MS-SAO,5,-77.14917361
+BrainMRI,25,MS-SAO,6,-78.56204563
+BrainMRI,25,MS-SAO,7,-80.43854485
+BrainMRI,25,MS-SAO,8,-74.28041091
+BrainMRI,25,MS-SAO,9,-79.82925729
+BrainMRI,25,MS-SAO,10,-80.34896131
+BrainMRI,25,w/o HistInit,1,-82.86911719
+BrainMRI,25,w/o HistInit,2,-83.48904704
+BrainMRI,25,w/o HistInit,3,-83.54295398
+BrainMRI,25,w/o HistInit,4,-83.29959844
+BrainMRI,25,w/o HistInit,5,-82.21988847
+BrainMRI,25,w/o HistInit,6,-83.65233451
+BrainMRI,25,w/o HistInit,7,-83.58191013
+BrainMRI,25,w/o HistInit,8,-83.73144868
+BrainMRI,25,w/o HistInit,9,-80.24084569
+BrainMRI,25,w/o HistInit,10,-83.41336504
+BrainMRI,25,w/o Valley,1,-76.63314905
+BrainMRI,25,w/o Valley,2,-80.31785777
+BrainMRI,25,w/o Valley,3,-81.37481082
+BrainMRI,25,w/o Valley,4,-79.27400000
+BrainMRI,25,w/o Valley,5,-78.95891724
+BrainMRI,25,w/o Valley,6,-77.53164159
+BrainMRI,25,w/o Valley,7,-78.81751540
+BrainMRI,25,w/o Valley,8,-79.64416159
+BrainMRI,25,w/o Valley,9,-80.15501322
+BrainMRI,25,w/o Valley,10,-78.69675691
+BrainMRI,25,w/o Sort,1,-84.27758561
+BrainMRI,25,w/o Sort,2,-80.10939281
+BrainMRI,25,w/o Sort,3,-83.12659171
+BrainMRI,25,w/o Sort,4,-80.87239097
+BrainMRI,25,w/o Sort,5,-80.46790936
+BrainMRI,25,w/o Sort,6,-77.31177885
+BrainMRI,25,w/o Sort,7,-78.18241137
+BrainMRI,25,w/o Sort,8,-80.15991952
+BrainMRI,25,w/o Sort,9,-83.40245012
+BrainMRI,25,w/o Sort,10,-83.11568424
+BrainMRI,25,w/o LocalRef,1,-81.03066796
+BrainMRI,25,w/o LocalRef,2,-81.58646156
+BrainMRI,25,w/o LocalRef,3,-83.19834509
+BrainMRI,25,w/o LocalRef,4,-82.69963122
+BrainMRI,25,w/o LocalRef,5,-79.71129555
+BrainMRI,25,w/o LocalRef,6,-82.10644189
+BrainMRI,25,w/o LocalRef,7,-78.68317493
+BrainMRI,25,w/o LocalRef,8,-80.77747079
+BrainMRI,25,w/o LocalRef,9,-79.52127219
+BrainMRI,25,w/o LocalRef,10,-81.29444921
+BrainMRI,25,E-MSSAO,1,-80.56601424
+BrainMRI,25,E-MSSAO,2,-82.65176411
+BrainMRI,25,E-MSSAO,3,-83.29822460
+BrainMRI,25,E-MSSAO,4,-81.22584031
+BrainMRI,25,E-MSSAO,5,-79.14028562
+BrainMRI,25,E-MSSAO,6,-83.32758272
+BrainMRI,25,E-MSSAO,7,-83.82447667
+BrainMRI,25,E-MSSAO,8,-83.37879883
+BrainMRI,25,E-MSSAO,9,-80.12094258
+BrainMRI,25,E-MSSAO,10,-82.32592813
+Retina,5,MS-SAO,1,-29.03677812
+Retina,5,MS-SAO,2,-29.03677812
+Retina,5,MS-SAO,3,-29.03677812
+Retina,5,MS-SAO,4,-29.03677812
+Retina,5,MS-SAO,5,-29.03677812
+Retina,5,MS-SAO,6,-29.03677812
+Retina,5,MS-SAO,7,-29.03677812
+Retina,5,MS-SAO,8,-29.03677812
+Retina,5,MS-SAO,9,-29.03640560
+Retina,5,MS-SAO,10,-28.92180990
+Retina,5,w/o HistInit,1,-29.03677812
+Retina,5,w/o HistInit,2,-29.03677812
+Retina,5,w/o HistInit,3,-29.03677812
+Retina,5,w/o HistInit,4,-29.03677812
+Retina,5,w/o HistInit,5,-29.03677812
+Retina,5,w/o HistInit,6,-29.03677812
+Retina,5,w/o HistInit,7,-29.03677812
+Retina,5,w/o HistInit,8,-29.03677812
+Retina,5,w/o HistInit,9,-29.03677812
+Retina,5,w/o HistInit,10,-29.03677812
+Retina,5,w/o Valley,1,-29.03677812
+Retina,5,w/o Valley,2,-29.03677812
+Retina,5,w/o Valley,3,-29.03677812
+Retina,5,w/o Valley,4,-29.03677812
+Retina,5,w/o Valley,5,-29.03677812
+Retina,5,w/o Valley,6,-29.03677812
+Retina,5,w/o Valley,7,-29.03677812
+Retina,5,w/o Valley,8,-29.03677812
+Retina,5,w/o Valley,9,-29.03677812
+Retina,5,w/o Valley,10,-29.03677812
+Retina,5,w/o Sort,1,-29.03677812
+Retina,5,w/o Sort,2,-29.03677812
+Retina,5,w/o Sort,3,-29.03677812
+Retina,5,w/o Sort,4,-28.91274323
+Retina,5,w/o Sort,5,-29.03677812
+Retina,5,w/o Sort,6,-28.92305999
+Retina,5,w/o Sort,7,-29.03418118
+Retina,5,w/o Sort,8,-28.92305999
+Retina,5,w/o Sort,9,-29.03677812
+Retina,5,w/o Sort,10,-29.03677812
+Retina,5,w/o LocalRef,1,-28.92305999
+Retina,5,w/o LocalRef,2,-29.03677812
+Retina,5,w/o LocalRef,3,-29.03677812
+Retina,5,w/o LocalRef,4,-29.03677812
+Retina,5,w/o LocalRef,5,-29.03640560
+Retina,5,w/o LocalRef,6,-29.03677812
+Retina,5,w/o LocalRef,7,-29.03677812
+Retina,5,w/o LocalRef,8,-29.03677812
+Retina,5,w/o LocalRef,9,-29.03677812
+Retina,5,w/o LocalRef,10,-29.03677812
+Retina,5,E-MSSAO,1,-29.03677812
+Retina,5,E-MSSAO,2,-29.03677812
+Retina,5,E-MSSAO,3,-29.03677812
+Retina,5,E-MSSAO,4,-29.03677812
+Retina,5,E-MSSAO,5,-29.03677812
+Retina,5,E-MSSAO,6,-29.03677812
+Retina,5,E-MSSAO,7,-29.03677812
+Retina,5,E-MSSAO,8,-29.03677812
+Retina,5,E-MSSAO,9,-29.03677812
+Retina,5,E-MSSAO,10,-29.03677812
+Retina,10,MS-SAO,1,-49.21256759
+Retina,10,MS-SAO,2,-49.45182181
+Retina,10,MS-SAO,3,-48.74569595
+Retina,10,MS-SAO,4,-48.55652651
+Retina,10,MS-SAO,5,-49.34319158
+Retina,10,MS-SAO,6,-49.44553745
+Retina,10,MS-SAO,7,-49.27682388
+Retina,10,MS-SAO,8,-49.45765970
+Retina,10,MS-SAO,9,-49.42655537
+Retina,10,MS-SAO,10,-49.39652287
+Retina,10,w/o HistInit,1,-49.35190079
+Retina,10,w/o HistInit,2,-49.46711682
+Retina,10,w/o HistInit,3,-49.35190079
+Retina,10,w/o HistInit,4,-49.31525655
+Retina,10,w/o HistInit,5,-49.35945940
+Retina,10,w/o HistInit,6,-49.16821811
+Retina,10,w/o HistInit,7,-49.35945940
+Retina,10,w/o HistInit,8,-49.35945940
+Retina,10,w/o HistInit,9,-49.49038228
+Retina,10,w/o HistInit,10,-49.49038228
+Retina,10,w/o Valley,1,-49.46734043
+Retina,10,w/o Valley,2,-49.47120723
+Retina,10,w/o Valley,3,-49.48573627
+Retina,10,w/o Valley,4,-49.49038228
+Retina,10,w/o Valley,5,-49.16821811
+Retina,10,w/o Valley,6,-49.46887238
+Retina,10,w/o Valley,7,-49.47120723
+Retina,10,w/o Valley,8,-49.48858504
+Retina,10,w/o Valley,9,-49.47120723
+Retina,10,w/o Valley,10,-49.31678065
+Retina,10,w/o Sort,1,-49.35190079
+Retina,10,w/o Sort,2,-49.46426805
+Retina,10,w/o Sort,3,-49.08149388
+Retina,10,w/o Sort,4,-48.55481485
+Retina,10,w/o Sort,5,-49.35945940
+Retina,10,w/o Sort,6,-49.46887238
+Retina,10,w/o Sort,7,-49.14958326
+Retina,10,w/o Sort,8,-49.14958326
+Retina,10,w/o Sort,9,-49.46711682
+Retina,10,w/o Sort,10,-49.31678065
+Retina,10,w/o LocalRef,1,-49.49038228
+Retina,10,w/o LocalRef,2,-49.48187338
+Retina,10,w/o LocalRef,3,-49.46887238
+Retina,10,w/o LocalRef,4,-49.45437732
+Retina,10,w/o LocalRef,5,-49.48651938
+Retina,10,w/o LocalRef,6,-49.41352379
+Retina,10,w/o LocalRef,7,-49.47993567
+Retina,10,w/o LocalRef,8,-49.43764276
+Retina,10,w/o LocalRef,9,-49.48573627
+Retina,10,w/o LocalRef,10,-49.30690605
+Retina,10,E-MSSAO,1,-49.46734043
+Retina,10,E-MSSAO,2,-49.46711682
+Retina,10,E-MSSAO,3,-49.48858504
+Retina,10,E-MSSAO,4,-49.49038228
+Retina,10,E-MSSAO,5,-49.14958326
+Retina,10,E-MSSAO,6,-49.46887238
+Retina,10,E-MSSAO,7,-49.46711682
+Retina,10,E-MSSAO,8,-49.48573627
+Retina,10,E-MSSAO,9,-49.47120723
+Retina,10,E-MSSAO,10,-49.31678065
+Retina,15,MS-SAO,1,-65.93954010
+Retina,15,MS-SAO,2,-65.34079262
+Retina,15,MS-SAO,3,-66.30434867
+Retina,15,MS-SAO,4,-65.75089475
+Retina,15,MS-SAO,5,-66.06699569
+Retina,15,MS-SAO,6,-66.19817472
+Retina,15,MS-SAO,7,-65.58301446
+Retina,15,MS-SAO,8,-66.14385583
+Retina,15,MS-SAO,9,-65.47132614
+Retina,15,MS-SAO,10,-66.20949641
+Retina,15,w/o HistInit,1,-66.55163765
+Retina,15,w/o HistInit,2,-66.21974050
+Retina,15,w/o HistInit,3,-65.80458242
+Retina,15,w/o HistInit,4,-66.28357746
+Retina,15,w/o HistInit,5,-66.06542533
+Retina,15,w/o HistInit,6,-66.28357746
+Retina,15,w/o HistInit,7,-66.21805977
+Retina,15,w/o HistInit,8,-66.08570060
+Retina,15,w/o HistInit,9,-66.40444784
+Retina,15,w/o HistInit,10,-66.13482277
+Retina,15,w/o Valley,1,-66.15924513
+Retina,15,w/o Valley,2,-66.21255392
+Retina,15,w/o Valley,3,-66.30654066
+Retina,15,w/o Valley,4,-66.43348673
+Retina,15,w/o Valley,5,-66.30412365
+Retina,15,w/o Valley,6,-65.72924062
+Retina,15,w/o Valley,7,-66.10898900
+Retina,15,w/o Valley,8,-66.29904946
+Retina,15,w/o Valley,9,-65.48909564
+Retina,15,w/o Valley,10,-66.17574460
+Retina,15,w/o Sort,1,-66.15924513
+Retina,15,w/o Sort,2,-66.17793594
+Retina,15,w/o Sort,3,-66.35468510
+Retina,15,w/o Sort,4,-65.90599053
+Retina,15,w/o Sort,5,-65.80550908
+Retina,15,w/o Sort,6,-65.70687066
+Retina,15,w/o Sort,7,-65.80638056
+Retina,15,w/o Sort,8,-66.21866407
+Retina,15,w/o Sort,9,-66.41496079
+Retina,15,w/o Sort,10,-65.78845857
+Retina,15,w/o LocalRef,1,-66.27817758
+Retina,15,w/o LocalRef,2,-66.45131954
+Retina,15,w/o LocalRef,3,-66.24513746
+Retina,15,w/o LocalRef,4,-66.24408229
+Retina,15,w/o LocalRef,5,-65.85874766
+Retina,15,w/o LocalRef,6,-66.21385721
+Retina,15,w/o LocalRef,7,-66.24312597
+Retina,15,w/o LocalRef,8,-66.24504289
+Retina,15,w/o LocalRef,9,-65.90264207
+Retina,15,w/o LocalRef,10,-66.43879304
+Retina,15,E-MSSAO,1,-66.15924513
+Retina,15,E-MSSAO,2,-66.21255392
+Retina,15,E-MSSAO,3,-66.21974050
+Retina,15,E-MSSAO,4,-66.43348673
+Retina,15,E-MSSAO,5,-66.21805977
+Retina,15,E-MSSAO,6,-66.24414594
+Retina,15,E-MSSAO,7,-66.10898900
+Retina,15,E-MSSAO,8,-66.26342367
+Retina,15,E-MSSAO,9,-66.20958848
+Retina,15,E-MSSAO,10,-66.17574460
+Retina,20,MS-SAO,1,-80.26843159
+Retina,20,MS-SAO,2,-79.43651263
+Retina,20,MS-SAO,3,-77.63332084
+Retina,20,MS-SAO,4,-79.60666129
+Retina,20,MS-SAO,5,-78.79725087
+Retina,20,MS-SAO,6,-78.95834642
+Retina,20,MS-SAO,7,-77.72737521
+Retina,20,MS-SAO,8,-79.11867934
+Retina,20,MS-SAO,9,-78.30522043
+Retina,20,MS-SAO,10,-79.36528462
+Retina,20,w/o HistInit,1,-80.52429880
+Retina,20,w/o HistInit,2,-79.92531254
+Retina,20,w/o HistInit,3,-80.66006436
+Retina,20,w/o HistInit,4,-80.55510345
+Retina,20,w/o HistInit,5,-80.53289403
+Retina,20,w/o HistInit,6,-80.66392436
+Retina,20,w/o HistInit,7,-80.58564726
+Retina,20,w/o HistInit,8,-80.60444321
+Retina,20,w/o HistInit,9,-80.53389813
+Retina,20,w/o HistInit,10,-80.56758449
+Retina,20,w/o Valley,1,-80.30873900
+Retina,20,w/o Valley,2,-80.43706551
+Retina,20,w/o Valley,3,-80.53551611
+Retina,20,w/o Valley,4,-80.56726292
+Retina,20,w/o Valley,5,-80.80568887
+Retina,20,w/o Valley,6,-79.36894275
+Retina,20,w/o Valley,7,-80.16089435
+Retina,20,w/o Valley,8,-80.49896256
+Retina,20,w/o Valley,9,-80.61712045
+Retina,20,w/o Valley,10,-80.53357393
+Retina,20,w/o Sort,1,-80.49609720
+Retina,20,w/o Sort,2,-78.56971830
+Retina,20,w/o Sort,3,-80.51573528
+Retina,20,w/o Sort,4,-80.56726292
+Retina,20,w/o Sort,5,-80.53733899
+Retina,20,w/o Sort,6,-80.54033536
+Retina,20,w/o Sort,7,-80.21792487
+Retina,20,w/o Sort,8,-79.95524474
+Retina,20,w/o Sort,9,-80.49249470
+Retina,20,w/o Sort,10,-80.54928617
+Retina,20,w/o LocalRef,1,-80.39193637
+Retina,20,w/o LocalRef,2,-80.38604929
+Retina,20,w/o LocalRef,3,-80.45242208
+Retina,20,w/o LocalRef,4,-80.31235807
+Retina,20,w/o LocalRef,5,-80.24667429
+Retina,20,w/o LocalRef,6,-80.24790967
+Retina,20,w/o LocalRef,7,-79.91630641
+Retina,20,w/o LocalRef,8,-79.80281359
+Retina,20,w/o LocalRef,9,-80.06162159
+Retina,20,w/o LocalRef,10,-80.27645303
+Retina,20,E-MSSAO,1,-80.30873900
+Retina,20,E-MSSAO,2,-79.26619693
+Retina,20,E-MSSAO,3,-80.53551611
+Retina,20,E-MSSAO,4,-80.56726292
+Retina,20,E-MSSAO,5,-80.75845004
+Retina,20,E-MSSAO,6,-80.51992823
+Retina,20,E-MSSAO,7,-80.27424644
+Retina,20,E-MSSAO,8,-80.49896256
+Retina,20,E-MSSAO,9,-80.61712045
+Retina,20,E-MSSAO,10,-80.59653347
+Retina,25,MS-SAO,1,-89.50535281
+Retina,25,MS-SAO,2,-91.14289302
+Retina,25,MS-SAO,3,-90.96431184
+Retina,25,MS-SAO,4,-87.96995025
+Retina,25,MS-SAO,5,-89.53487944
+Retina,25,MS-SAO,6,-87.40941188
+Retina,25,MS-SAO,7,-89.91165993
+Retina,25,MS-SAO,8,-88.02356671
+Retina,25,MS-SAO,9,-90.06736123
+Retina,25,MS-SAO,10,-90.97785684
+Retina,25,w/o HistInit,1,-91.99633192
+Retina,25,w/o HistInit,2,-92.45759574
+Retina,25,w/o HistInit,3,-91.57898101
+Retina,25,w/o HistInit,4,-90.07385798
+Retina,25,w/o HistInit,5,-92.55116195
+Retina,25,w/o HistInit,6,-91.27767498
+Retina,25,w/o HistInit,7,-92.44129866
+Retina,25,w/o HistInit,8,-89.57299940
+Retina,25,w/o HistInit,9,-92.16870032
+Retina,25,w/o HistInit,10,-92.32402619
+Retina,25,w/o Valley,1,-87.07198585
+Retina,25,w/o Valley,2,-92.08450402
+Retina,25,w/o Valley,3,-90.36250606
+Retina,25,w/o Valley,4,-90.20127925
+Retina,25,w/o Valley,5,-91.76462294
+Retina,25,w/o Valley,6,-87.92873098
+Retina,25,w/o Valley,7,-92.39276580
+Retina,25,w/o Valley,8,-89.14632576
+Retina,25,w/o Valley,9,-92.47997211
+Retina,25,w/o Valley,10,-91.97285147
+Retina,25,w/o Sort,1,-92.22341168
+Retina,25,w/o Sort,2,-91.96478387
+Retina,25,w/o Sort,3,-86.26582740
+Retina,25,w/o Sort,4,-92.51895149
+Retina,25,w/o Sort,5,-91.76462294
+Retina,25,w/o Sort,6,-90.36248227
+Retina,25,w/o Sort,7,-91.48441107
+Retina,25,w/o Sort,8,-91.23517641
+Retina,25,w/o Sort,9,-92.57262020
+Retina,25,w/o Sort,10,-92.15994264
+Retina,25,w/o LocalRef,1,-91.63599863
+Retina,25,w/o LocalRef,2,-91.69394879
+Retina,25,w/o LocalRef,3,-90.11086585
+Retina,25,w/o LocalRef,4,-91.24534985
+Retina,25,w/o LocalRef,5,-91.51093148
+Retina,25,w/o LocalRef,6,-91.81159840
+Retina,25,w/o LocalRef,7,-91.91543374
+Retina,25,w/o LocalRef,8,-89.89409030
+Retina,25,w/o LocalRef,9,-90.01838136
+Retina,25,w/o LocalRef,10,-88.27373506
+Retina,25,E-MSSAO,1,-91.74517765
+Retina,25,E-MSSAO,2,-91.99896785
+Retina,25,E-MSSAO,3,-92.16602379
+Retina,25,E-MSSAO,4,-92.09020175
+Retina,25,E-MSSAO,5,-91.87019828
+Retina,25,E-MSSAO,6,-92.74012747
+Retina,25,E-MSSAO,7,-92.13719113
+Retina,25,E-MSSAO,8,-89.19153977
+Retina,25,E-MSSAO,9,-92.43487933
+Retina,25,E-MSSAO,10,-91.97285147
+Satellite,5,MS-SAO,1,-37.80171009
+Satellite,5,MS-SAO,2,-37.84252696
+Satellite,5,MS-SAO,3,-37.80171009
+Satellite,5,MS-SAO,4,-37.84388732
+Satellite,5,MS-SAO,5,-37.84388732
+Satellite,5,MS-SAO,6,-37.80171009
+Satellite,5,MS-SAO,7,-37.78938119
+Satellite,5,MS-SAO,8,-37.84388732
+Satellite,5,MS-SAO,9,-37.84388732
+Satellite,5,MS-SAO,10,-37.84388732
+Satellite,5,w/o HistInit,1,-37.84252696
+Satellite,5,w/o HistInit,2,-37.84388732
+Satellite,5,w/o HistInit,3,-37.84252696
+Satellite,5,w/o HistInit,4,-37.80171009
+Satellite,5,w/o HistInit,5,-37.80171009
+Satellite,5,w/o HistInit,6,-37.80171009
+Satellite,5,w/o HistInit,7,-37.84388732
+Satellite,5,w/o HistInit,8,-37.84263111
+Satellite,5,w/o HistInit,9,-37.80171009
+Satellite,5,w/o HistInit,10,-37.80171009
+Satellite,5,w/o Valley,1,-37.84252696
+Satellite,5,w/o Valley,2,-37.84252696
+Satellite,5,w/o Valley,3,-37.80171009
+Satellite,5,w/o Valley,4,-37.84388732
+Satellite,5,w/o Valley,5,-37.84388732
+Satellite,5,w/o Valley,6,-37.80171009
+Satellite,5,w/o Valley,7,-37.80171009
+Satellite,5,w/o Valley,8,-37.84388732
+Satellite,5,w/o Valley,9,-37.84388732
+Satellite,5,w/o Valley,10,-37.84388732
+Satellite,5,w/o Sort,1,-37.84252696
+Satellite,5,w/o Sort,2,-37.84388732
+Satellite,5,w/o Sort,3,-37.84388732
+Satellite,5,w/o Sort,4,-37.84252696
+Satellite,5,w/o Sort,5,-37.84388732
+Satellite,5,w/o Sort,6,-37.84388732
+Satellite,5,w/o Sort,7,-37.84252696
+Satellite,5,w/o Sort,8,-37.84263111
+Satellite,5,w/o Sort,9,-37.80171009
+Satellite,5,w/o Sort,10,-37.84388732
+Satellite,5,w/o LocalRef,1,-37.84388732
+Satellite,5,w/o LocalRef,2,-37.84388732
+Satellite,5,w/o LocalRef,3,-37.84388732
+Satellite,5,w/o LocalRef,4,-37.80171009
+Satellite,5,w/o LocalRef,5,-37.84252696
+Satellite,5,w/o LocalRef,6,-37.84388732
+Satellite,5,w/o LocalRef,7,-37.84252696
+Satellite,5,w/o LocalRef,8,-37.84252696
+Satellite,5,w/o LocalRef,9,-37.80171009
+Satellite,5,w/o LocalRef,10,-37.84388732
+Satellite,5,E-MSSAO,1,-37.84388732
+Satellite,5,E-MSSAO,2,-37.84252696
+Satellite,5,E-MSSAO,3,-37.80171009
+Satellite,5,E-MSSAO,4,-37.84388732
+Satellite,5,E-MSSAO,5,-37.84252696
+Satellite,5,E-MSSAO,6,-37.80171009
+Satellite,5,E-MSSAO,7,-37.80171009
+Satellite,5,E-MSSAO,8,-37.84388732
+Satellite,5,E-MSSAO,9,-37.84388732
+Satellite,5,E-MSSAO,10,-37.84388732
+Satellite,10,MS-SAO,1,-59.02730789
+Satellite,10,MS-SAO,2,-58.97695867
+Satellite,10,MS-SAO,3,-58.80335984
+Satellite,10,MS-SAO,4,-58.91629263
+Satellite,10,MS-SAO,5,-58.76617688
+Satellite,10,MS-SAO,6,-59.02016488
+Satellite,10,MS-SAO,7,-59.01458200
+Satellite,10,MS-SAO,8,-58.92336956
+Satellite,10,MS-SAO,9,-59.05053624
+Satellite,10,MS-SAO,10,-58.64140629
+Satellite,10,w/o HistInit,1,-59.06144094
+Satellite,10,w/o HistInit,2,-59.01442351
+Satellite,10,w/o HistInit,3,-59.01730955
+Satellite,10,w/o HistInit,4,-59.02108389
+Satellite,10,w/o HistInit,5,-59.01442351
+Satellite,10,w/o HistInit,6,-59.06050788
+Satellite,10,w/o HistInit,7,-59.06050788
+Satellite,10,w/o HistInit,8,-59.01442351
+Satellite,10,w/o HistInit,9,-58.99328320
+Satellite,10,w/o HistInit,10,-59.05375910
+Satellite,10,w/o Valley,1,-58.96612671
+Satellite,10,w/o Valley,2,-59.06050788
+Satellite,10,w/o Valley,3,-59.06050788
+Satellite,10,w/o Valley,4,-59.06050788
+Satellite,10,w/o Valley,5,-58.87745616
+Satellite,10,w/o Valley,6,-59.02856804
+Satellite,10,w/o Valley,7,-59.06050788
+Satellite,10,w/o Valley,8,-59.05375910
+Satellite,10,w/o Valley,9,-59.02370549
+Satellite,10,w/o Valley,10,-59.06144094
+Satellite,10,w/o Sort,1,-59.06144094
+Satellite,10,w/o Sort,2,-58.82301590
+Satellite,10,w/o Sort,3,-58.84724735
+Satellite,10,w/o Sort,4,-59.06050788
+Satellite,10,w/o Sort,5,-58.87745616
+Satellite,10,w/o Sort,6,-59.01442351
+Satellite,10,w/o Sort,7,-58.96407471
+Satellite,10,w/o Sort,8,-59.01722070
+Satellite,10,w/o Sort,9,-58.97997708
+Satellite,10,w/o Sort,10,-58.96612671
+Satellite,10,w/o LocalRef,1,-59.04182808
+Satellite,10,w/o LocalRef,2,-59.04112296
+Satellite,10,w/o LocalRef,3,-59.03235790
+Satellite,10,w/o LocalRef,4,-59.05282603
+Satellite,10,w/o LocalRef,5,-59.06144094
+Satellite,10,w/o LocalRef,6,-59.04570538
+Satellite,10,w/o LocalRef,7,-58.94555631
+Satellite,10,w/o LocalRef,8,-58.99941301
+Satellite,10,w/o LocalRef,9,-59.04384985
+Satellite,10,w/o LocalRef,10,-58.96383200
+Satellite,10,E-MSSAO,1,-58.96612671
+Satellite,10,E-MSSAO,2,-59.06050788
+Satellite,10,E-MSSAO,3,-59.06050788
+Satellite,10,E-MSSAO,4,-59.06050788
+Satellite,10,E-MSSAO,5,-58.96612671
+Satellite,10,E-MSSAO,6,-59.02108389
+Satellite,10,E-MSSAO,7,-59.04477232
+Satellite,10,E-MSSAO,8,-59.04369667
+Satellite,10,E-MSSAO,9,-59.06144094
+Satellite,10,E-MSSAO,10,-59.01442351
+Satellite,15,MS-SAO,1,-74.93367880
+Satellite,15,MS-SAO,2,-74.82903156
+Satellite,15,MS-SAO,3,-74.49583707
+Satellite,15,MS-SAO,4,-74.82562897
+Satellite,15,MS-SAO,5,-74.84910032
+Satellite,15,MS-SAO,6,-74.87240029
+Satellite,15,MS-SAO,7,-75.11998263
+Satellite,15,MS-SAO,8,-75.07092607
+Satellite,15,MS-SAO,9,-74.28012202
+Satellite,15,MS-SAO,10,-74.49024334
+Satellite,15,w/o HistInit,1,-75.18435741
+Satellite,15,w/o HistInit,2,-75.44088186
+Satellite,15,w/o HistInit,3,-75.38679792
+Satellite,15,w/o HistInit,4,-75.44906459
+Satellite,15,w/o HistInit,5,-74.93483946
+Satellite,15,w/o HistInit,6,-75.46741472
+Satellite,15,w/o HistInit,7,-74.93095848
+Satellite,15,w/o HistInit,8,-75.11602111
+Satellite,15,w/o HistInit,9,-75.48262010
+Satellite,15,w/o HistInit,10,-75.46117111
+Satellite,15,w/o Valley,1,-75.35076276
+Satellite,15,w/o Valley,2,-75.16262209
+Satellite,15,w/o Valley,3,-75.34242618
+Satellite,15,w/o Valley,4,-75.26746994
+Satellite,15,w/o Valley,5,-75.36310504
+Satellite,15,w/o Valley,6,-75.42154759
+Satellite,15,w/o Valley,7,-75.20463931
+Satellite,15,w/o Valley,8,-75.45756387
+Satellite,15,w/o Valley,9,-75.32466610
+Satellite,15,w/o Valley,10,-74.94912896
+Satellite,15,w/o Sort,1,-75.01764176
+Satellite,15,w/o Sort,2,-75.46088363
+Satellite,15,w/o Sort,3,-75.15592531
+Satellite,15,w/o Sort,4,-75.22682082
+Satellite,15,w/o Sort,5,-75.24373617
+Satellite,15,w/o Sort,6,-75.48262010
+Satellite,15,w/o Sort,7,-75.18619888
+Satellite,15,w/o Sort,8,-74.98395684
+Satellite,15,w/o Sort,9,-75.38359550
+Satellite,15,w/o Sort,10,-75.38679792
+Satellite,15,w/o LocalRef,1,-75.00329399
+Satellite,15,w/o LocalRef,2,-75.36787448
+Satellite,15,w/o LocalRef,3,-75.22834796
+Satellite,15,w/o LocalRef,4,-75.36591811
+Satellite,15,w/o LocalRef,5,-75.22348790
+Satellite,15,w/o LocalRef,6,-75.11036229
+Satellite,15,w/o LocalRef,7,-75.40404999
+Satellite,15,w/o LocalRef,8,-75.16309631
+Satellite,15,w/o LocalRef,9,-74.90393255
+Satellite,15,w/o LocalRef,10,-75.06317009
+Satellite,15,E-MSSAO,1,-75.38679792
+Satellite,15,E-MSSAO,2,-75.16262209
+Satellite,15,E-MSSAO,3,-75.21318029
+Satellite,15,E-MSSAO,4,-75.24373617
+Satellite,15,E-MSSAO,5,-75.40049185
+Satellite,15,E-MSSAO,6,-75.42154759
+Satellite,15,E-MSSAO,7,-75.20463931
+Satellite,15,E-MSSAO,8,-75.46706365
+Satellite,15,E-MSSAO,9,-75.32522178
+Satellite,15,E-MSSAO,10,-72.33765887
+Satellite,20,MS-SAO,1,-84.19615663
+Satellite,20,MS-SAO,2,-87.25444779
+Satellite,20,MS-SAO,3,-84.07541063
+Satellite,20,MS-SAO,4,-84.42325884
+Satellite,20,MS-SAO,5,-84.04306283
+Satellite,20,MS-SAO,6,-86.63040127
+Satellite,20,MS-SAO,7,-84.60032309
+Satellite,20,MS-SAO,8,-87.46913604
+Satellite,20,MS-SAO,9,-86.34607675
+Satellite,20,MS-SAO,10,-85.25161163
+Satellite,20,w/o HistInit,1,-88.44483536
+Satellite,20,w/o HistInit,2,-87.81561289
+Satellite,20,w/o HistInit,3,-88.30573471
+Satellite,20,w/o HistInit,4,-88.25687441
+Satellite,20,w/o HistInit,5,-88.12848517
+Satellite,20,w/o HistInit,6,-88.38390421
+Satellite,20,w/o HistInit,7,-88.00519170
+Satellite,20,w/o HistInit,8,-87.45893956
+Satellite,20,w/o HistInit,9,-88.34065658
+Satellite,20,w/o HistInit,10,-87.78407384
+Satellite,20,w/o Valley,1,-83.30959194
+Satellite,20,w/o Valley,2,-88.13098331
+Satellite,20,w/o Valley,3,-85.47516710
+Satellite,20,w/o Valley,4,-86.05558430
+Satellite,20,w/o Valley,5,-88.42200190
+Satellite,20,w/o Valley,6,-86.45154301
+Satellite,20,w/o Valley,7,-88.32557246
+Satellite,20,w/o Valley,8,-83.32299801
+Satellite,20,w/o Valley,9,-88.04549862
+Satellite,20,w/o Valley,10,-85.73215256
+Satellite,20,w/o Sort,1,-88.35625802
+Satellite,20,w/o Sort,2,-87.91946361
+Satellite,20,w/o Sort,3,-87.79809359
+Satellite,20,w/o Sort,4,-88.45052179
+Satellite,20,w/o Sort,5,-88.12318024
+Satellite,20,w/o Sort,6,-88.41003090
+Satellite,20,w/o Sort,7,-87.94445925
+Satellite,20,w/o Sort,8,-87.20223663
+Satellite,20,w/o Sort,9,-88.07553049
+Satellite,20,w/o Sort,10,-88.13266083
+Satellite,20,w/o LocalRef,1,-87.74887669
+Satellite,20,w/o LocalRef,2,-86.59688069
+Satellite,20,w/o LocalRef,3,-88.12824289
+Satellite,20,w/o LocalRef,4,-87.89698551
+Satellite,20,w/o LocalRef,5,-86.13638472
+Satellite,20,w/o LocalRef,6,-87.53424861
+Satellite,20,w/o LocalRef,7,-88.20048071
+Satellite,20,w/o LocalRef,8,-85.74763450
+Satellite,20,w/o LocalRef,9,-88.11798900
+Satellite,20,w/o LocalRef,10,-86.14773008
+Satellite,20,E-MSSAO,1,-88.43007390
+Satellite,20,E-MSSAO,2,-88.15397385
+Satellite,20,E-MSSAO,3,-87.97253230
+Satellite,20,E-MSSAO,4,-86.17012607
+Satellite,20,E-MSSAO,5,-88.42200190
+Satellite,20,E-MSSAO,6,-88.08433990
+Satellite,20,E-MSSAO,7,-88.31531869
+Satellite,20,E-MSSAO,8,-88.41197300
+Satellite,20,E-MSSAO,9,-88.04549862
+Satellite,20,E-MSSAO,10,-88.36315240
+Satellite,25,MS-SAO,1,-95.36912321
+Satellite,25,MS-SAO,2,-95.26637392
+Satellite,25,MS-SAO,3,-95.27317859
+Satellite,25,MS-SAO,4,-92.01991038
+Satellite,25,MS-SAO,5,-91.48269415
+Satellite,25,MS-SAO,6,-98.22402792
+Satellite,25,MS-SAO,7,-93.76488238
+Satellite,25,MS-SAO,8,-93.58139238
+Satellite,25,MS-SAO,9,-95.01805701
+Satellite,25,MS-SAO,10,-96.03685151
+Satellite,25,w/o HistInit,1,-98.42713526
+Satellite,25,w/o HistInit,2,-96.92945684
+Satellite,25,w/o HistInit,3,-98.05011265
+Satellite,25,w/o HistInit,4,-98.43213074
+Satellite,25,w/o HistInit,5,-97.98632865
+Satellite,25,w/o HistInit,6,-98.81842138
+Satellite,25,w/o HistInit,7,-98.22001969
+Satellite,25,w/o HistInit,8,-97.25544566
+Satellite,25,w/o HistInit,9,-98.31216302
+Satellite,25,w/o HistInit,10,-98.24217172
+Satellite,25,w/o Valley,1,-96.01772268
+Satellite,25,w/o Valley,2,-94.69027353
+Satellite,25,w/o Valley,3,-96.42476797
+Satellite,25,w/o Valley,4,-96.45606919
+Satellite,25,w/o Valley,5,-97.57016245
+Satellite,25,w/o Valley,6,-98.40320841
+Satellite,25,w/o Valley,7,-98.35051505
+Satellite,25,w/o Valley,8,-92.63443544
+Satellite,25,w/o Valley,9,-97.49378044
+Satellite,25,w/o Valley,10,-96.99751505
+Satellite,25,w/o Sort,1,-96.18818812
+Satellite,25,w/o Sort,2,-96.87763911
+Satellite,25,w/o Sort,3,-97.62598653
+Satellite,25,w/o Sort,4,-96.91755879
+Satellite,25,w/o Sort,5,-97.34483379
+Satellite,25,w/o Sort,6,-96.70085464
+Satellite,25,w/o Sort,7,-96.92911237
+Satellite,25,w/o Sort,8,-96.67251288
+Satellite,25,w/o Sort,9,-97.35133027
+Satellite,25,w/o Sort,10,-98.38062878
+Satellite,25,w/o LocalRef,1,-96.19575250
+Satellite,25,w/o LocalRef,2,-97.32863455
+Satellite,25,w/o LocalRef,3,-97.11078859
+Satellite,25,w/o LocalRef,4,-97.61278006
+Satellite,25,w/o LocalRef,5,-97.10754621
+Satellite,25,w/o LocalRef,6,-95.95978993
+Satellite,25,w/o LocalRef,7,-97.47230354
+Satellite,25,w/o LocalRef,8,-96.83630431
+Satellite,25,w/o LocalRef,9,-96.59102510
+Satellite,25,w/o LocalRef,10,-93.92861661
+Satellite,25,E-MSSAO,1,-98.08637467
+Satellite,25,E-MSSAO,2,-94.55941849
+Satellite,25,E-MSSAO,3,-98.60585080
+Satellite,25,E-MSSAO,4,-96.45606919
+Satellite,25,E-MSSAO,5,-98.10405863
+Satellite,25,E-MSSAO,6,-98.40320841
+Satellite,25,E-MSSAO,7,-98.23855196
+Satellite,25,E-MSSAO,8,-98.47333818
+Satellite,25,E-MSSAO,9,-97.49378044
+Satellite,25,E-MSSAO,10,-98.02689491

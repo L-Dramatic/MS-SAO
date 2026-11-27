@@ -1,0 +1,251 @@
+Image,K,vs,p_value,result
+Airplane,5,MS-SAO,1.000000,=
+Airplane,5,w/o HistInit,0.705457,=
+Airplane,5,w/o Valley,0.705457,=
+Airplane,5,w/o Sort,1.000000,=
+Airplane,5,w/o LocalRef,0.762369,=
+Airplane,10,MS-SAO,0.003197,+
+Airplane,10,w/o HistInit,0.879829,=
+Airplane,10,w/o Valley,0.496292,=
+Airplane,10,w/o Sort,0.069642,=
+Airplane,10,w/o LocalRef,0.198765,=
+Airplane,15,MS-SAO,0.000157,+
+Airplane,15,w/o HistInit,0.939743,=
+Airplane,15,w/o Valley,0.909722,=
+Airplane,15,w/o Sort,0.002827,+
+Airplane,15,w/o LocalRef,0.058782,=
+Airplane,20,MS-SAO,0.000285,+
+Airplane,20,w/o HistInit,0.705457,=
+Airplane,20,w/o Valley,0.364346,=
+Airplane,20,w/o Sort,0.226476,=
+Airplane,20,w/o LocalRef,0.005159,+
+Airplane,25,MS-SAO,0.000157,+
+Airplane,25,w/o HistInit,0.198765,=
+Airplane,25,w/o Valley,0.001152,+
+Airplane,25,w/o Sort,0.012611,+
+Airplane,25,w/o LocalRef,0.001499,+
+Astronaut,5,MS-SAO,0.472676,=
+Astronaut,5,w/o HistInit,0.762369,=
+Astronaut,5,w/o Valley,1.000000,=
+Astronaut,5,w/o Sort,0.384673,=
+Astronaut,5,w/o LocalRef,0.364346,=
+Astronaut,10,MS-SAO,0.289918,=
+Astronaut,10,w/o HistInit,0.545350,=
+Astronaut,10,w/o Valley,0.939743,=
+Astronaut,10,w/o Sort,0.545350,=
+Astronaut,10,w/o LocalRef,1.000000,=
+Astronaut,15,MS-SAO,0.001499,+
+Astronaut,15,w/o HistInit,0.939743,=
+Astronaut,15,w/o Valley,0.939743,=
+Astronaut,15,w/o Sort,0.130570,=
+Astronaut,15,w/o LocalRef,0.650147,=
+Astronaut,20,MS-SAO,0.000381,+
+Astronaut,20,w/o HistInit,0.130570,=
+Astronaut,20,w/o Valley,0.909722,=
+Astronaut,20,w/o Sort,0.140465,=
+Astronaut,20,w/o LocalRef,0.034294,+
+Astronaut,25,MS-SAO,0.000157,+
+Astronaut,25,w/o HistInit,0.449692,=
+Astronaut,25,w/o Valley,0.650147,=
+Astronaut,25,w/o Sort,0.088973,=
+Astronaut,25,w/o LocalRef,0.000285,+
+Baboon,5,MS-SAO,0.241322,=
+Baboon,5,w/o HistInit,0.969850,=
+Baboon,5,w/o Valley,0.705457,=
+Baboon,5,w/o Sort,0.427355,=
+Baboon,5,w/o LocalRef,0.241322,=
+Baboon,10,MS-SAO,0.000670,+
+Baboon,10,w/o HistInit,0.850107,=
+Baboon,10,w/o Valley,0.705457,=
+Baboon,10,w/o Sort,0.009108,+
+Baboon,10,w/o LocalRef,0.130570,=
+Baboon,15,MS-SAO,0.015564,+
+Baboon,15,w/o HistInit,0.496292,=
+Baboon,15,w/o Valley,0.140465,=
+Baboon,15,w/o Sort,0.212294,=
+Baboon,15,w/o LocalRef,0.096304,=
+Baboon,20,MS-SAO,0.000157,+
+Baboon,20,w/o HistInit,0.112411,=
+Baboon,20,w/o Valley,0.121225,=
+Baboon,20,w/o Sort,0.006502,+
+Baboon,20,w/o LocalRef,0.000670,+
+Baboon,25,MS-SAO,0.023342,+
+Baboon,25,w/o HistInit,0.879829,=
+Baboon,25,w/o Valley,0.000769,+
+Baboon,25,w/o Sort,0.096304,=
+Baboon,25,w/o LocalRef,0.003197,+
+Brick,5,MS-SAO,0.449692,=
+Brick,5,w/o HistInit,1.000000,=
+Brick,5,w/o Valley,1.000000,=
+Brick,5,w/o Sort,1.000000,=
+Brick,5,w/o LocalRef,1.000000,=
+Brick,10,MS-SAO,0.705457,=
+Brick,10,w/o HistInit,0.496292,=
+Brick,10,w/o Valley,0.879829,=
+Brick,10,w/o Sort,0.570750,=
+Brick,10,w/o LocalRef,0.449692,=
+Brick,15,MS-SAO,0.001499,+
+Brick,15,w/o HistInit,0.405679,=
+Brick,15,w/o Valley,0.053903,=
+Brick,15,w/o Sort,0.496292,=
+Brick,15,w/o LocalRef,0.820596,=
+Brick,20,MS-SAO,0.010165,+
+Brick,20,w/o HistInit,0.570750,=
+Brick,20,w/o Valley,0.025748,+
+Brick,20,w/o Sort,0.762369,=
+Brick,20,w/o LocalRef,0.150927,=
+Brick,25,MS-SAO,0.023342,+
+Brick,25,w/o HistInit,0.596701,=
+Brick,25,w/o Valley,0.256839,=
+Brick,25,w/o Sort,0.820596,=
+Brick,25,w/o LocalRef,0.173617,=
+Cameraman,5,MS-SAO,0.256839,=
+Cameraman,5,w/o HistInit,0.705457,=
+Cameraman,5,w/o Valley,0.449692,=
+Cameraman,5,w/o Sort,0.449692,=
+Cameraman,5,w/o LocalRef,0.449692,=
+Cameraman,10,MS-SAO,0.226476,=
+Cameraman,10,w/o HistInit,0.307489,=
+Cameraman,10,w/o Valley,0.289918,=
+Cameraman,10,w/o Sort,0.088973,=
+Cameraman,10,w/o LocalRef,0.082099,=
+Cameraman,15,MS-SAO,0.001499,+
+Cameraman,15,w/o HistInit,0.364346,=
+Cameraman,15,w/o Valley,0.049366,+
+Cameraman,15,w/o Sort,0.850107,=
+Cameraman,15,w/o LocalRef,0.082099,=
+Cameraman,20,MS-SAO,0.000381,+
+Cameraman,20,w/o HistInit,0.939743,=
+Cameraman,20,w/o Valley,0.064022,=
+Cameraman,20,w/o Sort,0.140465,=
+Cameraman,20,w/o LocalRef,0.130570,=
+Cameraman,25,MS-SAO,0.000157,+
+Cameraman,25,w/o HistInit,0.820596,=
+Cameraman,25,w/o Valley,0.034294,+
+Cameraman,25,w/o Sort,0.241322,=
+Cameraman,25,w/o LocalRef,0.449692,=
+Chelsea,5,MS-SAO,0.705457,=
+Chelsea,5,w/o HistInit,0.289918,=
+Chelsea,5,w/o Valley,0.762369,=
+Chelsea,5,w/o Sort,0.364346,=
+Chelsea,5,w/o LocalRef,0.879829,=
+Chelsea,10,MS-SAO,0.001940,+
+Chelsea,10,w/o HistInit,0.307489,=
+Chelsea,10,w/o Valley,0.879829,=
+Chelsea,10,w/o Sort,0.017257,+
+Chelsea,10,w/o LocalRef,0.005795,+
+Chelsea,15,MS-SAO,0.001152,+
+Chelsea,15,w/o HistInit,0.344704,=
+Chelsea,15,w/o Valley,0.173617,=
+Chelsea,15,w/o Sort,0.212294,=
+Chelsea,15,w/o LocalRef,0.001152,+
+Chelsea,20,MS-SAO,0.002497,+
+Chelsea,20,w/o HistInit,0.256839,=
+Chelsea,20,w/o Valley,0.001940,+
+Chelsea,20,w/o Sort,0.130570,=
+Chelsea,20,w/o LocalRef,0.001499,+
+Chelsea,25,MS-SAO,0.002497,+
+Chelsea,25,w/o HistInit,0.198765,=
+Chelsea,25,w/o Valley,0.002202,+
+Chelsea,25,w/o Sort,0.023342,+
+Chelsea,25,w/o LocalRef,0.001940,+
+Coffee,5,MS-SAO,0.112411,=
+Coffee,5,w/o HistInit,0.623176,=
+Coffee,5,w/o Valley,0.791337,=
+Coffee,5,w/o Sort,0.212294,=
+Coffee,5,w/o LocalRef,0.173617,=
+Coffee,10,MS-SAO,0.364346,=
+Coffee,10,w/o HistInit,0.850107,=
+Coffee,10,w/o Valley,0.762369,=
+Coffee,10,w/o Sort,0.623176,=
+Coffee,10,w/o LocalRef,0.623176,=
+Coffee,15,MS-SAO,0.049366,+
+Coffee,15,w/o HistInit,0.049366,-
+Coffee,15,w/o Valley,0.909722,=
+Coffee,15,w/o Sort,0.496292,=
+Coffee,15,w/o LocalRef,0.028366,-
+Coffee,20,MS-SAO,0.000670,+
+Coffee,20,w/o HistInit,1.000000,=
+Coffee,20,w/o Valley,0.427355,=
+Coffee,20,w/o Sort,0.256839,=
+Coffee,20,w/o LocalRef,0.650147,=
+Coffee,25,MS-SAO,0.000157,+
+Coffee,25,w/o HistInit,0.130570,=
+Coffee,25,w/o Valley,0.879829,=
+Coffee,25,w/o Sort,0.273036,=
+Coffee,25,w/o LocalRef,1.000000,=
+Coins,5,MS-SAO,0.212294,=
+Coins,5,w/o HistInit,0.427355,=
+Coins,5,w/o Valley,0.705457,=
+Coins,5,w/o Sort,0.069642,=
+Coins,5,w/o LocalRef,0.364346,=
+Coins,10,MS-SAO,0.045155,+
+Coins,10,w/o HistInit,0.520523,=
+Coins,10,w/o Valley,0.909722,=
+Coins,10,w/o Sort,0.034294,+
+Coins,10,w/o LocalRef,0.427355,=
+Coins,15,MS-SAO,0.000157,+
+Coins,15,w/o HistInit,0.028366,+
+Coins,15,w/o Valley,0.850107,=
+Coins,15,w/o Sort,0.069642,=
+Coins,15,w/o LocalRef,0.173617,=
+Coins,20,MS-SAO,0.000157,+
+Coins,20,w/o HistInit,0.596701,=
+Coins,20,w/o Valley,0.256839,=
+Coins,20,w/o Sort,0.427355,=
+Coins,20,w/o LocalRef,0.003197,+
+Coins,25,MS-SAO,0.000157,+
+Coins,25,w/o HistInit,0.130570,=
+Coins,25,w/o Valley,0.472676,=
+Coins,25,w/o Sort,0.023342,+
+Coins,25,w/o LocalRef,0.000507,+
+HubbleDF,5,MS-SAO,0.325751,=
+HubbleDF,5,w/o HistInit,0.256839,=
+HubbleDF,5,w/o Valley,0.791337,=
+HubbleDF,5,w/o Sort,0.791337,=
+HubbleDF,5,w/o LocalRef,1.000000,=
+HubbleDF,10,MS-SAO,0.012611,+
+HubbleDF,10,w/o HistInit,0.069642,=
+HubbleDF,10,w/o Valley,0.791337,=
+HubbleDF,10,w/o Sort,0.596701,=
+HubbleDF,10,w/o LocalRef,0.041250,-
+HubbleDF,15,MS-SAO,0.001499,+
+HubbleDF,15,w/o HistInit,0.307489,=
+HubbleDF,15,w/o Valley,0.939743,=
+HubbleDF,15,w/o Sort,0.069642,=
+HubbleDF,15,w/o LocalRef,0.820596,=
+HubbleDF,20,MS-SAO,0.000212,+
+HubbleDF,20,w/o HistInit,0.545350,=
+HubbleDF,20,w/o Valley,0.520523,=
+HubbleDF,20,w/o Sort,0.150927,=
+HubbleDF,20,w/o LocalRef,0.939743,=
+HubbleDF,25,MS-SAO,0.000157,+
+HubbleDF,25,w/o HistInit,0.762369,=
+HubbleDF,25,w/o Valley,0.623176,=
+HubbleDF,25,w/o Sort,0.001152,+
+HubbleDF,25,w/o LocalRef,0.003197,+
+Moon,5,MS-SAO,0.064022,=
+Moon,5,w/o HistInit,0.909722,=
+Moon,5,w/o Valley,0.820596,=
+Moon,5,w/o Sort,0.496292,=
+Moon,5,w/o LocalRef,0.623176,=
+Moon,10,MS-SAO,0.545350,=
+Moon,10,w/o HistInit,0.879829,=
+Moon,10,w/o Valley,0.677585,=
+Moon,10,w/o Sort,0.185877,=
+Moon,10,w/o LocalRef,0.289918,=
+Moon,15,MS-SAO,0.001940,+
+Moon,15,w/o HistInit,0.405679,=
+Moon,15,w/o Valley,0.289918,=
+Moon,15,w/o Sort,0.472676,=
+Moon,15,w/o LocalRef,0.496292,=
+Moon,20,MS-SAO,0.000670,+
+Moon,20,w/o HistInit,0.173617,=
+Moon,20,w/o Valley,0.820596,=
+Moon,20,w/o Sort,0.520523,=
+Moon,20,w/o LocalRef,0.762369,=
+Moon,25,MS-SAO,0.000507,+
+Moon,25,w/o HistInit,1.000000,=
+Moon,25,w/o Valley,0.879829,=
+Moon,25,w/o Sort,0.198765,=
+Moon,25,w/o LocalRef,0.820596,=
