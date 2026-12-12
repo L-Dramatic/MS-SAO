@@ -1,0 +1,70 @@
+{
+  "protocol": "0ce99bd4de80e5325905d02b24f6946fa6e943e970f17d3d71eea8ddcc4bec9c",
+  "generator": "650c6e6df193d3da77d0d9740a171f283d773cf65db032d15406b5c8506dafe7",
+  "archive": {
+    "plan_b/experiment.py": "43198f26bb183a4c2bfdbd47f369759290f71b889d29b62408f312c1f0cde9b8",
+    "plan_b/fitness.py": "18d266fabe280a7a3bd0c347b7e701fdb34535a99ce308900b746c61f2ba5966",
+    "plan_b/enhanced_optimizer.py": "988149c3023bd52c1d72d408edf830e22adbf55d179354c2f6d9bddad6f4e4fa"
+  },
+  "pixels": {
+    "Cameraman": "5cb24482a53416f99052258be2b1ee38cd31c559a70c8a8b321cba231b332e21",
+    "Astronaut": "0a7c34968efccce283210ab2113c6210286bbc0ac3aeed95f7b93e332b985da4",
+    "Coffee": "0cad217242995ea141f208565ab83bf8062c2ae8c8bd95499db8e64bffdbe5a7",
+    "Chelsea": "e372d88eb658025ed1bb9b766df1b75ced98789b2b909f13750a5a84da95a723",
+    "Coins": "e080cc03805f1fa70516c3cb84883d4633bda2a1b51841da7c22f3d14c072451",
+    "Moon": "a20362266d5b01021f6f0f54bd603c3137f921b741770420deeb5ea0141716c0",
+    "HubbleDF": "3f4dde1e00a06c6b0031ba79eecc88028d9687cc7f1f9c1b7da8b311708208bc",
+    "Brick": "664a145c5253f0d66db1a12776785f0ea35a44cc7447ffc933f6d6118dc58643",
+    "Airplane": "d24d53acae72b4e0566183db23743c85dd34fc47ab2c8d6d477d83950da6109c",
+    "Baboon": "758ff6eadc9b0938e0f4612700c370683784f12b413d3202c3a3f944fa02587d",
+    "BrainMRI": "37a5932fd0e2a3afd025038112f17f65f10907cc69c49ce6d49aa7e94cf4503f",
+    "Retina": "98143f1c0bebbb88e7cad07c1c0fbfdd17fd2bd417e162089fe3be49ff7bac6b",
+    "Satellite": "57e13160a6def4adb076c9e12e9c8730fdf8365c23bae535b176d7cacb6607d5"
+  },
+  "python": "3.14.0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-image": "0.26.0",
+    "pandas": "2.3.3",
+    "Pillow": "12.0.0"
+  },
+  "groups": [
+    "guided",
+    "uniform"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "K": [
+    5,
+    10,
+    15,
+    20,
+    25
+  ],
+  "images": [
+    "Airplane",
+    "Astronaut",
+    "Baboon",
+    "BrainMRI",
+    "Brick",
+    "Cameraman",
+    "Chelsea",
+    "Coffee",
+    "Coins",
+    "HubbleDF",
+    "Moon",
+    "Retina",
+    "Satellite"
+  ]
+}
