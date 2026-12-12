@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" width="1800" height="1000">
+<title>研究一与研究二的实验设计及观测时点</title><desc>两项研究各自生成起点。左侧在初筛后停止，右侧沿用原始初始化运行三百轮，比较是否纳入谷点跳跃。</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526d7b"/></marker>
+</defs>
+<rect width="1800" height="1000" fill="#fff"/>
+<rect x="8" y="8" width="737" height="982" rx="16" fill="#f7fafb" stroke="#cedbe0" stroke-width="2"/>
+<rect x="8" y="8" width="737" height="94" rx="14" fill="#08645f" stroke="#08645f" stroke-width="1"/>
+<text x="38" y="68" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="39" fill="white" font-weight="700" text-anchor="start">研究一　初始种群质量</text>
+<text x="717" y="65" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="white" font-weight="400" text-anchor="end">新增受控对照</text>
+<rect x="772" y="8" width="1020" height="982" rx="16" fill="#f7fafb" stroke="#cedbe0" stroke-width="2"/>
+<rect x="772" y="8" width="1020" height="94" rx="14" fill="#163c56" stroke="#163c56" stroke-width="1"/>
+<text x="802" y="68" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="39" fill="white" font-weight="700" text-anchor="start">研究二　终值与运行波动</text>
+<text x="1764" y="65" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="white" font-weight="400" text-anchor="end">前期消融重分析</text>
+<rect x="40" y="139" width="673" height="122" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="376" y="185" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#162f41" font-weight="700" text-anchor="middle">两组共用同一批 60 个候选</text>
+<text x="376" y="229" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">30 个 Tent 向量及其 30 个准反向向量</text>
+<path d="M376 261 V291 H200 V327" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M376 291 H553 V327" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40" y="332" width="320" height="133" rx="12" fill="#e6f4ef" stroke="#65a497" stroke-width="2.4"/>
+<rect x="393" y="332" width="320" height="133" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="200" y="383" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#08645f" font-weight="700" text-anchor="middle">引导组</text>
+<text x="200" y="427" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">加入 30 个引导候选</text>
+<text x="553" y="383" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#162f41" font-weight="700" text-anchor="middle">均匀组</text>
+<text x="553" y="427" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">加入 30 个均匀候选</text>
+<path d="M200 465 V500 H376 V532" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M553 465 V500 H376 V532" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40" y="537" width="673" height="126" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="376" y="585" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#162f41" font-weight="700" text-anchor="middle">两组分别从 90 个候选中选取 30 个</text>
+<text x="376" y="629" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">负熵越低越优，同分时共用随机优先号</text>
+<path d="M376 663 V708" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40" y="714" width="673" height="131" rx="12" fill="#e6f4ef" stroke="#65a497" stroke-width="2.4"/>
+<text x="376" y="765" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#08645f" font-weight="700" text-anchor="middle">在首次迭代前测量并停止</text>
+<text x="376" y="809" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">比较中位负熵、最低负熵和个体间距离</text>
+<text x="376" y="909" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="30" fill="#08645f" font-weight="700" text-anchor="middle">引导位置取自谷点与相邻峰中点</text>
+<text x="376" y="956" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="28" fill="#526d7b" font-weight="400" text-anchor="middle">两项研究均在无检出时使用等距后备位置</text>
+<rect x="809" y="133" width="893" height="84" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="1255" y="186" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#162f41" font-weight="700" text-anchor="middle">均沿用原引导初始化，90 选 30 后重新评分</text>
+<path d="M1255 217 V253" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="809" y="258" width="893" height="87" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="1255" y="313" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="700" text-anchor="middle">排序并划分探索与开发个体，按停滞计数确定逃逸概率</text>
+<path d="M994 345 V392" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M1438 345 V392" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="809" y="397" width="369" height="133" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="993" y="447" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#162f41" font-weight="700" text-anchor="middle">未进入逃逸分支</text>
+<text x="993" y="490" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="30" fill="#162f41" font-weight="400" text-anchor="middle">常规探索或开发</text>
+<rect x="1200" y="397" width="502" height="133" rx="12" fill="#fff1e8" stroke="#c77d55" stroke-width="2.4"/>
+<text x="1451" y="446" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#9a3e17" font-weight="700" text-anchor="middle">逃逸时是否纳入谷点跳跃</text>
+<text x="1451" y="490" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="28" fill="#162f41" font-weight="400" text-anchor="middle">两组均可选 Lévy 飞行和差分变异</text>
+<path d="M994 530 V569" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M1451 530 V569" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="809" y="574" width="893" height="84" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="1255" y="627" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="30" fill="#162f41" font-weight="700" text-anchor="middle">限幅与排序后评分，择优替换并记录逃逸收益</text>
+<path d="M1255 658 V696" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="809" y="701" width="893" height="87" rx="12" fill="white" stroke="#a9bec8" stroke-width="2.4"/>
+<text x="1255" y="755" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="30" fill="#162f41" font-weight="700" text-anchor="middle">更新全局最优解，逐坐标细化，再更新停滞计数</text>
+<path d="M1702 744 H1750 V300 H1707" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<g transform="translate(1760 526) rotate(-90)">
+<rect x="-91" y="-30" width="182" height="40" rx="1" fill="#f7fafb" stroke="#f7fafb" stroke-width="0"/>
+<text x="0" y="0" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="26" fill="#526d7b" font-weight="700" text-anchor="middle">未满 300 轮</text>
+</g>
+<path d="M1255 788 V829" fill="none" stroke="#526d7b" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="809" y="834" width="893" height="124" rx="12" fill="#e8f1f8" stroke="#7395ad" stroke-width="2.4"/>
+<text x="1255" y="881" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="32" fill="#163c56" font-weight="700" text-anchor="middle">运行 300 轮后比较两组终值</text>
+<text x="1255" y="925" font-family="Noto Sans CJK SC,Microsoft YaHei,Source Han Sans SC,sans-serif" font-size="29" fill="#162f41" font-weight="400" text-anchor="middle">统计平均改善量、严格获益次数及各组终值四分位距</text>
+</svg>

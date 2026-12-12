@@ -34,7 +34,12 @@ if font.exists():
     font_manager.fontManager.addfont(str(font))
     family = font_manager.FontProperties(fname=font).get_name()
 else:
-    family = ["Noto Sans CJK SC", "Source Han Sans SC", "sans-serif"]
+    candidates = ["Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC",
+                  "Microsoft YaHei", "SimHei", "Noto Sans CJK JP"]
+    available = {face.name for face in font_manager.fontManager.ttflist}
+    family = next((name for name in candidates if name in available), None)
+    if family is None:
+        raise RuntimeError("没有找到可用的中文字体，请安装思源黑体或配置适用的中文字体。")
 plt.rcParams.update({"font.family": family, "font.size": 10, "axes.unicode_minus": False,
                      "axes.spines.top": False, "axes.spines.right": False, "savefig.dpi": 185})
 
@@ -48,7 +53,8 @@ def csv(frame, name):
     frame.to_csv(OUT / name, index=False, encoding="utf-8-sig", float_format="%.12g")
 
 
-def read_pairs(images, rescore):
+def read_pairs(images, rescore, strict=False):
+    n_diff, err_max = 0, 0.0
     rows, pools = [], {}
     lock = json.loads((DATA / "protocol.json").read_text(encoding="utf8"))
     joints = {}
@@ -74,8 +80,20 @@ def read_pairs(images, rescore):
                     for arm, label in enumerate(d["arms"]):
                         vals = scores[i, arm]
                         if rescore:
-                            predicted = [kapur_entropy_2d(v, joints[name]) for v in vectors[i, arm]]
-                            np.testing.assert_array_equal(predicted, vals)
+                            predicted = np.asarray([kapur_entropy_2d(v, joints[name]) for v in vectors[i, arm]])
+                            if not (np.isfinite(predicted).all() and np.isfinite(vals).all()):
+                                raise ValueError(f"非有限得分 {name}, K={k}, seed={seed}, {label}")
+                            err = np.abs(predicted - vals)
+                            n_diff += int(np.count_nonzero(err))
+                            err_max = max(err_max, float(err.max()))
+                            np.testing.assert_allclose(predicted, vals, rtol=0,
+                                                       atol=0 if strict else 1e-12, equal_nan=False,
+                                                       err_msg=f"{name} K={k} seed={seed} {label}")
+                            # 同分时共用原优先号，严格比较前 30 个槽位的完整顺序。
+                            pri = d["priorities"][i]
+                            np.testing.assert_array_equal(np.lexsort((pri, predicted))[:30],
+                                                          np.lexsort((pri, vals))[:30])
+                            vals = predicted
                         sel = np.lexsort((d["priorities"][i], vals))[:30]
                         np.testing.assert_array_equal(np.sort(sel), np.flatnonzero(flags[i, arm]))
                         coords = np.rint(vectors[i, arm, sel]).astype(int)
@@ -88,6 +106,13 @@ def read_pairs(images, rescore):
                     rows.append(row)
     pairs = pd.DataFrame(rows).sort_values(["image", "k", "seed"])
     assert len(pairs) == 650 and not pairs.duplicated(["image", "k", "seed"]).any()
+    if rescore:
+        print(f"重评分逐位差异 {n_diff} 条，最大绝对差 {err_max:.4g}，严格模式 {strict}")
+        archived = pd.read_csv(DATA / "逐次配对.csv").set_index(["image", "k", "seed"]).sort_index()
+        current = pairs.set_index(["image", "k", "seed"]).sort_index()
+        pd.testing.assert_index_equal(current.index, archived.index)
+        for key in ["delta_median", "delta_best", "delta_spread"]:
+            np.testing.assert_array_equal(np.sign(current[key]), np.sign(archived[key]))
     return pairs, pools
 
 
@@ -96,7 +121,7 @@ def analyze(pairs):
     ref = pd.read_csv(DATA / "逐图结果.csv").set_index(["image", "k"]).sort_index()
     pd.testing.assert_index_equal(ref.index, scene.index)
     np.testing.assert_allclose(scene, ref[scene.columns], atol=1e-9, rtol=0)
-    for key in ["delta_median", "delta_best"]:
+    for key in ["delta_median", "delta_best", "delta_spread"]:
         np.testing.assert_array_equal(np.sign(scene[key]), np.sign(ref[key]))
     scene = scene.reset_index()
     ks = scene.groupby("k").mean(numeric_only=True)
@@ -214,14 +239,17 @@ if __name__ == "__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--rescore",action="store_true")
     parser.add_argument("--out", type=Path, required=True, help="新建或空的复算目录")
+    parser.add_argument("--strict", action="store_true", help="重评分要求数值完全相等，自动启用 --rescore")
     args=parser.parse_args()
+    if args.strict:
+        args.rescore = True
     OUT=args.out.resolve()
     OUT.mkdir(parents=True,exist_ok=True)
     if any(OUT.iterdir()): parser.error("请指定空目录")
     FIG=OUT/"图"
     FIG.mkdir()
     images=_load_test_images()
-    pairs,pools=read_pairs(images,args.rescore)
+    pairs,pools=read_pairs(images,args.rescore,args.strict)
     scene=analyze(pairs)
     method_figures(images,pools)
     result_figures(scene,pairs)

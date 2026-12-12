@@ -47,30 +47,10 @@ for a,b in zip(bounds,bounds[1:]):
     ax.add_patch(patches.Rectangle((a,a),b-a,b-a,fc='none',ec=rust,lw=1))
 ax.set(xlabel='像素灰度',ylabel='邻域均值',title='（c）联合频率与评分对角块')
 fig.savefig(OUT/'01_阈值分割.png',bbox_inches='tight');plt.close(fig)
-fig,ax=plt.subplots(figsize=(8.5,6.0),layout='constrained')
-ax.set(xlim=(0,10),ylim=(0,10));ax.axis('off')
-def box(x,y,w,h,s,fill='#f0f4f5'):
-    ax.add_patch(patches.FancyBboxPatch((x,y),w,h,boxstyle='round,pad=.04',fc=fill,ec=blue))
-    ax.text(x+w/2,y+h/2,s,ha='center',va='center',fontsize=9)
-def arr(a,b):
-    ax.annotate('',b,a,arrowprops=dict(arrowstyle='->',color=blue,lw=1.1))
-box(.2,8.55,3.6,1,'一维直方图 → 位置集合\n谷点、峰间中点或等距后备')
-box(5.5,8.55,3.9,1,'生成混合候选 → 负熵筛选\n保存初始种群与全局最好值')
-arr((3.85,9.05),(5.45,9.05))
-box(5.5,6.98,3.9,.87,'研究一观测点：初筛结束\n记录质量及阈值分散度','#f7ede7')
-arr((7.45,8.52),(7.45,7.89))
-box(.2,5.25,3.6,1,'按进度划分探索与开发个体\n探索：依停滞计数求逃逸概率')
-box(5.5,5.25,3.9,1,'进入逃逸时自适应选择算子\nLévy、差分、谷点跳跃（研究二开关）','#f7ede7')
-arr((5.48,7.24),(3.2,6.28));arr((3.86,5.76),(5.44,5.76))
-box(.2,3.3,3.6,.94,'常规探索或开发更新\n形成试探向量')
-box(5.5,3.3,3.9,.94,'限幅及状态排序 → 评分\n严格改善才替换；记录逃逸收益')
-arr((2,5.21),(2,4.28));arr((3.85,3.76),(5.45,3.76));arr((7.45,5.22),(7.45,4.28))
-box(5.5,1.63,3.9,.94,'更新全局最好 → 逐坐标细化\n更新停滞计数及收敛记录')
-arr((7.45,3.27),(7.45,2.61))
-box(.2,1.63,3.6,.94,'迭代未结束：回到种群更新\n达到轮数：输出阈值与终值')
-arr((5.44,2.09),(3.86,2.09))
-ax.plot([.25,.02,.02,.18],[2.06,2.06,5.65,5.65],lw=1,color=blue)
-fig.savefig(OUT/'02_总体流程.png',bbox_inches='tight');plt.close(fig)
+# 图2使用审定的双栏图；可编辑矢量源和导出说明见图/图2源文件。
+# 重建数据图时保留审定图，防止被旧的单线流程覆盖。
+if not (OUT/'02_总体流程.png').is_file():
+    raise FileNotFoundError("请按 README 从图2矢量源导出审定的 PNG")
 a=pd.read_csv(ROOT/'experiments/results/ablation_per_run_13img.csv')
 fig,axes=plt.subplots(1,3,figsize=(8.5,3.2),layout='constrained')
 for ax,name in zip(axes,['Chelsea','BrainMRI','Astronaut']):
