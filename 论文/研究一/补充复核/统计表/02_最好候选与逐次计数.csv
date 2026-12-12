@@ -1,0 +1,6 @@
+﻿k,pairs,median_wins,median_ties,median_losses,best_wins,best_ties,best_losses,same_shared,guided_beats_shared,uniform_beats_shared,joint_count
+5,130,76,2,52,22,90,18,90,25,27,9
+10,130,76,7,47,24,77,29,77,32,35,12
+15,130,87,5,38,41,60,29,60,51,43,13
+20,130,91,1,38,47,55,28,55,64,47,16
+25,130,94,3,33,60,50,20,50,73,46,9

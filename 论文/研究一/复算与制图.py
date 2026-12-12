@@ -20,8 +20,8 @@ from scipy.spatial.distance import pdist
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "数据"
-FIG = HERE / "图"
-FIG.mkdir(exist_ok=True)
+OUT = None
+FIG = None
 sys.path.insert(0, str(HERE.parents[1]))
 from plan_b.experiment import _load_test_images
 from plan_b.fitness import compute_histogram, compute_2d_histogram, kapur_entropy_2d
@@ -45,7 +45,7 @@ def save(fig, name):
 
 
 def csv(frame, name):
-    frame.to_csv(DATA / name, index=False, encoding="utf-8-sig", float_format="%.12g")
+    frame.to_csv(OUT / name, index=False, encoding="utf-8-sig", float_format="%.12g")
 
 
 def read_pairs(images, rescore):
@@ -161,14 +161,14 @@ def method_figures(images, pools):
         ax.text(x+w/2,y+h/2,label,ha="center",va="center",fontsize=9)
     def arrow(p,q):
         ax.annotate("",q,p,arrowprops=dict(arrowstyle="->",color=BLUE))
-    box(.05,1,1.95,.95,"同图、同 K、同种子\nTent 30 + 准反向 30")
+    box(.05,1,1.95,.95,"同批 60 个浮点向量\n复制给两组")
     for y,label in [(1.93,"加入引导向量 30 个"),(.32,"加入均匀向量 30 个")]:
         arrow((2.05,1.46),(2.77,y+.3))
         box(2.8,y,1.75,.62,label)
         arrow((4.59,y+.31),(5.18,y+.31))
         box(5.2,y,2.0,.62,"负熵由低到高取 30 个")
         arrow((7.25,y+.31),(7.92,1.48))
-    box(7.95,1,1.95,.95,"初筛结束即测量\n中位数、最好值、距离")
+    box(7.95,1,1.95,.95,"首次迭代前停止\n配对计算质量与距离差")
     ax.text(5.2,1.43,"同分共用优先号",color=BLUE,fontsize=9)
     save(fig,"03_配对.png")
 
@@ -180,7 +180,7 @@ def result_figures(scene, pairs):
     plot = ax.imshow(grid,aspect="auto",cmap="RdBu",norm=TwoSlopeNorm(0,-limit,limit))
     ax.set(xticks=range(5),xticklabels=KS,yticks=range(13),yticklabels=grid.index,xlabel="阈值数 K")
     for (i,j),v in np.ndenumerate(grid.to_numpy()):
-        ax.text(j,i,f"{v:+.2f}",ha="center",va="center",fontsize=8,color="white" if abs(v)>.56*limit else "#19272f")
+        ax.text(j,i,f"{v:+.2f}",ha="center",va="center",fontsize=10,color="white" if abs(v)>.56*limit else "#19272f")
     fig.colorbar(plot,ax=ax,label="中位得分改善量",shrink=.78)
     save(fig,"04_逐场景.png")
     fig,ax = plt.subplots(figsize=(7.3,4.4),layout="constrained")
@@ -213,7 +213,13 @@ def result_figures(scene, pairs):
 if __name__ == "__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--rescore",action="store_true")
+    parser.add_argument("--out", type=Path, required=True, help="新建或空的复算目录")
     args=parser.parse_args()
+    OUT=args.out.resolve()
+    OUT.mkdir(parents=True,exist_ok=True)
+    if any(OUT.iterdir()): parser.error("请指定空目录")
+    FIG=OUT/"图"
+    FIG.mkdir()
     images=_load_test_images()
     pairs,pools=read_pairs(images,args.rescore)
     scene=analyze(pairs)
