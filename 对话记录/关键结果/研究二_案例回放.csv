@@ -1,0 +1,5 @@
+﻿image,k,seed,arm,archived,observed,match_8dp,fitness_calls,eligible_rounds,escape_events,valley_events,valley_improves_parent,valley_beats_start,valley_winner_rounds
+Cameraman,10,42,on,-59.232305250000003,-59.232305250383888,True,21120,259,1554,394,0,0,0
+Cameraman,10,42,off,-59.232305250000003,-59.232305250383888,True,21120,259,1551,0,0,0,0
+Astronaut,25,42,on,-104.99063520999999,-104.99063521075637,True,39120,256,1501,355,0,0,0
+Astronaut,25,42,off,-104.99063520999999,-104.99063521075637,True,39120,256,1526,0,0,0,0
