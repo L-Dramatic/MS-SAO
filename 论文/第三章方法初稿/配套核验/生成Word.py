@@ -20,6 +20,11 @@ def style(name,east,size,bold=False):
 f=style('Normal','宋体',12);f.line_spacing=1.45;f.first_line_indent=Pt(24);f.space_after=Pt(5);f.alignment=A.JUSTIFY
 for n,sz in [('Title',18),('Heading 1',15),('Heading 2',12)]:
     f=style(n,'黑体',sz,True);f.space_before=Pt(9);f.space_after=Pt(6);f.first_line_indent=Pt(0);f.keep_with_next=True
+    fonts=d.styles[n].element.rPr.rFonts
+    for key in list(fonts.attrib):
+        if key.lower().endswith('theme'): del fonts.attrib[key]
+    for field in ('ascii', 'hAnsi', 'eastAsia', 'cs'):
+        fonts.set(qn('w:'+field),'黑体')
     border=d.styles[n].element.find('.//'+qn('w:pBdr'))
     if border is not None:border.getparent().remove(border)
 f=style('Caption','宋体',10);f.first_line_indent=Pt(0);f.space_before=Pt(3);f.space_after=Pt(6);f.alignment=A.CENTER
