@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="566.64pt" height="302.472pt" viewBox="0 0 566.64 302.472" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T04:07:54.522532</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.472 
+L 566.64 302.472 
+L 566.64 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.248 67.787712 
+L 137.682 67.787712 
+Q 144.378 67.787712 144.378 64.261728 
+L 144.378 26.651232 
+Q 144.378 23.125248 137.682 23.125248 
+L 13.248 23.125248 
+Q 6.552 23.125248 6.552 26.651232 
+L 6.552 64.261728 
+Q 6.552 67.787712 13.248 67.787712 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 197.388 53.096112 
+L 358.092 53.096112 
+Q 364.788 53.096112 364.788 49.570128 
+L 364.788 17.836272 
+Q 364.788 14.310288 358.092 14.310288 
+L 197.388 14.310288 
+Q 190.692 14.310288 190.692 17.836272 
+L 190.692 49.570128 
+Q 190.692 53.096112 197.388 53.096112 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 197.388 111.862512 
+L 358.092 111.862512 
+Q 364.788 111.862512 364.788 108.336528 
+L 364.788 76.602672 
+Q 364.788 73.076688 358.092 73.076688 
+L 197.388 73.076688 
+Q 190.692 73.076688 190.692 76.602672 
+L 190.692 108.336528 
+Q 190.692 111.862512 197.388 111.862512 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 409.428 85.417632 
+L 550.602 85.417632 
+Q 557.298 85.417632 557.298 81.891648 
+L 557.298 23.712912 
+Q 557.298 20.186928 550.602 20.186928 
+L 409.428 20.186928 
+Q 402.732 20.186928 402.732 23.712912 
+L 402.732 81.891648 
+Q 402.732 85.417632 409.428 85.417632 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 409.428 170.628912 
+L 550.602 170.628912 
+Q 557.298 170.628912 557.298 167.102928 
+L 557.298 120.677472 
+Q 557.298 117.151488 550.602 117.151488 
+L 409.428 117.151488 
+Q 402.732 117.151488 402.732 120.677472 
+L 402.732 167.102928 
+Q 402.732 170.628912 409.428 170.628912 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 200.178 170.628912 
+L 358.092 170.628912 
+Q 364.788 170.628912 364.788 167.102928 
+L 364.788 120.677472 
+Q 364.788 117.151488 358.092 117.151488 
+L 200.178 117.151488 
+Q 193.482 117.151488 193.482 120.677472 
+L 193.482 167.102928 
+Q 193.482 170.628912 200.178 170.628912 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 14.364 170.628912 
+L 152.748 170.628912 
+Q 159.444 170.628912 159.444 167.102928 
+L 159.444 120.677472 
+Q 159.444 117.151488 152.748 117.151488 
+L 14.364 117.151488 
+Q 7.668 117.151488 7.668 120.677472 
+L 7.668 167.102928 
+Q 7.668 170.628912 14.364 170.628912 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 14.364 255.840192 
+L 152.748 255.840192 
+Q 159.444 255.840192 159.444 252.314208 
+L 159.444 208.827072 
+Q 159.444 205.301088 152.748 205.301088 
+L 14.364 205.301088 
+Q 7.668 205.301088 7.668 208.827072 
+L 7.668 252.314208 
+Q 7.668 255.840192 14.364 255.840192 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 200.178 255.840192 
+L 358.092 255.840192 
+Q 364.788 255.840192 364.788 252.314208 
+L 364.788 208.827072 
+Q 364.788 205.301088 358.092 205.301088 
+L 200.178 205.301088 
+Q 193.482 205.301088 193.482 208.827072 
+L 193.482 252.314208 
+Q 193.482 255.840192 200.178 255.840192 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 409.428 264.655152 
+L 550.602 264.655152 
+Q 557.298 264.655152 557.298 261.129168 
+L 557.298 223.518672 
+Q 557.298 219.992688 550.602 219.992688 
+L 409.428 219.992688 
+Q 402.732 219.992688 402.732 223.518672 
+L 402.732 261.129168 
+Q 402.732 264.655152 409.428 264.655152 
+z
+" clip-path="url(#p6012115223)" style="fill: #f1f3f4; stroke: #475966; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 283.32 51.33312 
+L 283.32 61.61724 
+L 380.97 61.61724 
+L 380.97 113.625504 
+L 316.8 113.625504 
+" clip-path="url(#p6012115223)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #63737c; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 339.12 207.06408 
+L 339.12 192.37248 
+L 478.62 192.37248 
+" clip-path="url(#p6012115223)" style="fill: none; stroke: #374957; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(39.465 41.03448)">输入灰度图像</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(45.880313 56.487855)">及阈值数 K</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #182934" x="277.74" y="37.007888" transform="rotate(-0 277.74 37.007888)">一维频率 → 灰度位置集合</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #182934" x="277.74" y="95.774288" transform="rotate(-0 277.74 95.774288)">二维联合直方图 → 评分 F</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 141.03 36.64152 
+Q 167.535 35.17236 192.6446 33.780546 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 187.719129 31.649879 
+L 192.6446 33.780546 
+L 187.984783 36.442522 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 141.03 57.20976 
+Q 167.535 74.83968 192.876363 91.695602 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 190.208922 87.038912 
+L 192.876363 91.695602 
+L 187.550547 91.03554 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(444.015 48.38028)">三批候选合并</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(434.8275 63.833655)">初筛、重评〔F〕</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 361.44 33.7032 
+Q 383.76 36.64152 404.694412 39.397434 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 400.248718 36.391473 
+L 404.694412 39.397434 
+L 399.622227 41.150413 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 361.44 92.4696 
+Q 383.76 82.18548 404.810712 72.486195 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 399.446876 72.31512 
+L 404.810712 72.486195 
+L 401.45555 76.674618 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(438.015 139.4682)">轮初状态：分组</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(420.015 154.921575)">由停滞和收益确定概率</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 478.62 83.65464 
+Q 478.62 101.28456 478.62 117.516938 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 481.02 112.716938 
+L 478.62 117.516938 
+L 476.22 112.716938 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(231.135 139.4682)">探索／开发／逃逸</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(213.135 154.921575)">跳跃时再次读取灰度位置</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 406.08 143.8902 
+Q 383.76 143.8902 362.837542 143.8902 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 367.637542 146.2902 
+L 362.837542 143.8902 
+L 367.637542 141.4902 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 316.8 113.625504 
+Q 316.8 116.269992 316.8 117.516938 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 319.2 112.716938 
+L 316.8 117.516938 
+L 314.4 112.716938 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(14.3685 139.4682)">修复全部试探并评分〔F〕</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(17.556 154.921575)">择优替换，登记逃逸收益</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 196.83 143.8902 
+Q 176.463 143.8902 157.493542 143.8902 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 162.293542 146.2902 
+L 157.493542 143.8902 
+L 162.293542 141.4902 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(53.556 226.14864)">更新最好解</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(32.3685 241.602015)">顺序局部细化〔F〕</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 82.44 168.86592 
+Q 82.44 187.965 82.44 205.666538 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 84.84 200.866538 
+L 82.44 205.666538 
+L 80.04 200.866538 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(249.135 226.14864)">写回最好解</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(207.135 241.602015)">按轮末最好值更新停滞计数</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 156.096 230.57064 
+Q 176.463 230.57064 195.432458 230.57064 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 190.632458 228.17064 
+L 195.432458 230.57064 
+L 190.632458 232.97064 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(420.015 237.90192)">结束：返回阈值和得分</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #182934" transform="translate(426.015 253.355295)">按区间均值重建图像</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 361.44 242.32392 
+Q 383.76 242.32392 404.682458 242.32392 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 399.882458 239.92392 
+L 404.682458 242.32392 
+L 399.882458 244.72392 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 478.62 192.37248 
+Q 478.62 180.6192 478.62 170.263462 
+" style="fill: none; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 476.22 175.063462 
+L 478.62 170.263462 
+L 481.02 175.063462 
+z
+" style="fill: #374957; stroke: #374957; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="404.406" y="188.552664" transform="rotate(-0 404.406 188.552664)">下一轮</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="9.9" y="292.27536" transform="rotate(-0 9.9 292.27536)">〔F〕表示调用同一二维负熵评分函数。虚线表示重复读取已提取的位置集合。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6012115223">
+   <rect x="4.32" y="4.32" width="558" height="293.832"/>
+  </clipPath>
+ </defs>
+</svg>

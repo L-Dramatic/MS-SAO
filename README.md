@@ -1,5 +1,7 @@
 # 本科毕业论文项目 · 基于改进雪消融优化算法的灰度图像多阈值分割方法研究
 
+最新审阅稿：[第三章方法正式初稿（正文、Word、PDF 与复核材料）](论文/第三章方法初稿/)。
+
 本仓库用于李星烁的本科毕业论文。前期 ICIC 2026 论文 *E-MSSAO: Enhanced Multi-Strategy Snow Ablation Optimizer for Multi-Level Threshold Image Segmentation Using 2D Kapur Entropy* 提供算法实现、灰度图像与原始逐次实验。毕业论文在此基础上研究四个问题：直方图引导能否改善初始种群，谷点跳跃在哪些条件下有益，排序修复如何影响终值和波动，以及相同评价预算下局部细化的收益。
 
 前期论文的可复现基准固定在[归档提交 397613a](https://github.com/L-Dramatic/MS-SAO/tree/397613a56027bf8f4f420078c2ec48681fa1535e)。下表中的论文、代码与历史结果均可沿该版本追溯。
