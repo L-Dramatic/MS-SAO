@@ -54,16 +54,17 @@ for label,key,m in [('检出谷点','valleys','v'),('峰间中点','midpoints','
     x=data[key];b.scatter(x,sm[x],marker=m,edgecolor='black',facecolor='white' if m=='s' else 'black',s=44,zorder=3,label=label)
 for x,offset in [(94,(-14,13)),(121,(-3,17)),(148,(10,10))]:
     b.annotate(str(x),(x,sm[x]),xytext=offset,textcoords='offset points',fontsize=10,arrowprops=dict(arrowstyle='-',lw=.8))
-b.set(xlim=(0,255),xlabel='灰度级',ylabel='像素频率',ylim=(0,max(hist)*1.18));b.legend(fontsize=9,ncol=2,loc='upper right');f.tight_layout()
+b.set(xlim=(0,255),xlabel='灰度级',ylabel='像素频率',ylim=(-max(hist)*.055,max(hist)*1.18));b.legend(fontsize=9,ncol=2,loc='upper right');f.tight_layout()
 save(f,'图3-2_候选位置')
-f,ax=canvas(10,2.35)
-for x,t in [(.095,'当前表示'),(.35,'当前整数分界'),(.615,'逐坐标更新'),(.885,'后继整数分界')]:ax.text(x,.90,t,ha='center',weight='bold')
-for row,y in enumerate([.52,.19]):
-    vals=[['(40, 200)','(40, 200)','(55, 190)','(55, 190)'],['(200, 40)','(40, 200)','(135, 110)','(110, 135)']][row]
-    for x,v in zip([.01,.265,.53,.80],vals):box(ax,x,y,.173,.21,v,fill='white' if row else '#eaf0f2')
-    for l,rgt in [(.183,.265),(.438,.53),(.703,.80)]:
-        if l==.438:continue
-        arr(ax,(l,y+.105),(rgt,y+.105))
-ax.text(.49,.43,'同一参考与系数',ha='center',fontsize=10)
-ax.text(.5,.02,'分别由各行的当前浮点表示生成试探；当前解码列仅作评分比较。',ha='center',fontsize=10)
+f,ax=canvas(10,2.8)
+for x,t in [(.17,'当前浮点向量'),(.52,'逐坐标更新后的试探'),(.85,'后继整数分界')]:
+    ax.text(x,.92,t,ha='center',weight='bold')
+for y,vals in [(.61,['(40, 200)','(55, 190)','(55, 190)']),(.22,['(200, 40)','(135, 110)','(110, 135)'])]:
+    for x,v in zip([.07,.42,.75],vals):
+        box(ax,x,y,.20,.18,v,fill='#f1f3f4')
+    arr(ax,(.275,y+.09),(.41,y+.09))
+    arr(ax,(.625,y+.09),(.743,y+.09))
+    ax.text(.17,y-.035,'当前整数分界 (40, 200)',ha='center',va='top',fontsize=9)
+    ax.text(.344,y+.13,'同一更新式',ha='center',fontsize=9)
+    ax.text(.687,y+.13,'解码',ha='center',fontsize=9)
 save(f,'图3-3_排列演算')

@@ -52,7 +52,7 @@ def lin(t):
     return ''.join(mi(k) if k.isalpha() else mn(k) if k[0].isdigit() else mo(k) for k in tokens)
 def mat(lines):
     return '<mtable columnalign="left">'+''.join(node('mtr',node('mtd',row(x))) for x in lines)+'</mtable>'
-def cases(left,lines):return left+mo('=')+mo('{')+mat(lines)
+def cases(left,lines):return left+mo('=')+'<mfenced open="{" close="" separators="">'+mat(lines)+'</mfenced>'
 def addmath(pp,m):
     x=E.fromstring(('<math xmlns="http://www.w3.org/1998/Math/MathML">'+row(m)+'</math>').encode())
     elem=trans(x).getroot()
@@ -104,7 +104,7 @@ def alg():
     lines=[
     (0,'输入　灰度图像、K、N、T 与随机种子。初始化随机数发生器。'),
     (0,'建立一维灰度频率、二维联合直方图及可用位置集合 C。'),
-    (0,'按引导、Tent、准反向的顺序构造 3N 个候选并评分，取前 N 个。'),
+    (0,'按引导、Tent、准反向的顺序构造 3N 个候选并评分，按负熵升序保留前 N 个。'),
     (0,'重新评价入选者；保存最好状态 b、得分及收敛记录初项。'),
     (0,'置 s＝0，清空逃逸历史。'),
     (0,'对 t＝1,…,T：'),
