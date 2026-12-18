@@ -1,0 +1,93 @@
+{
+  "end": "2026-12-19T04:21:14.352+08:00",
+  "config": {
+    "files": {
+      "论文/第四章实验与分析/formal.py": "cea3e9605fcba7ad232a425aea45166bce5ba56fa852111a14965fcff85888ec",
+      "论文/第四章实验与分析/budget.py": "39ad9c8fb07a456417112f57013091409dd1853ff50aafe06a2fa2f3d0ae4f94",
+      "论文/第四章实验与分析/像素.csv": "027f7bcb95bb26bb347f83fee3ceb64b5102733dc3813fdececb76d9b957eb38",
+      "论文/研究一/数据/protocol.json": "948dfa42cf380a5e5b69127a0e129ae3a12668b192bf90039b90ba430c9d2ce2",
+      "plan_b/experiment.py": "fe0e0281f3372a475c68651ff742977a8872b8c16207bea703b69bab0e18de8c",
+      "plan_b/enhanced_optimizer.py": "988149c3023bd52c1d72d408edf830e22adbf55d179354c2f6d9bddad6f4e4fa",
+      "plan_b/fitness.py": "18d266fabe280a7a3bd0c347b7e701fdb34535a99ce308900b746c61f2ba5966",
+      "论文/第四章实验与分析/正式/规则.md": "c90bfc2eefdda3e2b5894aff9cd5545976183ab916217f9fa7ec44be63b38fe4"
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3",
+      "scikit-image": "0.26.0",
+      "pillow": "12.0.0",
+      "joblib": "1.5.2"
+    },
+    "python": "3.14.0",
+    "system": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical": 32,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "images": 13,
+  "scenes": 65,
+  "exhaustive": 27,
+  "pilot": 12,
+  "rejections": [
+    [
+      "missing image",
+      "AssertionError"
+    ],
+    [
+      "extra",
+      "AssertionError"
+    ],
+    [
+      "dimensions",
+      "AssertionError"
+    ],
+    [
+      "pixel",
+      "AssertionError"
+    ],
+    [
+      "type",
+      "AssertionError"
+    ],
+    [
+      "change packages",
+      "AssertionError"
+    ],
+    [
+      "change files",
+      "AssertionError"
+    ],
+    [
+      "duplicate",
+      "AssertionError"
+    ],
+    [
+      "half file",
+      "EOFError"
+    ],
+    [
+      "overwrite",
+      "FileExistsError"
+    ],
+    [
+      "wrong key",
+      "AssertionError"
+    ],
+    [
+      "wrong fingerprint",
+      "AssertionError"
+    ],
+    [
+      "altered scores",
+      "AssertionError"
+    ]
+  ],
+  "max_reverse_error": 6.913580818945775e-11,
+  "max_rescore_error": 0.0,
+  "ref_sha": "e64a25b145b4f33be7827e3fc38f1f1f91db012c61359a6979bc87f082cc96c9"
+}

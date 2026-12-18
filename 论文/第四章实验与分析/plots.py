@@ -47,7 +47,9 @@ for i,fn in [(5,'../研究一/数据/逐图结果.csv'),(7,'排序逐图.csv')]:
     axes[0].set_title('全部 65 个场景')
     axes[0].legend(ncol=5,loc='upper center',bbox_to_anchor=(.91,-.25),fontsize=9,title='阈值数 K')
     axes[1].set(xlim=(-.1,.1),ylim=(-.1,.1),title='原点附近放大')
-    print('overlap',d.groupby([x,y]).size().max())
+    if i==7:
+        axes[0].set_title('左上 6 例　右上 41 例　坐标轴上 3 例',fontsize=11)
+    print('overlap' ,d.groupby([x,y]).size().max())
     save(fig,i)
 for i,file,names in [(6,'跳跃逐次.csv',['Chelsea','BrainMRI','Astronaut']),(8,'排序逐次.csv',['Chelsea','Baboon'])]:
     d=pd.read_csv(file)
@@ -62,3 +64,37 @@ for i,file,names in [(6,'跳跃逐次.csv',['Chelsea','BrainMRI','Astronaut']),(
     save(fig,i)
 
 
+
+# FE curves use the exact prefix including the labelled call.
+from matplotlib.ticker import FuncFormatter,FixedLocator
+curves=pd.read_csv('正式/前缀曲线.csv')
+fig,axes=plt.subplots(1,2,figsize=(10.2,3.95))
+for a,k,yticks in zip(axes,[5,25],[[.001,.003,.01,.03,.1,.3,1],[1.5,2,3,5,10,15]]):
+    for flag,style,color,label in [(0,'-','#253f59','关闭细化'),(1,'--','#ad4a1d','开启细化')]:
+        v=curves[(curves.k==k)&(curves.on==flag)]
+        a.plot(v.FE,v.gap,style,lw=2,c=color,label=label)
+        q=v[v.FE.isin([5000,15000])]
+        a.scatter(q.FE,q.gap,c=color,s=26,zorder=5,marker='o' if flag==0 else 's')
+    a.set_yscale('log')
+    a.set(xlim=(-100,15500),xticks=[0,2500,5000,7500,10000,12500,15000],title=f'K = {k}',xlabel='累计评价次数')
+    a.yaxis.set_major_locator(FixedLocator(yticks))
+    a.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{v:g}'))
+    a.yaxis.set_minor_locator(FixedLocator([]))
+    a.tick_params(labelsize=9)
+    a.grid(axis='y',lw=.55,alpha=.4)
+    a.axvline(5000,lw=.8,c='.6',zorder=0)
+    a.legend(frameon=False,fontsize=10)
+axes[0].set_ylabel('平均最优差距（对数刻度）')
+save(fig,9)
+q=pd.read_csv('正式/逐对.csv').query('k==25 and FE==15000')
+fig,a=plt.subplots(figsize=(9.5,5.15))
+a.axvline(0,c='0.25',lw=1)
+for i,(n,r) in enumerate(q.groupby('image')):
+    a.axhline(i,lw=.55,c='.87',zorder=0)
+    a.scatter(r.d,i+(r.seed-46.5)*.044,s=31,marker='o',edgecolor='#235978',facecolors='none',lw=1.15,label='单次配对' if i==0 else None)
+    a.scatter(r.d.mean(),i,s=44,c='#ae4418',marker='D',label='十对均值' if i==0 else None,zorder=5)
+a.set(yticks=range(13),yticklabels=sorted(q.image.unique()),ylim=(12.7,-.8),xlim=(-5,3),xlabel='配对收益（关闭组差距减开启组差距）')
+a.spines['left'].set_visible(False)
+a.tick_params(axis='y',length=0)
+a.legend(loc='lower center',bbox_to_anchor=(.5,1),ncol=2,frameon=False)
+save(fig,10)
