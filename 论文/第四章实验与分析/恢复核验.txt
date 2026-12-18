@@ -1,0 +1,8 @@
+27 exhaustive 0.0
+Satellite 300 [np.float64(-37.10663192124798), np.float64(-37.620939602948766)] 15120
+Satellite 5 52 ok
+Satellite 25 52 ok
+Chelsea 5 52 ok
+Chelsea 25 52 ok
+Baboon 5 52 ok
+Baboon 25 52 ok

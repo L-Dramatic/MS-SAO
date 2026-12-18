@@ -1,0 +1,41 @@
+k   on   
+5   False    1.715923
+    True     1.731605
+25  False    3.151093
+    True     3.053023
+Name: seconds, dtype: float64 k                  180.000000
+on                   6.000000
+calls           180000.000000
+improvements       850.000000
+rounds            4215.000000
+seconds             28.954935
+bytes           707066.000000
+dtype: float64
+DP [('Baboon', 0.0, 1.4693133999826387, 0.008189299958758056), ('Satellite', 0.0, 1.198418700019829, 0.008229800034314394), ('Chelsea', 0.0, 1.0354112999048084, 0.008877000072970986)]
+0 [0 0 0]
+30 [30  0  0]
+60 [30 30 30]
+    image  k  mean_delta  median_delta  wins  ties  losses     on_mean    off_mean   on_iqr  off_iqr     tight  drop_best
+Astronaut 25    0.025310      0.000000     2     4       4 -105.101824 -105.076514 0.120920 0.094612 -0.026308  -0.014237
+ BrainMRI 25    2.845603      2.981539     9     0       1  -81.985986  -79.140382 2.589272 1.300354 -1.288919   2.517788
+  Chelsea 25    3.363991      3.611443     9     1       0  -90.205293  -86.841302 1.187470 4.074676  2.887206   3.028566
+(16, 13)
+    image  k  mean_delta  median_delta  wins  ties  losses     on_mean    off_mean   on_iqr  off_iqr    tight  drop_best
+Astronaut 25    0.211154      0.140128     6     1       3 -105.101824 -104.890670 0.120920 0.301785 0.180865   0.161287
+ BrainMRI 25    0.883374      0.262541     6     0       4  -81.985986  -81.102611 2.589272 3.001840 0.412568   0.313104
+  Chelsea 25    1.596501      1.594653     9     0       1  -90.205293  -88.608792 1.187470 1.832419 0.644948   1.309352
+(8, 13)
+    Image  K     delta
+ BrainMRI 15 -0.214535
+    Coins 15 -0.084603
+  Chelsea 15 -0.066578
+   Baboon 15 -0.054218
+   Retina 15 -0.026272
+    Brick 15 -0.012715
+     Moon 15  0.000833
+Astronaut 15  0.002196
+Satellite 15  0.003072
+ Airplane 15  0.006879
+   Coffee 15  0.008037
+ HubbleDF 15  0.019202
+Cameraman 15  0.167775
