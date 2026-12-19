@@ -110,7 +110,7 @@ for block in src.split('\n\n'):
         p=d.add_paragraph()
         paragraph(p,t,10.5 if t.startswith('[') else 12)
         if p._p.getprevious() is not None and p._p.getprevious().tag==qn('w:tbl'):p.paragraph_format.space_before=Pt(6)
-        if t.startswith(('在局部细化上','Chelsea 的平均收益','启动结束后，连续')):p.paragraph_format.keep_together=True
+        if t.startswith(('在阈值表示上','在相同评价预算下，K＝5','Chelsea 的平均收益','启动后，s 记录','在两组均达标的')):p.paragraph_format.keep_together=True
         if t.startswith('['):
             p.paragraph_format.keep_together=True
             p.paragraph_format.keep_with_next=not t.startswith('[5]')

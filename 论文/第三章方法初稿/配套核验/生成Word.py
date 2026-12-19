@@ -33,7 +33,7 @@ def plain(pp,align=A.LEFT):
 def keep(pp):pp.paragraph_format.keep_with_next=True;return pp
 def text(pp,value):
     # Use real subscript runs for short expressions used repeatedly in prose.
-    mapping={'H₂D':('H','2D'),'Wₖ':('W','k'),'gᵢ':('g','i'),'σᵤ':('σ','U'),'xᵢ':('x','i'),'xᵣ':('x','r'),'N₁':('N','1'),'z₀':('z','0'),'dₜ':('d','t'),'p₁':('p','1'),'pₘ':('p','m'),'C₀':('C','0'),'xⱼ':('x','j'),'rⱼ':('r','j'),'qⱼ':('q','j'),'F₍ⱼ₎':('F','(j)'),'nₖ':('n','k'),'cₖ':('c','k'),'πᵥ':('π','v'),'Jᵥ':('J','v'),'eⱼ':('e','j'),'wⱼ':('w','j'),'nᵍ':('n','g')}
+    mapping={'Sₜ':('S','t'),'H₂D':('H','2D'),'Wₖ':('W','k'),'gᵢ':('g','i'),'σᵤ':('σ','U'),'xᵢ':('x','i'),'xᵣ':('x','r'),'N₁':('N','1'),'z₀':('z','0'),'dₜ':('d','t'),'p₁':('p','1'),'pₘ':('p','m'),'C₀':('C','0'),'xⱼ':('x','j'),'rⱼ':('r','j'),'qⱼ':('q','j'),'F₍ⱼ₎':('F','(j)'),'nₖ':('n','k'),'cₖ':('c','k'),'πᵥ':('π','v'),'Jᵥ':('J','v'),'eⱼ':('e','j'),'wⱼ':('w','j'),'nᵍ':('n','g')}
     for t in re.split('('+'|'.join(map(re.escape,mapping))+')',value):
         if not t:continue
         if t in mapping:
@@ -157,13 +157,14 @@ def write_part(fn):
             table(['逃逸算子','修复前的试探','随机量与约束'],[
             ['Lévy 飞行',(xi+mo('+')+mn('0.01')+vec('ℓ')+mo('⊙')+par(b+mo('−')+xi),),(mat([step,mi('U')+mo('∼')+mi('N')+par(mn(0)+mo(',')+power(sig,mn(2))),mi('V')+mo('∼')+lin('N(0,1)')]),)],
             ['差分变异',(xi+mo('+')+mi('λ')+par(b+mo('−')+xi)+mo('+')+mi('λ')+par(sub(vec('x'),sub(mi('r'),mn(1)))+mo('−')+sub(vec('x'),sub(mi('r'),mn(2)))),),'λ＝0.5＋0.3u，u 在 [0,1) 上均匀抽取。'],
-            ['谷点跳跃','被抽中坐标取 c＋ε；保留其余坐标。','各目标 c 独立取自 C，ε～N(0,2²)。']],[2.45,7.0,6.0],'表 3-2　一次逃逸试探可采用的三种更新')
+            ['谷点跳跃','被抽中坐标取 c＋ε；保留其余坐标。','各目标 c 独立取自 C，ε～N(0,2²)。']],[2.35,7.65,5.6],'表 3-2　一次逃逸试探可采用的三种更新')
         elif l=='TABLE3':
             trace=json.loads((p/'复算记录.json').read_text(encoding='utf8'))['trace'][:4]
             table(['偏移','当前分界','试探分界','试探负熵','决定','保留分界'],[[f"{a['delta']:+d}",round(a['before'][0]),round(a['trial'][0]),f"{a['f']:.6f}",'接受' if a['accept'] else '拒绝',round(a['after'][0])] for a in trace],[1.65,2.75,2.75,3.15,2.2,2.9],'表 3-3　第一轮中第一个坐标的四次顺序试探（显示值保留六位小数）')
         else:
             pp=d.add_paragraph();text(pp,l)
-            if l.startswith('回到完整的搜索过程'):pp.paragraph_format.keep_together=True
+            if pp._p.getprevious() is not None and pp._p.getprevious().tag==qn("w:tbl"): pp.paragraph_format.space_before=Pt(6)
+            if l.startswith(('第一，在候选总数','第二，允许谷点','第三，改变阈值','第四，固定目标')):pp.paragraph_format.keep_together=True
 for fn in ['章首与3.1.txt','3.2.txt','3.3-3.4.txt','3.5-3.6.txt','3.7.txt']:write_part(fn)
 d.add_heading('本章参考文献',2)
 for i,t in enumerate(ref,1):
